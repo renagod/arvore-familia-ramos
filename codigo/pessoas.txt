@@ -1,0 +1,669 @@
+renato|Renato||mae|
+mae|Mãe||was|
+was|Wasington Ramos|1949–2022|perf|olga|c
+perf|Péricles Ramos Filho|1921–1982|per|leo|c
+olga|Olga de Souza Ramos|1921–2004|jdp|msn|c
+jdp|João Dantas Pires||||c
+msn|Maria de Souza Novaes||||c
+per|Péricles Ramos|c. 1897–1959|floro|isaura|c
+leo|Leonor Louzada Ramos|c. 1900–1969|josias|mlou|c
+josias|Josias Rodrigues Siqueira||||c
+mlou|Maria Louzada Siqueira||||c
+floro|Floro Sant’Ana Ramos|1864–1937|inacio|flora|c
+isaura|Isaura Batista Ramos|n. 1877|zeca|fran|c
+inacio|Inácio de Sousa Ramos|n. 1831|gomes|anad
+gomes|Capitão Gomes Pereira Ramos|m. 1865|ags|avn
+anad|Ana das Dores de Almeida|n. 1812|aja|afj
+ags|Alferes Antônio Gomes de Sousa|1776–1815||
+avn|Anna Vitória do Nascimento|n. 1776||
+aja|Alferes Antônio José de Almeida|||
+afj|Anna Francisca de Jesus|||
+flora|Flora de Camargo Brito|1835–1897|balt|escv
+balt|Capitão Baltazar de Camargo Brito|1796–1854|jozes|mart|l
+escv|Escolástica da Silva Valença|n. c. 1805|fsv|abar
+fsv|Francisco da Silva Valença|||
+abar|Ana de Barros|||
+jozes|José Soares de Camargo|n. 1762|fcp|amg2|l
+fcp|Francisco de Camargo Pimentel|1740–1812|pcp|lrp|l
+pcp|Pedro de Camargo Pimentel|casou em 1725|jcam|alim|l
+lrp|Leonor da Rocha Pimentel||jrp|mbc|l
+jcam|José de Camargo Pimentel||||l
+alim|Anna de Lima||||l
+jrp|João da Rocha Pimentel||||l
+mbc|Maria Bueno Calhamares||||l
+amg2|Anna Maria Garcia|n. 1746|ign|mng|l
+ign|Ignacio Soares de Araújo|1728–1774|jsm|mara|l
+jsm|Jerônimo Soares Muniz|1691–1761|jsm0|isr|l
+mara|Maria de Araujo|n. 1690|jaa|abd|l
+jsm0|Jeronimo Soares Moniz|n. 1650||
+isr|Isabel Ribeiro|n. 1655||
+jaa|João de Anhaya de Araujo|1644–1725|serr|izan
+abd|Anna Bicudo Diniz|n. 1650|fdin|aped
+fdin|Francisco Diniz|n. 1622||
+aped|Antonia Pedrozo|n. 1625||
+serr|Serafino Corrêa Ribeiro|1600–1658|lcor|mber
+izan|Izabel de Anhaya|1616–1652|pan|mcoe
+lcor|Lourenço Correia|1575–1663||
+mber|Margarida Bernardes|1575–1615||
+pan|Paulo de Anhaya|1585–1655|manh|vcos
+mcoe|Maria Coelho|1598–1670|fvc|isal
+manh|Manuel de Anhaya|n. 1555||
+vcos|Vicência da Costa|n. 1560||
+fvc|Francisco Vaz Coelho|1569–1624||
+isal|Isabel de Almeida|n. 1575|aproe|mcast
+aproe|Antônio de Proença|1530–1605|gproe|mproe
+gproe|Gaspar de Proença|||
+mproe|Maria de Proença|n. 1500||
+mcast|Maria Castanho|n. 1545|arod|mcast0
+arod|Antônio Rodrigues de Almeida|1520–1580||
+mcast0|Maria Castanho|n. 1525||
+mng|Maria das Neves Garcia|c. 1730–1775|dnp2|amg1|l
+dnp2|Diogo das Neves Pires, o Moço|m. 1768|dnp1|aslm|l
+dnp1|Diogo das Neves Pires, o Velho|1653–1728|antn|mesr|l
+aslm|Ana da Silva Leite de Miranda|n. 1652|jlm|asf|l
+antn|Antônio das Neves|1616–1659|dgo|alop
+mesr|Messia Rodrigues|1620–1678|jpir|mero|l
+jpir|João Pires|m. 1657|spm|mfer|l
+mero|Mécia Rodrigues|m. 1665|grv1|cdia|l
+jlm|João Leite de Miranda|1631–1715|arm|potl|l
+asf|Anna da Silva Falcão|1635–1686|fff|msil
+dgo|Diogo Gonçalves Ordonho|1580–1647|gaor|sgor
+alop|Ana Lopes|n. 1580|crig|
+gaor|Gaspar Ordoño|n. 1540||
+sgor|Señora González Ordoño|n. 1550||
+crig|Cristóvão Gonçalves|n. 1550||
+arm|Antônio Rodrigues de Miranda|1592–1637|fdr|
+potl|Potência Leite|m. 1689|pasl|idp
+fff|Capitão-mor Francisco da Fonseca Falcão|n. 1600|alfo|malv
+msil|Maria da Silva|n. 1615|psil|lsar
+fdr|Francisco Dias Rodrigues|n. 1534|antr|fild
+antr|Antônio Rodrigues|||
+fild|Filipa Dias|||
+pasl|Pascoal Leite|1570–1614||
+idp|Isabel do Prado|1572–1668|jprado|fvic
+alfo|Antônio Lopes da Fonseca|n. 1586||
+malv|Maria Álvares|n. 1570||
+psil|Pedro da Silva|1585–1666||
+lsar|Luzia Sardinha|1585–1619|asar|
+asar|Capitão Afonso Sardinha|||
+amg1|Anna Maria Garcia|n. c. 1685|jrv|bbg|l
+jrv|Jorge Rodrigues Velho|c. 1635–1699|grv2|mbet|l
+bbg|Beatriz (ou Maria) de Borba Gato|n. 1645|bbor|aarz|l
+grv2|Garcia Rodrigues Velho, o filho|1600–1671|grv1|cdia|l
+grv1|Garcia Rodrigues Velho|1560–1623|dgm|mero0|l
+cdia|Catarina Dias|1575–1661|ddia|mcha|l
+dgm|Domingos Gonçalves da Maia|1540–1627|||l
+mero0|Mécia Rodrigues|m. 1627|grod|isv|l
+grod|Garcia Rodrigues|1510–1590|||l
+isv|Isabel Velho|1510–1590|||l
+ddia|Domingos Dias|1535–1612|marc|bdi0|l
+mcha|Mariana de Chaves|1531–1610|fch|mgar
+marc|Marcos Annes|||
+bdi0|Beatriz Dias|||
+fch|Francisco de Chaves|||
+mgar|Maria Gardete Fernandes|||
+mbet|Maria Betting|1610–1691|gbet|cusd|l
+gbet|Geraldo Betting|n. 1571|tb|marb|l
+tb|Thoenis Bettinck|1534–1584|wb|gdg
+marb|Marrie Bettinck|1534–1611||
+wb|Willem Bentinck|1500–1576|hb|gler
+gdg|Geertruid de Groeff|n. 1504|hdg|gvd
+hb|Hendrik Bentinck|n. 1484|hdb|mvd
+gler|Gerbrich Lerinck|n. 1484||
+hdg|Hendrick de Groeff|n. 1463||
+gvd|Geertruid van Diest|n. 1470||
+hdb|Hendrick Bentinck|||
+mvd|Margaret van Dam|||
+cusd|Custódia Dias|1581–1639|mfr|suz|l
+mfr|Manuel Fernandes Ramos|1540–1589|jmf|hsan|l
+suz|Suzana Dias|c. 1552–1634|lopod|beat|l
+jmf|José Manuel Fernandes Rico|1520–1589|jacf|matn
+hsan|Henriqueta Sanches|n. 1515||
+jacf|Jacinto Fernandes|n. 1470||
+matn|Matilde Nieto|n. 1476||
+lopod|Lopo Dias|n. c. 1515|lann|mdm|l
+beat|Beatriz Dias|c. 1515–1569|tib|etib|l
+lann|Lopo Annes|1495–1563||
+mdm|Maria Dias Machado|1495–1517||
+tib|Cacique Tibiriçá (Martim Afonso)|c. 1475–1562|amy|eamy|l
+etib|Mulher de Tibiriçá, sem nome registrado|c. 1475–1559||
+amy|Cacique Amyipaguana, dos guaianás|m. 1520||
+eamy|Mulher de Amyipaguana|1440–1505||
+bbor|Capitão-mor Belchior de Borba Gato|1600–1669|pdg|iab|l
+pdg|Pedro Dias Gato||sgat|mrd
+iab|Isabel Afonso da Borba|n. 1583|palv|agm
+sgat|Simão Gatto, o Velho|1550–1584||
+mrd|Maria Roque Dias Teixeira|n. 1550||
+palv|Pedro Álvares|1560–1623|agon|idb
+agm|Ana Gaspar Machado|1570–1630|fmar|mgas
+agon|Álvaro Gonçalves|||
+idb|Isabel Dias de Borba|||
+fmar|Francisco Martins|||
+mgas|Maria Gaspar|||
+aarz|Ana Rodrigues de Arzão|1610–1690|cor|elv|l
+cor|Cornélio de Arzão|1584–1638|||l
+elv|Elvira Rodrigues|1591–1672|mrt|suzr|l
+mrt|Martim Rodrigues Tenório|1560–1612|||l
+suzr|Suzana Rodrigues|1559–1631|||l
+mart|Martinha Paes da Silva|n. 1762|anp|esj|l
+anp|Antônio Nunes Paes|m. 1783|dnpa|mgm|l
+esj|Escolástica de Jesus da Silva||mbl|lfp|l
+dnpa|Domingos Nunes Paes|m. 1790|dnpb|lss
+dnpb|Domingos Nunes Paes|1670–1743|fmp|mnb
+lss|Luiza de Siqueira Sobrinha|1665–1746|jsf|ams
+fmp|Fernão Munhoz Paes|1620–1670|fmu|mpg
+mnb|Mécia Nunes Bicudo|1626–1700|asc|agoe
+fmu|Capitão Fernão Munhoz|1590–1675|fdm|dmu
+fdm|Fernan de Munhoz|n. 1540|andm|
+andm|André Munhóz|||
+dmu|Dona Munhoz|n. 1550||
+mpg|Margarida Paes Gago|1596–1670||bag
+bag|Bárbara Afonso Gago|1575–1640|gaff|maga
+gaff|Gaspar Affonso|1530–1580||
+maga|Magdalena Afonso|m. 1590|pafo|tapu
+pafo|Pedro Afonso|||
+tapu|Mulher tapuia, sem nome registrado|||
+asc|Antônio de Siqueira Caldeira|1597–1680|msiq|mnb0
+agoe|Ana de Góes|1603–1690|dgoe|jnm
+msiq|Manoel de Siqueira|1570–1614|asiq|vnp
+mnb0|Mécia Nunes Bicudo|1575–1647|abc|izr
+asiq|Antônio de Siqueira|1538–1613||
+vnp|Vitória Nunes Pinto|1554–1600|apin|fpir
+apin|Antônio Pinto|||
+fpir|Francisca Pires|||
+dgoe|Domingos de Góes|1568–1661||igoe
+jnm|Joana Nunes de Mendonça|1583–1625|dfer|
+igoe|Isabel de Góes||dgo0|cmen
+dfer|Diogo Fernandes|m. 1598||
+dgo0|Domingos de Góes|1525–1601||
+cmen|Catarina de Mendonça|n. 1529||
+abc|Antônio Bicudo Carneiro|1540–1598|van|menu
+izr|Izabel Rodrigues|1555–1615|grod|isv
+van|Vicente Anes Bicudo|1515–1582||
+menu|Mécia Nunes|1517–1568|ngon|mrf
+ngon|Nuno Gonçalves|1490–1530||
+mrf|Mécia Rodrigues Furtado|m. 1568|rafo|mgon
+rafo|Rodrigo Afonso|n. 1470||
+mgon|Mécia Gonçalves|m. 1520||
+jsf|João de Siqueira Ferrão|1640–1725||
+ams|Anna Maria de Siqueira|n. 1643|frb|mvid
+frb|Francisco Rodrigues Baldaya|1615–1648|mbs2|mvei
+mvid|Maria Vidal|1617–1687|pvid|mesi
+mbs2|Miguel Baldaya Sobrinho|1580–1648||
+mvei|Maria da Veiga|1590–1649||
+pvid|Pedro Vidal|1600–1658|alpc|maff
+mesi|Mécia de Siqueira|1604–1648|frsi|anpi
+alpc|Alonso Pérez Calhamares|1573–1628||
+maff|Maria Affonso|1580–1662|gaff|maga
+frsi|Francisco de Siqueira|1570–1648|ggil|agal
+anpi|Anna Pires|1584–1668|spm|mfer
+ggil|Gonçalo Gil|n. 1535||
+agal|Ana Galila|n. 1535||
+mgm|Maria de Godoy Medeiros|n. 1707|agm1|jcar
+agm1|Antônio de Godoy de Medeiros|1680–1734|agmm|cmed
+jcar|Joanna Cardozo|n. 1685||
+agmm|Antônio de Godói Moreira e Mendonça|1635–1724|mgod|cms
+cmed|Catarina de Medeiros|1645–1695|mlm|cpr2
+mgod|Melquior de Godói|1598–1649|bgod|pmor
+cms|Catarina de Mendonça de Siqueira|1615–1654|fmen|mdin
+mlm|Sargento-mor Matias Lopes, o Moço|n. 1602|mlop|cmed0
+mlop|Sargento-mor Matias Lopes|1570–1651||
+cmed0|Catharina de Medeiros|1572–1629|spm|mfer
+cpr2|Catarina do Prado|n. 1609|jgc|cpr1
+bgod|Balthazar de Godoy|1561–1628||
+pmor|Paula Moreira|1571–1623|jmor|isv2
+jmor|Jorge Moreira|1525–1600||
+isv2|Isabel Velho|1535–1590|grod|isv
+fmen|Francisco de Mendonça|1575–1630|dgo0|cmen
+mdin|Maria Diniz|1592–1616|ddi2|cdin
+ddi2|Domingos Dias|n. 1570|ddia|mcha
+cdin|Clara Diniz|n. 1574|crdi|mcam
+crdi|Cristóvão Diniz|||
+mcam|Maria Camacho|||
+jgc|João Gago da Cunha|1573–1636|hcun|fgag
+cpr1|Catarina do Prado|1571–1649|jprado|fvic
+hcun|Henrique da Cunha|1535–1580||
+fgag|Filipa Gago|n. 1533||
+jprado|João do Prado, o Velho|1540–1597||
+fvic|Filipa Vicente|n. 1545|pvic|mfar
+pvic|Pedro Vicente|1510–1585||
+mfar|Maria de Faria|1515–1590||
+spm|Salvador Pires, o Moço|1533–1592|spv|mrod
+mfer|Mécia Fernandes|1557–1625|afer|aro
+spv|Salvador Pires, o Velho|||
+mrod|Maria Rodrigues|||
+afer|Antônio Fernandes|||
+aro|Antônia Rodrigues|||
+mbl|Manoel de Brito Leme|1717–1784|dbb|mleme|l
+lfp|Luzia da Fonseca Pinto|c. 1720–1792|mdd|ljm|l
+dbb|Domingos Bicudo de Brito|n. 1673|fbb|lla|l
+fbb|Fernando Bicudo de Brito|1629–1688|abic|mbri
+lla|Luzia Leme de Alvarenga|1635–1690|falv|lleme
+abic|Antônio Bicudo|n. 1580|abc|izr
+mbri|Maria de Brito|1590–1650|dpir|izb
+dpir|Diogo Pires|1570–1638|spm|mabr
+izb|Izabel de Brito|1570–1650||
+mabr|Maria Brito|n. 1542||
+falv|Capitão Francisco de Alvarenga|1587–1675|ara|anri
+ara|Antônio Rodrigues de Alvarenga|1550–1614|balv|memo
+anri|Ana Ribeiro|1562–1647|erb|mgf
+balv|Baltazar de Alvarenga|n. 1529|basa|cvaz
+memo|Mécia Monteiro|1530–1610|gmon|cdi0
+basa|Bernardo Annes Soeiro|1500–1543||
+cvaz|Cecília Vaz|1509–1565||
+gmon|Gaspar Monteiro|n. 1495||
+cdi0|Catarina Dias|n. 1505||
+erb|Estêvão Ribeiro Baião Parente|n. 1533||
+mgf|Magdalena Fernandes|1537–1614||
+lleme|Luzia Leme|1590–1653|alem|idi
+alem|Aleixo Leme|1564–1629|best|lel
+idi|Inês Dias|1562–1655|ddia|mcha
+best|Brás Esteves|1520–1615|prod|
+prod|Paulo Rodrigues|1470–1560||
+lel|Leonor Leme|1540–1633|ple|luf|l
+ple|Pedro Leme|1507–1600|antl||l
+luf|Luzia Fernandes|1514–1560|fann|
+fann|Fernando Annes|m. 1542||
+antl|Antão Leme|1486–1566|antol|cbar|l
+antol|Antônio Leme|n. 1457|ml2|leor|l
+cbar|Catarina de Barros|1470–1526|pgc|ibar|l
+pgc|Pedro Gonçalves da Clara|m. 1508||
+ibar|Isabel de Barros||lvd|cbg
+lvd|Lopo Vaz Delgado|n. 1420||
+cbg|Catarina de Barros|n. 1425||
+ml2|Martim Leme (Maerten Lem), de Bruges|1425–1485|ml1|jbar|l
+leor|Leonor Rodrigues||||l
+ml1|Maerten Lem|1385–1426|wlem|cvb
+jbar|Joana Barroso|1388–1442||
+wlem|Willem Lem|1350–1440|blem|kvb
+cvb|Claartje van Beernem|1360–1405||
+blem|Boudewijn Lem|m. 1400|glem|mkon
+kvb|Katheline van Beernem|1315–1393||
+glem|Gilles Lem|n. 1285||
+mkon|Marquerite Kondembroeck|||
+mleme|Maria Leme|m. 1760|aac|ialm
+aac|Antônio de Almeida Cabral|n. 1679|mbb2|tfal
+ialm|Ignacia de Almeida|1670–1713|tlara|mapi
+mbb2|Manuel Bicudo de Brito|1635–1718|jbb|anr2
+tfal|Tomásia Falcão de Almeida Cabral|1660–1707|aac0|msf
+jbb|João Bicudo de Brito|1613–1676|abic|mbri
+anr2|Ana Ribeiro|1611–1686|falv|lleme
+aac0|Antônio de Almeida Cabral|1640–1669|ldl|acab
+msf|Maria da Silva Falcão|1637–1674|fff|msil
+ldl|Luís Dias Leme|m. 1668||
+acab|Ana Cabral|m. 1643|pac|smor
+pac|Pedro Álvares Cabral (não é o navegador)|||
+smor|Susana Moreira|||
+tlara|Tomé de Lara de Almeida|1643–1733|lct|mlara
+mapi|Maria de Almeida Pimentel|1648–1701|aap|lpb
+lct|Lourenço Castanho Taques, o Velho|1610–1671|ptaq|apr2
+ptaq|Pedro Taques|1575–1644|ftaq|iir
+apr2|Ana de Proença||aproe|mcast
+ftaq|Francisco Taques Pompeu|n. 1541||
+iir|Ignez Isabel Rodrigues|1555–1591||
+mlara|Maria de Lara|1610–1670|dlar|mfm
+dlar|Diogo de Lara|1590–1665|dol|
+dol|Diego Ordóñez de Lara|1550–1602||
+mfm|Madalena Fernandes de Moraes|1590–1665|pma|lped
+pma|Pedro de Moraes de Antas|1561–1648|bma|bra
+lped|Leonor Pedroso|m. 1636|erb|mgf
+bma|Baltasar de Moraes de Antas|1535–1600|pma0|iant
+bra|Brites Rodrigues Anes|1543–1604|jas|mago
+pma0|Pedro de Moraes de Antas|1500–1575||
+iant|Inês de Antas|1502–1555||
+jas|Joanne Annes Sobrinho|1525–1593||
+mago|Maria Gonçalves|1525–1572||
+aap|Capitão Antônio de Almeida Pimentel|1622–1653|bap|sap
+bap|Bernardo de Almeida Pimentel|n. 1590||
+sap|Senhora Almeida Pimentel|n. 1600||
+lpb|Lucrécia Pedroso de Barros|1622–1648|pvb|lule
+pvb|Capitão Pedro Vaz de Barros|1579–1644|jped|jvb
+lule|Luzia Leme|1587–1655|fdp|lucl
+fdp|Fernão Dias Paes|1535–1605|ple|idp0
+lucl|Lucrécia Leme|m. 1645|best|lel
+jped|Jerônimo Pedroso|1545–1596|apb0|bmen
+jvb|Joana Vaz de Barros|1545–1580|rbar|
+apb0|Antônio Pedroso Barros|n. 1525||
+bmen|Bernarda Mendez|n. 1530||
+rbar|Reinaldo de Barros|n. 1510||
+idp0|Isabel Dias Paes|1505–1540|fdp0|mcun
+fdp0|Fernando Dias Paes|n. 1495||
+mcun|Maria da Cunha|n. 1480||
+mdd|Manuel Dias Delgado|1691–c. 1770|mdd0|ico1|l
+ljm|Leonor Jorge Moreira de Godoy|1684–1770|mfpi|jant|l
+mdd0|Manuel Dias Delgado|1655–1722|add|agr
+ico1|Isabel da Costa|1657–1711|mfp|ico2
+add|Antonio Dias Delgado|n. 1630||
+agr|Agostinha Rodrigues|||
+mfp|Manuel Fernandes Preto|1630–1675|sfp|apn2
+ico2|Isabel da Costa|n. 1635|fso|ico3
+sfp|Sebastião Fernandes Preto|1586–1650|gfp|dant
+apn2|Ana de Pinha|1589–1661|bpc|ilop
+gfp|Gaspar Fernandes Pinto|1560–1600|fdpi|mpir
+dant|Domingas Antunes|1570–1624|apre|aal
+fdpi|Francisco Dias Pinto|||
+mpir|Maria Pires|||
+apre|Antônio Preto|||
+aal|Anna Antunes Lage|||
+bpc|Brás de Piña Cortez|1560–1630||
+ilop|Isabel Lopes|1570–1643||
+fso|Capitão Francisco Sutil de Oliveira|1590–1662|fss|guio|l
+ico3|Isabel da Costa|1601–1684|jcl|ica|l
+fss|Francisco Sutil de Siqueira|n. 1558||
+guio|Guiomar de Oliveira|n. 1562||
+jcl|João da Costa Lima|1559–1639|||l
+ica|Inês Camacho|m. 1623|dlc|acam|l
+dlc|Domingos Luís, o Carvoeiro|1540–1615|lolu|ledo|l
+acam|Ana Camacho|c. 1550–1613|||l
+lolu|Lourenço Luís||||l
+ledo|Leonor Domingues||||l
+mfpi|Manuel da Fonseca Pinto|1668–1696|sefp|ljg
+jant|Juliana Antunes|1665–1730|scg|cpr3
+sefp|Sebastião da Fonseca Pinto|1636–1719|mmar|mfon
+ljg|Leonor Jorge de Godói|1638–1679|bgm|mjor
+mmar|Manuel Martins|n. 1605|fmrt|ilui
+mfon|Maria da Fonseca|n. 1610|dfon|cpes
+fmrt|Francisco Martins|||
+ilui|Izabel Luiz|1585–1631||
+dfon|Diogo da Fonseca|m. 1650||
+cpes|Catarina Pestana|1575–1654||
+bgm|Capitão Baltasar de Godoy Moreira|1602–1679|bgod|pmor
+mjor|Maria Jorge|1611–1684|fjor|yma
+fjor|Francisco Jorge|1580–1647|jopi|vcab
+yma|Ysabel Martinez|1573–1661|fmb|anto
+jopi|Jorge Pires|||
+vcab|Violante Cabral|||
+fmb|Francisco Martinez Bonilla|||
+anto|Antonia González|||
+scg|Coronel Simão da Cunha Gago|1632–1687|acg|mmir
+cpr3|Catarina Portes del-Rei|1635–1687|jpr|juac
+acg|Antônio da Cunha Gago|1600–1671|hcg|cunh
+mmir|Marta de Miranda|1610–1668|mamir|mpra
+hcg|Henrique da Cunha Gago|1560–1624|hcun|fgag
+cunh|Catarina de Unhate|1582–1613|dun|mnun
+dun|Diego de Uñate|||
+mnun|Maria Nunes|||
+mamir|Miguel de Almeida de Miranda|1580–1659||
+mpra|Maria do Prado|1580–1670|jprado|fvic
+jpr|Capitão-mor João Portes del-Rei|1610–1674|hder|mjac
+juac|Juliana Antunes Cardoso|n. 1605|jpp|cdgu
+hder|Capitão-mor Homem d’El-Rei|1581–1633|fhr|claf
+mjac|Maria Jacques de Abreu|1584–1646|afv|ijab
+fhr|Capitão Francisco Homem d’El-Rei|||
+claf|Clara Afonso|||
+afv|Antônio Fernandes|||
+ijab|Isabel Jaques de Abreu|||
+jpp|Capitão José Preto Pimentel|1570–1653|apre|aal
+cdgu|Catarina Dias Guedes|1587–1653|gvg|fcar
+gvg|Gaspar Vaz Guedes|||
+fcar|Francisca Cardoso|||
+zeca|Coronel Zeca Batista|1856–1910|teo|efi
+fran|Francisca de Siqueira|1857–1935|mbarb|mla
+teo|Comendador Teodoro da Silva Batista|1800–1868|jbm|eul
+efi|Efigênia Pereira de Siqueira Leal|n. c. 1820|jpl|aes
+jbm|João Batista de Matos|n. 1760|csm|rmc
+eul|Eulália da Conceição Pereira|n. 1763|ipc|mab
+csm|Caetano da Silva Matos|1736–1770|jmat|mjes
+rmc|Rita Maria da Conceição|n. 1740|ffa|mfm2
+jmat|João de Matos|n. 1700||
+mjes|Maria de Jesus|n. 1698|mfre|anam
+mfre|Manuel Freire|||
+anam|Ana Maria|n. 1674||
+ffa|Francisco de Faria Albernaz|n. 1692|fjp|mfa
+mfm2|Maria Francisca Moreira|n. 1720||
+fjp|Francisco Jorge Paes|1655–1729||
+mfa|Maria de Faria Albernaz|1668–1750|sfa|frd
+sfa|Salvador de Faria Albernaz|1625–1701|afa|ccis
+frd|Francisca Ribeiro Duarte|n. 1631|jrib|mlar
+afa|Antônio de Faria Albernaz|1595–1663|jgo|ifa
+ccis|Catarina de Cisneiros|1605–1641|sfe|viro
+jrib|Januário Ribeiro|1590–1639|esr|mdu
+mlar|Marina de Lara|n. 1604|mgl|mch2
+jgo|João Gonçalves|n. 1540||
+ifa|Isabel de Faria Albernaz|n. 1558||
+sfe|Salvador Fernandes|1550–1619||
+viro|Violante da Rocha|1575–1628||
+esr|Estêvão Ribeiro|1560–1620|erb|mgf
+mdu|Maria Duarte|n. 1565|jas|isdu
+isdu|Isabel Duarte|||
+mgl|Manuel Godinho de Lara|1572–1655|fgl|jofe
+fgl|Francisco Godinho de Lara|||
+jofe|Joana Fernandes|||
+mch2|Maria de Chaves|n. 1577|ddia|mcha
+ipc|Inácio Pereira do Couto|1715–1798|cpv|isdo
+cpv|Custódio Pereira Velho||doma|ape
+isdo|Isabel Domingues||pdo|apo
+doma|Domingos Manoel||jman|cafr
+ape|Ângela Pereira||sper|caf2
+pdo|Pedro Domingues|||
+apo|Apolônia Dias|||
+jman|João Manoel|||
+cafr|Catarina Francisca|||
+sper|Sebastião Pereira|||
+caf2|Caterina Francisca|||
+mab|Maria Antônia Barbosa|1726–1820|acgu|izs
+acgu|Antônio da Cunha Guedes|1705–1734|mgc|mgus
+izs|Izabel da Silva||mcs|hsil
+mgc|Miguel Garcia da Cunha|n. 1670|grm|cun2
+mgus|Maria de Gusmão|n. 1677|dvs|mgu0
+mcs|Manoel da Cruz Silva|1675–1745|jrsi|icru
+hsil|Helena da Silva|n. 1698|bel2|mlco
+grm|Garcia Rodrigues Moniz|1630–1700|mgv|mmc
+cun2|Catarina de Unhate|1642–1691|acg|mmir
+dvs|Domingos Vaz de Siqueira|1660–1757|gvc|vsi
+mgu0|Maria de Gusmão|n. 1646|lpg|vcf
+jrsi|João Ribeiro da Silva|n. 1667||
+icru|Izabel da Cruz|n. 1669||
+bel2|Brás Esteves Leme|1627–1702|bel1|mbb1
+mlco|Maria da Luz Correia|n. 1662|saco|hes
+mgv|Manoel Garcia Velho|1600–1659|grv1|cdia|l
+mmc|Maria Moniz da Costa|1614–1659|mca0|mmc0
+mca0|Manuel Correa|1573–1620||
+mmc0|Maria Moniz da Costa|1574–1650||
+gvc|Capitão Gaspar Vaz da Cunha|n. 1627|crcu|mvc
+vsi|Victória de Siqueira|1631–1702|lsi|maro
+crcu|Cristóvão da Cunha|1604–1665|hcg|cunh
+mvc|Mécia Vaz Cardoso|1603–1667|gvg|fcar
+lsi|Lourenço de Siqueira|1583–1633|asiq|vnp
+maro|Margarida Rodrigues|1595–1634|grv1|cdia
+lpg|Luís Peres de Gusmão|n. 1618|adgu|supe
+vcf|Violante Cardoso Fragoso|n. 1625|blf|mcma
+adgu|Agostinho de Gusmão|||
+supe|Susana Peres|n. 1593||
+blf|Balthazar Lopes Fragoso|1598–1635|alo|
+alo|Antonio Lopes|||
+mcma|Mariana Cardoso Madeira|1609–1653|pmad|viol
+pmad|Pedro Madeira|||
+viol|Violante Cardoso|||
+bel1|Braz Esteves Leme|1597–1657|ple2|hpra
+mbb1|Margarida Bicudo de Brito|1610–1675|abic|mbri
+ple2|Pedro Leme|1570–1640|best|lel
+hpra|Helena do Prado|1572–1627|jprado|fvic
+saco|Salvador Correia|n. 1636|bcor|iad
+hes|Helena da Silva|n. 1642|aber|dori
+bcor|Capitão Baltazar Correia|n. 1608|fac|mago2
+iad|Isabel Affonso Dias|1618–1641|pasd|firo
+aber|André Bernardes|n. 1600|jber|hego
+dori|Domingas Ribeiro|1614–1667|jpra2|mds2
+mago2|Margarida Gonçalves|||
+pasd|Pascoal Dias|||
+firo|Filipa Rodrigues|||
+jber|João Bernardes|||
+hego|Helena Gonçalves|||
+jpra2|João do Prado|||
+mds2|Maria da Silva|||
+jpl|João Pereira Leal|1805–1841|ipl|mmp
+aes|Ana Eufrásia de Siqueira|1807–1868|jgs|mpc
+ipl|Inácio Pereira Leal|n. 1780|ipl0|maj
+mmp|Maria Madalena Pereira|n. 1782||
+ipl0|Inácio Pereira Leal|n. 1750|apl|afm
+maj|Madalena Andreza de Jesus|1729–1837|sst|frj
+apl|Antônio Pereira Leal|1725–1819|mper|mro2
+afm|Antônia de Freitas Menezes|n. 1730||
+sst|Sebastião Silva Tomé|n. 1672||
+frj|Francisca Ribeiro de Jesus|||
+mper|Manuel Pereira||dper|mafe
+mro2|Maria Rodrigues|n. 1675|mrod2|mrod3
+dper|Domingos Pereira|n. 1670||
+mafe|Margarida Fernandes|||
+mrod2|Manuel Rodrigues|||
+mrod3|Maria Rodrigues|||
+mbarb|Comendador Manuel Barbo de Siqueira|1819–1899|jgs|mpc
+mla|Maria Luíza Abrantes|1829–1912|blp|fca
+blp|Capitão Brás Luís de Pina|n. 1790||
+fca|Francisca da Costa Abrantes|1795–1873|sfca|mtc
+sfca|Sargento-mor Francisco da Costa Abrantes|m. 1828|joacp|daes
+joacp|João da Costa Pereira|||
+daes|Delfina Antônia do Espírito Santo|||
+mtc|Maria Tomázia da Conceição|n. 1764|rsm|msp
+rsm|Capitão Roque da Silva Moreira|1720–1801|amore|msag
+msp|Maria Sátira Pereira|1738–1793|ipc|mab
+amore|Antônio Moreira|1666–1734|dpm|amme
+msag|Maria da Silva Aguiar|1675–1738|rrc|bsa
+dpm|Diogo Pires Moreira|n. 1631|fac|gual
+amme|Ana Maria de Medeiros|1632–1705|anme|leog
+rrc|Roque Rodrigues Cardoso|||
+bsa|Brígida Sobrinha de Aguiar|||
+fac|Capitão Francisco Álvares Correia|1585–1670|gafc|maol
+gual|Guiomar de Alvarenga|1617–1677|mara2|gcas
+gafc|Gaspar Fernandes Correia|n. 1560||
+maol|Maria Oliveira|n. 1560||
+mara2|Manuel Rodrigues|1580–1674||
+gcas|Guiomar de Castilho|n. 1590||
+anme|Antônio de Medeiros|1595–1689||
+leog|Leonor Gomes|1607–1691|jogo|pagn
+jogo|João Gomes|1560–1620||
+pagn|Paula Gonçalves|m. 1639||
+jgs|Capitão José Gomes de Siqueira|1785–1863|jbo|ars
+mpc|Maria da Penha Campos|1777–1840|ajc|atc
+jbo|Tenente João Bonifácio de Mendonça Gouveia|1753–1791|jgg|mbs
+ars|Ana Rosa de Siqueira|1747–1831|gcl|mpcl
+jgg|Capitão José Gomes de Gouveia|1717–1776|jgg0|mns
+mbs|Maria Barbosa da Silva|n. 1717|dvg|mbar
+jgg0|José Gomes de Gouveia|1686–1731|mgom|fpi
+mns|Maria Nunes de Siqueira|1698–1773|jns|alm
+mgom|Manuel Gomes|n. 1655|mgo0|cval
+fpi|Francisca Pires|n. 1655|fdf|ipi
+mgo0|Manuel Gomes|n. 1625||
+cval|Catarina Valente|n. 1629||
+fdf|Francisco Dias Frade|n. 1625||
+ipi|Isabel Pires|n. 1629||
+jns|Capitão José Nunes de Siqueira|1646–1705|mnsi|cpr4
+alm|Ana Luís Monteiro|1650–1701||
+mnsi|Capitão Manuel Nunes de Siqueira||annu|mmac
+cpr4|Catharina do Prado|1625–1654|drv|lcun
+annu|Antonio Nunes|1560–1612|atnu|mrsi
+mmac|Maria Maciel|1572–1612|jtm|pcam
+atnu|Antão Nunes|||
+mrsi|Maria de Siqueira|||
+jtm|João Tourinho Maciel|||
+pcam|Paula Camacho|||
+drv|Domingos Rodrigues Velho||grod|isv
+lcun|Luzia da Cunha|1602–1638|jgc|cpr1
+dvg|Domingos Vaz Guedes||dvs|mgu0
+mbar|Mariana Barbosa|n. 1700|brc|lra
+brc|Baltasar do Rego Calheiros|1669–1735|arb|mbrl
+lra|Luzia Rodrigues|m. 1756|fag|mapr
+arb|Antônio Raposo Barreto|1627–1684|dbr|brap
+mbrl|Maria de Brito Leme|n. 1635|bel1|mbb1
+dbr|Diogo Barbosa do Rego|1594–1661||
+brap|Branca Raposo|1595–1658|arvo|igo2
+arvo|Antônio Raposo, o Velho|||
+igo2|Isabel de Góes|||
+fag|Capitão Francisco de Almeida Gago|1646–1743|bsan|pcun
+mapr|Mariana do Prado|1660–1743|fbr|lrp2
+bsan|Bernardo Sanches|n. 1592|balm|pfr
+balm|Balthazar de Almeida|||
+pfr|Petronilha de Freitas|||
+pcun|Paula da Cunha|1618–1683|jgc|cpr1
+fbr|Capitão Francisco Borges Rodrigues|1627–1685|fbo|hero
+lrp2|Luzia Rodrigues do Prado|1636–1727|frfo|afur
+fbo|Francisco Borges|||
+hero|Helena Rodrigues|||
+frfo|Francisco Rodrigues|||
+afur|Antônia Furtado|||
+gcl|Gaspar Correa Leite|1710–1761|cgcl|mlp
+mpcl|Manuela Perpétua de Cerqueira Leite|1732–1803|fpb|arl
+cgcl|Capitão Gaspar Corrêa Leite|1670–1748|plm|anr3
+mlp|Maria Leite Pedroso|1684–1748|pvb2|mlmq
+plm|Capitão Paschoal Leite de Miranda|1625–1689|arm|potl
+anr3|Anna Ribeiro|n. 1633|sfc|anr4
+sfc|Sebastião Fernandes Corrêa|1587–1658|gfco|mgo3
+anr4|Anna Ribeiro|1595–1640|sfre|mped
+gfco|Gaspar Fernandes Corrêa|n. 1560|bfer|caro
+bfer|Brás Fernandes|||
+caro|Catarina Rodrigues|||
+mgo3|Maria Gonçalves|n. 1565|||
+sfre|Sebastião de Freitas|1565–1644||
+mped|Maria Pedroso|1575–1666|ara|anri
+pvb2|Pedro Vaz de Barros|1644–1695|apb|mpm
+mlmq|Maria Leite de Mesquita|1650–1732|drm|mlei
+apb|Antônio Pedroso de Barros|1614–1652|pvb|lule
+mpm|Maria Pires de Medeiros|1622–1651|sapm|imo
+sapm|Salvador Pires de Medeiros|1570–1640|spm|mfer
+imo|Inês Monteiro de Alvarenga|1595–1672|ara|anri
+drm|Domingos Rodrigues de Mesquita|1611–1699||
+mlei|Maria Leite|1611–1669|pdpl|mle0
+pdpl|Pedro Dias Paes Leme|1578–1633|fdp|lucl
+mle0|Maria Leite|1590–1667|pasl|idp
+fpb|Fernando Paes de Barros|1700–1755|mcp|bbar
+arl|Ângela Ribeiro Leite|1713–1749|flr|mcpa
+mcp|Manuel Correia Penteado|1660–1745|frp|clm
+bbar|Beatriz de Barros|1669–1745|pvb2|mlmq
+frp|Francisco Rodrigues Penteado|m. 1673|mcor|
+mcor|Manoel Corrêa|1600–1634||
+clm|Clara Leite de Miranda|1621–1692|arm|potl
+flr|Francisco Leite Ribeiro|1673–1726|plm|anr3
+mcpa|Maria de Cerqueira Paes|n. 1687|dgmo|cmc
+dgmo|Diogo Gonçalves Moreira|m. 1706|gor|amor
+cmc|Catarina de Miranda César|1659–1736|fcm|aph
+gor|Gaspar Gonçalves Ordonho|1615–1671|dgo|alop
+amor|Anna Moreira|1601–1692|alfj|mgmo
+alfj|Alferes João Jorge|||
+mgmo|Maria Gomes Moreira|||
+fcm|Francisco César de Miranda|1615–1669|afmi|adi
+aph|Ana Peres de Herédia|n. 1635|jmh|brpa
+afmi|Afonso de Miranda|||
+adi|Andresa Dias|||
+jmh|João Martins de Herédia|||
+brpa|Brígida Paes|||
+ajc|Antônio José de Campos|1748–1795|aab|isam|l
+aab|António de Abrunhosa|n. 1720|aab0|mcol
+isam|Isabel de Almeida|n. 1730|mlpe|asem
+aab0|António de Abrunhosa|n. 1704||
+mcol|Maria Coelho|n. 1706||
+mlpe|Manuel Lopes|||
+asem|Antônia Semedo|||
+atc|Ana Timótea Curado|n. 1741|jgcu|mca|l
+jgcu|Tenente José Gomes Curado|1716–1756|mmart|mgme|l
+mca|Maria Cerqueira de Assunção|1719–1776|ccab|mpf|l
+mmart|Manoel Martins|n. 1680|amart|mlui
+mgme|Maria Gomes|n. 1696|scur|ijoa
+amart|Antonio Martins|||
+mlui|Maria Luís|||
+scur|Sebastião Curado|n. 1647||
+ijoa|Isabel João|n. 1651||
+ccab|Tenente-coronel Clemente da Costa de Abreu|1689–1768|jcc|mdla
+jcc|José Carvalho da Costa|n. 1650||
+mdla|Mariana da Luz Abreu|n. 1660||
+mpf|Maria Pinheiro da Fonseca|n. 1693|mpfo|cca
+mpfo|Manuel Pinheiro da Fonseca|n. 1660|jrf|apr
+cca|Catarina Correia de Azevedo|n. 1675|lcr|mpaz
+jrf|Capitão João Rodrigues da Fonseca|1615–1670|drfo|falv2
+drfo|Domingos Rodrigues da Fonseca|1590–1638||
+falv2|Francisca de Alvelos|n. 1592||
+apr|Antônia Pinheiro Raposo|1634–1699|art|llb|l
+art|Antônio Raposo Tavares|1598–1659|fvt|fpc|l
+llb|Lucrécia Leme Borges de Cerqueira||sbc|lel3|l
+fvt|Fernão Vieira Tavares||||l
+fpc|Francisca Pinheiro da Costa Bravo||||l
+sbc|Simão Borges de Cerqueira|||
+lel3|Leonor Leme|||
+lcr|Lourenço Correia Ribeiro|1638–1710|serr|izan
+mpaz|Maria Pereira de Azevedo|1642–1710|apa|vmi
+apa|Capitão Antônio Pereira de Azevedo|n. 1596|mazn|mpe2
+vmi|Virginia Missel|n. 1626|jmg|coli
+mazn|Manuel de Azevedo|||
+mpe2|Maria Pereira|||
+jmg|João Missel Gigante|||
+coli|Constança de Oliveira|||

@@ -1,0 +1,29 @@
+// Altura = ano de nascimento (estimado quando falta). Posição no plano = simulação de forças. Saída: dados.json
+import fs from 'fs';
+const rows=fs.readFileSync('pessoas.txt','utf8').trim().split('\n').map(l=>{const f=l.split('|');while(f.length<6)f.push('');return f});
+const res=Object.fromEntries(fs.readFileSync('resumos.txt','utf8').trim().split('\n').map(l=>{const i=l.indexOf('|');return[l.slice(0,i),l.slice(i+1)]}));
+const P=Object.fromEntries(rows.map(r=>[r[0],r]));
+const gen={renato:0},kid={},ord=['renato'];for(let i=0;i<ord.length;i++)for(const p of[P[ord[i]][3],P[ord[i]][4]])if(p&&!(p in gen)){gen[p]=gen[ord[i]]+1;kid[p]=ord[i];ord.push(p)}
+const Y={renato:1998,mae:1973};
+for(const k of ord.slice(2)){const d=P[k][2],m=d.match(/\d{4}/),c=Y[kid[k]];let y=m?+m[0]:c-29;if(m&&/^m\./.test(d))y-=58;if(/^casou/.test(d))y-=25;if(m&&!/^m\./.test(d)&&/^\d{4}$/.test(d)===false&&/–/.test(d)===false&&!/^(n\.|c\.|casou)/.test(d))y=c-29;Y[k]=Math.max(Math.min(y,c-20),c-58)}
+const wt={};for(const k of[...ord].reverse()){wt[k]=(wt[k]||0)+1;if(kid[k])wt[kid[k]]=(wt[kid[k]]||0)+wt[k]}
+const ch={};for(const k of ord)if(kid[k])(ch[kid[k]]??=[]).push(k);
+let s=5;const R=()=>(s=(s*16807)%2147483647)/2147483647;
+const X={},Z={};X.renato=Z.renato=0;
+// leque inicial: cada ramo recebe uma fatia do círculo do tamanho dele
+const fan=(k,a0,a1,r)=>{const c=ch[k]||[],t=c.reduce((q,x)=>q+wt[x]**.8,0);let a=a0;for(const x of c){const w=(a1-a0)*wt[x]**.8/t,m=a+w/2,big=wt[k]>620;const rr=big?r+.02:r+.34;X[x]=Math.cos(m)*rr;Z[x]=Math.sin(m)*rr;fan(x,a,a+w,rr);a+=w}};fan('renato',0,Math.PI*2,0);
+const n=ord.length,ix=Object.fromEntries(ord.map((k,i)=>[k,i])),K=1/62,y=ord.map(k=>(2000-Y[k])*K),x=ord.map(k=>X[k]+R()*.05),z=ord.map(k=>Z[k]+R()*.05),par=ord.map(k=>kid[k]?ix[kid[k]]:-1),w=ord.map(k=>wt[k]);
+const trunk=ord.map(k=>wt[k]>600);
+const TOT=1100;for(let it=0;it<TOT;it++){const q=1-it/TOT,fx=new Float64Array(n),fz=new Float64Array(n);
+  for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const dy=(y[i]-y[j])*1.15;if(Math.abs(dy)>1.5)continue;const dx=x[i]-x[j],dz=z[i]-z[j],d2=dx*dx+dz*dz+dy*dy+.004;if(d2>2.6)continue;const f=.0105/d2/Math.sqrt(d2+.02);fx[i]+=dx*f;fz[i]+=dz*f;fx[j]-=dx*f;fz[j]-=dz*f}
+  for(let i=1;i<n;i++){const p=par[i],dx=x[p]-x[i],dz=z[p]-z[i],d=Math.hypot(dx,dz)||1e-6,L=trunk[i]?.05:.30,f=(d-L)/d*.13;fx[i]+=dx*f;fz[i]+=dz*f;fx[p]-=dx*f*.35;fz[p]-=dz*f*.35;const r=Math.hypot(x[i],z[i]);fx[i]-=x[i]*.0035;fz[i]-=z[i]*.0035;if(r>4.3){fx[i]-=x[i]/r*(r-4.3)*.2;fz[i]-=z[i]/r*(r-4.3)*.2}}
+  for(let i=1;i<n;i++){const l=Math.hypot(fx[i],fz[i]),c=Math.min(l,.12*q+.004)/(l||1);x[i]+=fx[i]*c;z[i]+=fz[i]*c;if(trunk[i]){x[i]*=.8;z[i]*=.8}}
+  // nos últimos passos, limita só as viradas fortes e os galhos quase deitados
+  if(q<.45){const k=1-q/.45;for(let i=1;i<n;i++){if(trunk[i])continue;const p=par[i],dy=y[i]-y[p];let vx=0,vz=0;if(p>0){const g=par[p],h=y[p]-y[g];vx=(x[p]-x[g])/h;vz=(z[p]-z[g])/h}const ux=(x[i]-x[p])/dy,uz=(z[i]-z[p])/dy;let ex=ux-vx*.9,ez=uz-vz*.9;const e=Math.hypot(ex,ez),em=1.05;if(e>em){ex*=em/e;ez*=em/e}let nx=vx*.9+ex,nz=vz*.9+ez;const u=Math.hypot(nx,nz),um=1.75;if(u>um){nx*=um/u;nz*=um/u}x[i]+=(x[p]+nx*dy-x[i])*k;z[i]+=(z[p]+nz*dy-z[i])*k}}}
+// ramos de fora caem um pouco, como copa
+for(let i=0;i<n;i++){const r=Math.hypot(x[i],z[i]);y[i]-=r*r*.012}
+const f3=v=>+v.toFixed(3),g=ord.map(k=>gen[k]);
+const out=ord.map((k,i)=>[k,P[k][1],P[k][2],P[k][5],g[i],par[i],f3(x[i]),f3(y[i]),f3(z[i]),w[i],[P[k][3],P[k][4]].filter(Boolean).map(p=>ix[p])]);
+fs.writeFileSync('dados.json',JSON.stringify({p:out,r:res,k:K}));
+let near=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(Math.hypot(x[i]-x[j],y[i]-y[j],z[i]-z[j])<.09)near++;
+console.log(n,'pessoas; altura',f3(Math.max(...y)),'raio',f3(Math.max(...x.map((v,i)=>Math.hypot(v,z[i])))),'muito juntos',near,'mais antigo',Math.min(...Object.values(Y)));
