@@ -17,7 +17,7 @@
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#050914;color:var(--ink);font:19px/1.45 "Alegreya Sans",system-ui,sans-serif}
 button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}p{margin:0}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:3px}
-#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}#c:active{cursor:grabbing}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:move}#c.over{cursor:grab}#c.pull{cursor:grabbing}
 #labs{position:fixed;inset:0;overflow:hidden;pointer-events:none}
 .nm,.yr{position:absolute;left:0;top:0;white-space:nowrap;opacity:0;will-change:transform}
 .nm{font-size:17px;line-height:1.4;color:#dfe6f5;text-shadow:0 0 5px #050914,0 0 10px #050914,0 0 2px #050914;visibility:hidden}.nm.on{visibility:visible}
@@ -33,9 +33,12 @@ h1 button{padding:10px 0}
 #menu h2{font:500 21px/1.2 Alegreya,Georgia,serif;margin:18px 0 4px}
 #ways button,#hits button{display:block;width:100%;text-align:left;padding:9px 0;min-height:44px}#hits small{color:var(--soft);margin-left:8px;font-size:17px}#hits p{padding:12px 0}
 #ways button:hover,#hits button:hover,.rel button:hover{color:var(--gold)}
-.leg{margin-top:12px;padding-top:12px;border-top:1px solid #26344f;color:var(--soft);font-size:17px}.leg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px}.leg a{color:var(--gold)}
-#foot{position:fixed;left:20px;right:20px;bottom:calc(16px + env(safe-area-inset-bottom));color:var(--soft);font-size:18px;text-align:center;pointer-events:none;transition:opacity .4s;text-shadow:0 0 8px #050914}
-.sel #foot,.trip #foot{opacity:0}
+.more{margin-top:12px;padding-top:14px;border-top:1px solid #26344f}.more a{color:var(--gold)}
+#leg{position:fixed;left:20px;bottom:calc(16px + env(safe-area-inset-bottom));margin:0;padding:0;list-style:none;font-size:17px;line-height:1.55;color:#cfd8ea;text-shadow:0 0 6px #050914,0 0 12px #050914;pointer-events:none;transition:opacity .4s;z-index:2}
+#leg::before{content:'';position:absolute;z-index:-1;inset:-46px -60px -40px -40px;background:radial-gradient(ellipse at 20% 70%,rgb(5 9 20/.82) 35%,transparent 72%)}
+#leg li{display:flex;align-items:center;gap:10px}#leg svg{width:26px;height:18px;flex:none;overflow:visible}
+#foot{position:fixed;left:250px;right:250px;bottom:calc(16px + env(safe-area-inset-bottom));color:var(--soft);font-size:18px;text-align:center;pointer-events:none;transition:opacity .4s;text-shadow:0 0 8px #050914}
+.sel #foot,.trip #foot,.knows #foot,.near #foot,.trip #leg{opacity:0}
 #sheet{position:fixed;left:0;right:0;bottom:0;max-height:50dvh;overflow:auto;background:rgb(10 17 32/.97);border-top:1px solid #26344f;padding:18px 20px calc(20px + env(safe-area-inset-bottom));transform:translateY(102%);visibility:hidden;transition:transform .35s ease,visibility 0s .35s;z-index:4}
 #sheet.up{transform:none;visibility:visible;transition:transform .35s ease}
 #sheet h2{margin:0;font:500 30px/1.12 Alegreya,Georgia,serif;padding-right:44px}
@@ -44,10 +47,11 @@ h1 button{padding:10px 0}
 #trip{margin-top:16px;padding:11px 18px;min-height:46px;border-radius:4px;background:var(--gold);color:#241603;font-weight:700}
 .rel{margin-top:14px;display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline}.rel span{color:var(--soft)}.rel button{padding:10px 0;text-align:left;text-decoration:underline;text-decoration-color:#5a6d93;text-underline-offset:4px}
 #cap{position:fixed;left:20px;right:20px;bottom:calc(96px + env(safe-area-inset-bottom));text-align:center;pointer-events:none;visibility:hidden}
-.trip #cap{visibility:visible}#tn{font:500 clamp(31px,7vw,46px)/1.1 Alegreya,Georgia,serif;text-shadow:0 0 14px #050914,0 0 30px #050914}#td{font-size:21px;color:var(--gold);margin-top:6px;text-shadow:0 0 8px #050914}
+.trip #cap{visibility:visible}#tn{font:500 clamp(31px,7vw,46px)/1.1 Alegreya,Georgia,serif;text-shadow:0 0 14px #050914,0 0 30px #050914}#td{font-size:21px;color:var(--gold);margin-top:6px;text-shadow:0 0 8px #050914}#tm{font-size:21px;color:#ff9aa2;margin-top:2px;min-height:1.45em;text-shadow:0 0 8px #050914}
 #skip{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(26px + env(safe-area-inset-bottom));padding:12px 18px;min-height:46px;color:var(--soft);visibility:hidden;z-index:4}.trip #skip{visibility:visible}
 .trip .nm{visibility:hidden}
 [hidden]{display:none!important}
+@media(max-width:819px){.sel #leg{opacity:0}#foot{left:20px;right:20px;top:calc(64px + env(safe-area-inset-top));bottom:auto;text-align:left}}
 @media(min-width:820px){#sheet{left:auto;top:0;width:400px;max-height:none;border-top:0;border-left:1px solid #26344f;padding:78px 28px 28px;transform:translateX(102%)}#x{top:14px;right:16px}.sel #mb{visibility:hidden}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -60,11 +64,19 @@ h1 button{padding:10px 0}
   <input id="q" type="search" autocomplete="off" placeholder="Nome ou sobrenome" aria-label="Nome ou sobrenome">
   <div id="hits"></div>
   <div id="pre"><h2>Viajar até</h2><div id="ways"></div>
-  <div class="leg"><p><i style="background:#ffb857"></i>Consta em certidão</p><p><i style="background:#fff3dc"></i>Também em livro ou estudo</p><p><i style="background:#94b3ff"></i>Só no FamilySearch</p><p style="margin-top:8px"><a href="https://github.com/renagod/arvore-familia-ramos#readme" target="_blank" rel="noopener">Ler as relações em texto</a></p></div></div>
+  <p class="more"><a href="https://github.com/renagod/arvore-familia-ramos#readme" target="_blank" rel="noopener">Ler as relações em texto</a></p></div>
 </div>
-<p id="foot">Cada luz é uma pessoa. Quanto mais alto, mais antigo.</p>
+<p id="foot">Puxe a árvore para mover. Arraste o fundo para girar.</p>
+<ul id="leg" aria-label="Legenda">
+<li><svg viewBox="0 0 26 18" aria-hidden="true"><circle cx="13" cy="9" r="5" fill="#ffb857"/></svg>Pessoa citada em certidão</li>
+<li><svg viewBox="0 0 26 18" aria-hidden="true"><circle cx="13" cy="9" r="5" fill="#fff3dc"/></svg>Citada em livro ou estudo</li>
+<li><svg viewBox="0 0 26 18" aria-hidden="true"><circle cx="13" cy="9" r="5" fill="#94b3ff"/></svg>Só no FamilySearch</li>
+<li><svg viewBox="0 0 26 18" aria-hidden="true"><defs><linearGradient id="lg"><stop stop-color="#ffb35c"/><stop offset="1" stop-color="#9db4ee"/></linearGradient></defs><path d="M0 13C8 13 16 5 26 5.01" fill="none" stroke="url(#lg)" stroke-width="2.4" stroke-linecap="round"/></svg>De pais para filhos</li>
+<li><svg viewBox="0 0 26 18" aria-hidden="true"><path d="M1 6C8 13 18 13 25 6" fill="none" stroke="#ff2f45" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="11" r="1.7" fill="#ffd9d6"/></svg>Casal</li>
+<li><svg viewBox="0 0 26 18" aria-hidden="true"><path d="M13 17V2M8 7l5-5 5 5" fill="none" stroke="#a9b6d0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Mais alto, mais antigo</li>
+</ul>
 <aside id="sheet" aria-labelledby="sn"><button id="x" type="button" aria-label="Fechar">×</button><h2 id="sn"></h2><p id="sm"></p><p id="st"></p><button id="trip" type="button">Viajar do Renato até aqui</button><div id="sr"></div></aside>
-<div id="cap" aria-live="polite"><p id="tn"></p><p id="td"></p></div><button id="skip" type="button">Pular</button>
+<div id="cap" aria-live="polite"><p id="tn"></p><p id="td"></p><p id="tm"></p></div><button id="skip" type="button">Pular</button>
 <script src="x.js"></script>
 </body>
 </html>

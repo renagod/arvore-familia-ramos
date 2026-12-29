@@ -6,7 +6,7 @@ De Anápolis, em Goiás, até o cacique Tibiriçá: 667 antepassados em 23 gera�
 
 **[Abrir a árvore interativa](https://renagod.github.io/arvore-familia-ramos/)** · [Todas as relações, uma por uma](RELACOES.md) · [O que se sabe de cada um](HISTORIAS.md)
 
-Na página, cada luz é uma pessoa e a altura mostra o ano de nascimento, às vezes estimado. Em **Procurar**, dá para viajar do Renato até alguém, geração por geração.
+Na página, cada luz é uma pessoa e a altura mostra o ano de nascimento, às vezes estimado. Os fios vermelhos ligam os casais, e a legenda explica as outras cores. Puxe a árvore para mover e arraste o fundo para girar. Em **Procurar**, dá para viajar do Renato até alguém, geração por geração.
 
 Esta árvore segue só o lado do avô Wasington Ramos. As ligações não têm todas a mesma força, e este texto explica quais estão provadas, quais são prováveis e quais ainda são dúvida.
 
@@ -109,7 +109,7 @@ Há também uma mulher tapuia, sem nome registrado, que o FamilySearch dá como 
 
 ## 7. O que não fecha
 
-- **Josias ou Tobias.** A certidão de Leonor diz que o pai era Josias Rodrigues Siqueira. O FamilySearch diz Tobias, e um casamento de 1930 em São Paulo cita um casal Tobias Rodrigues e Maria Lousada, vindo de Minas Gerais, com filho nascido em Goiás em 1907. Se for a mesma família, o certo deve ser Tobias.
+- **Josias ou Tobias.** A certidão de Leonor diz que o pai era Josias Rodrigues Siqueira. Dois registros de São Paulo falam de Claudionor, nascido em Goiás em 1907: o [casamento](https://familysearch.org/ark:/61903/1:1:X9Y4-WSP8), de 1930, dá os pais como Tobias Rodrigues e Maria Lousada, e o [óbito](https://familysearch.org/ark:/61903/1:1:65RN-JW99) como Tobias Rodrigues de Siqueira e Maria Ferreira Losada. Os sobrenomes e a região batem com os de Leonor. Provavelmente os dois eram irmãos e o nome certo é Tobias, mas falta um documento que ligue um ao outro. Os pais de Tobias e de Maria não apareceram.
 - **Bráulio Louzada.** O FamilySearch o dá como pai de Maria Louzada, mas ele nasceu em 1871 e a neta teria nascido por volta de 1900. Ficou fora.
 - **João Ramalho e Bartira.** O FamilySearch chega a eles por Ana Camacho. Um estudo da ASBRAP dá outros pais para ela. Ficaram fora.
 - **O rei Pedro I de Portugal e Inês de Castro.** O caminho passa por um homem nascido em 1450 cuja mãe teria nascido em 1511. Ficaram fora, junto com outros ramos de nobres medievais.
