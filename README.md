@@ -38,6 +38,8 @@ graph BT
 
 As setas vão do filho para os pais. As certidões param em Floro, Isaura, Josias, Maria Louzada, João e Maria de Souza.
 
+Wasington teve pelo menos três irmãos, todos já mortos: Eurípedes, Wellington e Euricles. Quem contou foi a família; as certidões deles ainda não foram vistas.
+
 ## 2. Isaura era filha do coronel Zeca Batista?
 
 **Muito provável.** O FamilySearch tem uma Isaura Batista, nascida em Pirenópolis em 1877, casada com Floro em Anápolis em 1896 e filha do coronel José da Silva Batista e de Francisca de Siqueira.
