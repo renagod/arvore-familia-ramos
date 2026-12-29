@@ -5,6 +5,9 @@ Resumos das pessoas sobre quem a pesquisa achou alguma história ou dúvida, da 
 [Voltar à explicação](README.md)
 
 - **Wasington Ramos** (1949–2022): Nasceu em Anápolis em 1949 e morreu na mesma cidade em 7 de julho de 2022. Contava que Floro, o bisavô dele, era metido com política, e a pesquisa mostrou que era mesmo.
+- **Avó**: Veio da Bahia ainda criança.
+- **Antônio Soares da Silva**: Morreu em Anápolis. Faltam as datas e os nomes dos pais dele. A informação é da família, registrada no FamilySearch pela bisneta Gabriella.
+- **Anália Matos da Silva** (n. 1927): Nasceu em 11 de março de 1927 em Ipirá, na Bahia, cidade que até 1931 se chamava Santana do Camisão. A informação é da família, registrada no FamilySearch pela bisneta Gabriella. Faltam os nomes dos pais dela.
 - **Péricles Ramos Filho** (1921–1982): Nasceu e morreu em Anápolis, em 23 de janeiro de 1982. A família conta que a Rua Péricles Ramos, no bairro Jundiaí, é uma homenagem a ele.
 - **Olga de Souza Ramos** (1921–2004): Nasceu em Catalão e morreu em Anápolis em 13 de dezembro de 2004.
 - **João Dantas Pires**: Pai de Olga, segundo a certidão de óbito dela. Ainda não achei mais nada sobre ele.

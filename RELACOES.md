@@ -8,16 +8,19 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 
 ## Mãe
 
-- **Mãe** do Renato, da Ana Clara e da Gabriella. Filha de Wasington Ramos.
+- **Mãe** do Renato, da Ana Clara e da Gabriella. Filha de Wasington Ramos e da avó, que está viva e aparece sem o nome.
 
 ## Avô
 
 - **Wasington Ramos** (1949–2022). Filiação: Péricles Ramos Filho e Olga de Souza Ramos. Na árvore, é pai ou mãe de Mãe. Prova: certidão.
+- **Avó**. Filiação: Antônio Soares da Silva e Anália Matos da Silva. Na árvore, é pai ou mãe de Mãe. Prova: relato da família.
 
 ## Bisavós
 
 - **Péricles Ramos Filho** (1921–1982). Filiação: Péricles Ramos e Leonor Louzada Ramos. Na árvore, é pai ou mãe de Wasington Ramos. Prova: certidão.
 - **Olga de Souza Ramos** (1921–2004). Filiação: João Dantas Pires e Maria de Souza Novaes. Na árvore, é pai ou mãe de Wasington Ramos. Prova: certidão.
+- **Antônio Soares da Silva**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Avó. Prova: relato da família.
+- **Anália Matos da Silva** (n. 1927). Filiação: pais não encontrados. Na árvore, é pai ou mãe de Avó. Prova: relato da família.
 
 ## Trisavós
 

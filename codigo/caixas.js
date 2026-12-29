@@ -5,7 +5,7 @@ export function caixas({P,ID,irm,st,FT,foto,hero,pal,show,getSel,getLine,wide,ca
   const open=new Set(),base=()=>{open.clear();P.forEach(a=>{if(a.g<ger-1&&!a.rel&&a.par.length)open.add(a.i)})};let nos=new Map(),ext=[0,0,0,0],pinned=null,hov=null;const wrap=new Map();
   const sibs=i=>irm(i).filter(x=>P[x].sis);
   function monta(){const novo=new Map(),arr=[];
-    const rec=(i,ref,de)=>{const sb=ref?[]:sibs(i).map((x,j)=>({x,dx:(j%2?1:-1)*(W+G2)*(1+(j>>1))})),n={i,ref,de,x:0,y:0,sb,kids:[]};let L=[-W/2+Math.min(0,...sb.map(s=>s.dx))],R=[W/2+Math.max(0,...sb.map(s=>s.dx))];
+    const rec=(i,ref,de)=>{const sb=ref?[]:sibs(i).map((x,j)=>({x,dx:P[P[i].kid]?.par.length===2?(P[P[i].kid].par[0]===i?-1:1)*(W+G2)*(j+1):(j%2?1:-1)*(W+G2)*(1+(j>>1))})),n={i,ref,de,x:0,y:0,sb,kids:[]};let L=[-W/2+Math.min(0,...sb.map(s=>s.dx))],R=[W/2+Math.max(0,...sb.map(s=>s.dx))];
       if(!ref&&open.has(i)&&P[i].par.length){const ps=P[i].par.map(p=>rec(p,P[p].kid!==i,i));n.up=ps.map(q=>q.n);
         if(ps.length===1){L=L.concat(ps[0].L);R=R.concat(ps[0].R)}else{const[a,b]=ps;let s=W+G1;for(let d=0;d<Math.min(a.R.length,b.L.length);d++)s=Math.max(s,a.R[d]-b.L[d]+(d?G2:G1));a.n.x=-s/2;b.n.x=s/2;const m=Math.max(a.L.length,b.L.length),l=[],r=[];for(let d=0;d<m;d++){l.push(Math.min(d<a.L.length?a.L[d]-s/2:1e9,d<b.L.length?b.L[d]+s/2:1e9));r.push(Math.max(d<a.R.length?a.R[d]-s/2:-1e9,d<b.R.length?b.R[d]+s/2:-1e9))}L=L.concat(l);R=R.concat(r)}}
       return{n,L,R}};

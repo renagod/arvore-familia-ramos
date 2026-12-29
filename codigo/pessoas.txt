@@ -1,6 +1,9 @@
 renato|Renato||mae|
-mae|Mãe||was|
+mae|Mãe||was|avo
 was|Wasington Ramos|1949–2022|perf|olga|c
+avo|Avó||antsoares|analia|c
+antsoares|Antônio Soares da Silva||||c
+analia|Anália Matos da Silva|n. 1927|||c
 perf|Péricles Ramos Filho|1921–1982|per|leo|c
 olga|Olga de Souza Ramos|1921–2004|jdp|msn|c
 jdp|João Dantas Pires||||c

@@ -2,7 +2,7 @@
 
 ![A árvore em pontos de luz, de 1285 até hoje](capa-3.jpg)
 
-De Anápolis, em Goiás, até o cacique Tibiriçá: 667 antepassados em 23 gerações.
+De Anápolis, em Goiás, até o cacique Tibiriçá: 670 antepassados em 23 gerações.
 
 **[Abrir a árvore interativa](https://renagod.github.io/arvore-familia-ramos/)** · [Todas as relações, uma por uma](RELACOES.md) · [O que se sabe de cada um](HISTORIAS.md)
 
@@ -11,13 +11,13 @@ A página tem quatro jeitos de ver a mesma família:
 - **[3D](https://renagod.github.io/arvore-familia-ramos/)**: cada luz é uma pessoa e a altura mostra o ano de nascimento. Os fios vermelhos ligam os casais.
 - **[Árvore](https://renagod.github.io/arvore-familia-ramos/#arvore)**: caixas e setas. O número no canto da caixa abre os antepassados daquela pessoa.
 - **[Leque](https://renagod.github.io/arvore-familia-ramos/#leque)**: Renato no centro e uma geração por anel. Cada fatia se divide entre o pai, à esquerda, e a mãe, à direita, e a cor mostra o nível da prova.
-- **[Mapa](https://renagod.github.io/arvore-familia-ramos/#mapa)**: onde cada um nasceu, casou, viveu e morreu, com setas para as mudanças. Por enquanto, 48 pessoas têm lugar tirado de certidão, livro, estudo ou da ficha do FamilySearch.
+- **[Mapa](https://renagod.github.io/arvore-familia-ramos/#mapa)**: onde cada um nasceu, casou, viveu e morreu, com setas para as mudanças. Por enquanto, 50 pessoas têm lugar tirado de certidão, livro, estudo ou da ficha do FamilySearch.
 
 A linha do tempo, no canto de baixo, vale para os quatro. Quem ainda não nasceu some, e quem já morreu fica apagado. Sem data registrada, o nascimento é estimado pelos parentes. Sem data de morte, a conta usa 65 anos de vida. Por isso o número de vivos é aproximado.
 
 Arraste para mover. No celular, use dois dedos para aproximar. No computador, use a roda do mouse. Em **Procurar**, dá para achar qualquer pessoa pelo nome.
 
-Esta árvore segue só o lado do avô Wasington Ramos. As ligações não têm todas a mesma força, e este texto explica quais estão provadas, quais são prováveis e quais ainda são dúvida.
+Esta árvore segue o lado do avô Wasington Ramos e começa agora o da avó, que veio da Bahia. Ela está viva e aparece sem o nome. As ligações não têm todas a mesma força, e este texto explica quais estão provadas, quais são prováveis e quais ainda são dúvida.
 
 ## Como ler as provas
 
@@ -33,6 +33,9 @@ Esta árvore segue só o lado do avô Wasington Ramos. As ligações não têm t
 graph BT
   R["Renato, Ana Clara e Gabriella"] --> M["Mãe"]
   M --> W["Wasington Ramos<br>1949–2022"]
+  M -.-> A["Avó"]
+  A -.-> AS["Antônio Soares da Silva"]
+  A -.-> AN["Anália Matos da Silva<br>n. 1927"]
   W --> PF["Péricles Ramos Filho<br>m. 1982"]
   W --> OL["Olga de Souza Ramos<br>m. 2004"]
   PF --> PE["Péricles Ramos<br>m. 1959"]
@@ -45,9 +48,11 @@ graph BT
   LE --> ML["Maria Louzada Siqueira"]
 ```
 
-As setas vão do filho para os pais. As certidões param em Floro, Isaura, Josias, Maria Louzada, João e Maria de Souza.
+As setas vão do filho para os pais. As pontilhadas são relato da família, ainda sem certidão. As certidões param em Floro, Isaura, Josias, Maria Louzada, João e Maria de Souza.
 
 Wasington teve pelo menos três irmãos, todos já mortos: Eurípedes, Wellington e Euricles. Quem contou foi a família; as certidões deles ainda não foram vistas.
+
+**O lado da avó.** Os pais dela eram Antônio Soares da Silva, que morreu em Anápolis, e Anália Matos da Silva, nascida em Ipirá, na Bahia, em 11 de março de 1927. A informação é da família e foi registrada no FamilySearch pela Gabriella, sem documento anexado. Ipirá se chamava Santana do Camisão até 1931. Em dezembro de 2026, o FamilySearch não mostrava imagens de livros da cidade com nenhum dos dois nomes.
 
 ## 2. Isaura era filha do coronel Zeca Batista?
 
@@ -139,6 +144,7 @@ Há também uma mulher tapuia, sem nome registrado, que o FamilySearch dá como 
 3. Batismo de Flora, Jaraguá, por volta de 1835, para confirmar que era filha de Baltazar.
 4. Casamento de Tobias (ou Josias) Rodrigues Siqueira e Maria Louzada, em Conquista (MG) ou Anápolis, por volta de 1895.
 5. Casamento de Olga e Péricles Ramos Filho, que pode levar aos avós de Olga em Catalão.
+6. Óbitos de Antônio Soares da Silva, em Anápolis, e de Anália Matos da Silva, que devem trazer os pais de cada um.
 
 ## Fontes
 

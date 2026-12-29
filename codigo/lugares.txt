@@ -18,3 +18,4 @@ espanha|Espanha|Espanha|40.0|-3.9|aprox
 bruges|Bruges|Bélgica|51.209|3.225|
 flandres|Flandres|Bélgica|50.95|4.1|aprox
 gueldres|Gueldres|Holanda|52.05|5.95|aprox
+ipira|Ipirá|Bahia|-12.158|-39.737|

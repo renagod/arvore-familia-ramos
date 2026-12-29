@@ -67,3 +67,5 @@ antol|v|1485|madeira
 ml2|n|1425|bruges
 ml2|v|1455|portugal
 glem|n|1285|flandres
+analia|n|1927|ipira
+antsoares|m||anapolis
