@@ -1,0 +1,80 @@
+# O que se sabe de cada um
+
+Resumos das pessoas sobre quem a pesquisa achou alguma história ou dúvida, da geração mais próxima para a mais antiga.
+
+[Voltar à explicação](README.md)
+
+- **Wasington Ramos** (1949–2022): Nasceu em Anápolis em 1949 e morreu na mesma cidade em 7 de julho de 2022. Contava que Floro, o bisavô dele, era metido com política, e a pesquisa mostrou que era mesmo.
+- **Péricles Ramos Filho** (1921–1982): Nasceu e morreu em Anápolis, em 23 de janeiro de 1982. A família conta que a Rua Péricles Ramos, no bairro Jundiaí, é uma homenagem a ele.
+- **Olga de Souza Ramos** (1921–2004): Nasceu em Catalão e morreu em Anápolis em 13 de dezembro de 2004.
+- **João Dantas Pires**: Pai de Olga, segundo a certidão de óbito dela. Ainda não achei mais nada sobre ele.
+- **Maria de Souza Novaes**: Mãe de Olga, segundo a certidão de óbito dela. Ainda não achei mais nada sobre ela.
+- **Péricles Ramos** (c. 1897–1959): Nasceu em Anápolis e morreu na mesma cidade em 29 de março de 1959, aos 62 anos. É filho de Floro e Isaura.
+- **Leonor Louzada Ramos** (c. 1900–1969): Nasceu em Anápolis e morreu em 28 de dezembro de 1969, aos 69 anos. O nome dela também aparece como Leonora e Eleonora.
+- **Josias Rodrigues Siqueira**: Na certidão de Leonor, o nome do pai é Josias. No FamilySearch é Tobias Rodrigues Siqueira, e um casamento feito em São Paulo em 1930 também cita um casal Tobias Rodrigues e Maria Lousada, vindo de Conquista, em Minas Gerais, com filho nascido em Goiás em 1907. Se for a mesma família, o nome certo deve ser Tobias.
+- **Maria Louzada Siqueira**: Um casamento de 1930 em São Paulo cita uma Maria Lousada, mulher de Tobias Rodrigues, nascida em Minas Gerais. Provavelmente é ela, mas falta confirmar. O FamilySearch dá Bráulio Louzada como pai dela, o que não fecha: ele nasceu em 1871, e Leonor já nasceu por volta de 1900.
+- **Floro Sant’Ana Ramos** (1864–1937): Nasceu em Jaraguá por volta de 1864 e morreu em Anápolis em 1937. Fez parte do primeiro conselho municipal, em 1893, e voltou em 1907. O irmão Lopo foi o primeiro intendente eleito. Os pais dele vêm só do FamilySearch: falta o registro de batismo ou de casamento.
+- **Isaura Batista Ramos** (n. 1877): Nasceu em Pirenópolis em 1877 e casou com Floro em Anápolis em 18 de abril de 1896. Era filha do coronel Zeca Batista e aparece com ele em uma foto de cerca de 1900.
+- **Inácio de Sousa Ramos** (n. 1831): Nasceu em Meia Ponte, hoje Pirenópolis, em 1831. Era irmão de Gomes de Sousa Ramos, tido como fundador de Anápolis. A ligação com Floro vem só do FamilySearch.
+- **Flora de Camargo Brito** (1835–1897): É por ela que a árvore chega aos bandeirantes e a Tibiriçá. A ligação com Floro e com o pai, Baltazar, vem só de árvores feitas por usuários.
+- **Coronel Zeca Batista** (1856–1910): José da Silva Batista chegou a Anápolis em 1882 como professor. Foi o primeiro intendente, em 1892, e governou Goiás por um curto período em 1909. A casa dele hoje é o Museu Histórico de Anápolis.
+- **Francisca de Siqueira** (1857–1935): Conhecida como dona Chiquinha, esposa do coronel Zeca Batista. É por ela que a árvore chega ao bandeirante Raposo Tavares.
+- **Capitão Gomes Pereira Ramos** (m. 1865): Capitão em Meia Ponte, hoje Pirenópolis. Casou com Ana das Dores em 18 de fevereiro de 1827 e morreu em 1865.
+- **Ana das Dores de Almeida** (n. 1812): A Ana que deu nome a Anápolis. Conta a tradição que, em 1859, ela perdeu ali a mula que levava a imagem de Santana e prometeu a santa à capela que se erguesse no lugar. O filho Gomes construiu a capela em 1871.
+- **Comendador Teodoro da Silva Batista** (1800–1868): Comendador, pai de Zeca Batista. O FamilySearch registra o casamento dele com Efigênia em 1855.
+- **Efigênia Pereira de Siqueira Leal** (n. c. 1820): O FamilySearch diz que nasceu em 1820, com o pai aos 15 anos e a mãe aos 13. Alguma dessas datas está errada.
+- **Comendador Manuel Barbo de Siqueira** (1819–1899): Comendador, avô materno de Isaura. É filho do mesmo casal que era avô de Efigênia, então Zeca Batista e a esposa eram parentes.
+- **Capitão Baltazar de Camargo Brito** (1796–1854): Nasceu em Campinas e se mudou para Jaraguá, em Goiás, onde morreu em 1854. Um genealogista o descreveu em 1942 como pessoa de prestígio na cidade, com muitos descendentes.
+- **Anna Francisca de Jesus**: No FamilySearch ela está ligada a pais nascidos depois de 1870, o que é impossível. Deixei esses nomes fora.
+- **Capitão José Gomes de Siqueira** (1785–1863): Aparece duas vezes na árvore: é antepassado de Zeca Batista e também da esposa dele.
+- **Maria da Penha Campos** (1777–1840): Neta de um casal que também gerou Joaquim Xavier Curado, general da época da Independência e conde de São João das Duas Barras.
+- **José Soares de Camargo** (n. 1762): Casou com Martinha em Campinas em 1º de julho de 1789. O casamento está em registros da igreja citados no FamilySearch.
+- **Martinha Paes da Silva** (n. 1762): Casou com José Soares de Camargo em Campinas em 1º de julho de 1789 e teve pelo menos oito filhos.
+- **Ana Timótea Curado** (n. 1741): Nasceu em Meia Ponte, hoje Pirenópolis, e casou com o português Antônio José de Campos. Era irmã do general Joaquim Xavier Curado.
+- **Antônio José de Campos** (1748–1795): Português que foi para Meia Ponte, hoje Pirenópolis. Um estudo sobre a família do escritor Bernardo Élis descreve o casal, de quem o escritor também descende.
+- **Francisco de Camargo Pimentel** (1740–1812): Casou em Atibaia em 1760 com Anna Maria Garcia e morreu em Campinas em 1812. Era do tronco dos Camargo de São Paulo, vindos da Espanha.
+- **Anna Maria Garcia** (n. 1746): Casou em Atibaia em 1760. A Genealogia Paulistana lista os pais e os quatro avós dela.
+- **Tenente José Gomes Curado** (1716–1756): Tenente português que viveu em Jaraguá, em Goiás. Foi pai do general Joaquim Xavier Curado, conde de São João das Duas Barras.
+- **Maria Cerqueira de Assunção** (1719–1776): Mineira, mãe do general Joaquim Xavier Curado. Pela mãe dela, a árvore chega a Raposo Tavares.
+- **Pedro de Camargo Pimentel** (casou em 1725): Casou com Leonor em Atibaia em 14 de janeiro de 1725. Descendia dos Camargo de São Paulo, família de origem espanhola.
+- **Maria das Neves Garcia** (c. 1730–1775): Filha de Diogo das Neves Pires e Anna Maria Garcia, de Atibaia.
+- **Manoel de Brito Leme** (1717–1784): Casou com Luzia em Mogi Guaçu em 1737. O título do registro diz que a mãe dele era Ana de Almeida, mas o FamilySearch põe Maria Leme.
+- **Luzia da Fonseca Pinto** (c. 1720–1792): Casou em Mogi Guaçu em 1737, em um registro que cita os pais dela, Manuel Dias Delgado e Leonor Jorge Moreira.
+- **João de Matos** (n. 1700): O FamilySearch dá como pai dele um homem nascido em 1584, o que é impossível. Deixei esse nome fora.
+- **Maria Pinheiro da Fonseca** (n. 1693): O FamilySearch guarda uma certidão de batismo dela, de 1693.
+- **Diogo das Neves Pires, o Moço** (m. 1768): Morreu em Atibaia em 1768. A Genealogia Paulistana registra o casamento dele com Anna Maria Garcia.
+- **Anna Maria Garcia** (n. c. 1685): Primeira mulher de Diogo das Neves Pires, o Moço. É a ponte entre os Pires e a família de Tibiriçá.
+- **Maria Leme** (m. 1760): O FamilySearch a dá como mãe de Manoel de Brito Leme, mas o título do registro de casamento dele diz Ana de Almeida. Este ramo pode mudar.
+- **Jorge Rodrigues Velho** (c. 1635–1699): Fez testamento em São Paulo em abril de 1699 e morreu em junho do mesmo ano. A irmã dele, Maria, foi casada com Fernão Dias, o caçador de esmeraldas.
+- **Beatriz (ou Maria) de Borba Gato** (n. 1645): Aparece nos documentos ora como Maria, ora como Beatriz de Borba.
+- **Antônia Pinheiro Raposo** (1634–1699): Um documento antigo diz que ela era moradora de São Paulo e filha legítima do mestre de campo Antônio Raposo Tavares com Lucrécia Leme.
+- **Capitão-mor Belchior de Borba Gato** (1600–1669): Assinou documentos em São Paulo entre 1651 e 1654 como tutor de órfãos. Já tinha morrido em 1669.
+- **Garcia Rodrigues Velho, o filho** (1600–1671): Cidadão influente em São Paulo. Uma filha dele casou com o bandeirante Fernão Dias.
+- **Maria Betting** (1610–1691): Filha do holandês Geraldo Betting e de Custódia Dias, neta de Suzana Dias.
+- **Ana Rodrigues de Arzão** (1610–1690): Filha do flamengo Cornélio de Arzão e neta do espanhol Martim Rodrigues Tenório.
+- **Antônio Raposo Tavares** (1598–1659): Nasceu em São Miguel do Pinheiro, no Alentejo, em Portugal. Foi um dos bandeirantes mais conhecidos. As expedições dele atacaram missões e escravizaram milhares de indígenas.
+- **Geraldo Betting** (n. 1571): Natural do ducado de Gueldres, na atual Holanda. Especialista em minas, veio para São Paulo no grupo chamado por dom Francisco de Sousa.
+- **Custódia Dias** (1581–1639): Filha de Suzana Dias, a fundadora de Santana de Parnaíba. Casou com Geraldo Betting.
+- **Cornélio de Arzão** (1584–1638): Flamengo, da região da atual Bélgica. Vivia em São Paulo no começo dos anos 1600, onde a Inquisição o alcançou.
+- **Elvira Rodrigues** (1591–1672): Filha de Martim Rodrigues Tenório e Suzana Rodrigues, dos primeiros povoadores de Santo Amaro.
+- **Suzana Dias** (c. 1552–1634): Fundou Santana de Parnaíba com o filho André e era devota de Santana, a mesma santa ligada à origem de Anápolis. Filhos dela fundaram Itu e Sorocaba.
+- **Manuel Fernandes Ramos** (1540–1589): Português, dono da fazenda onde nasceu Santana de Parnaíba.
+- **Martim Rodrigues Tenório** (1560–1612): Espanhol, foi um dos primeiros povoadores da região de Santo Amaro, em São Paulo.
+- **Magdalena Afonso** (m. 1590): Filha de Pedro Afonso com uma mulher tapuia, segundo o FamilySearch.
+- **Inês Camacho** (m. 1623): Casou duas vezes, a segunda com João da Costa Lima. O inventário dela é de 1623.
+- **Lopo Dias** (n. c. 1515): Colono português casado com a indígena Beatriz.
+- **Beatriz Dias** (c. 1515–1569): Indígena, batizada com nome português. Os estudiosos divergem se era filha ou neta de Tibiriçá.
+- **Mulher tapuia, sem nome registrado**: Indígena, sem nome registrado. O FamilySearch a inclui como mulher de Pedro Afonso, nos anos 1500.
+- **Domingos Luís, o Carvoeiro** (1540–1615): Português da freguesia de Santa Maria da Carvoeira, daí o apelido. Veio para São Vicente nos anos 1500 e viveu em São Paulo.
+- **Ana Camacho** (c. 1550–1613): O FamilySearch a liga a João Ramalho e Bartira, mas um estudo da associação de genealogistas ASBRAP dá outros pais para ela. Por isso o ramo para aqui.
+- **Pedro Leme** (1507–1600): Bisneto de Martim Leme, o mercador de Bruges. É o tronco da família Leme em São Paulo.
+- **Capitão Afonso Sardinha**: O FamilySearch o põe como pai de Luzia. Ainda não conferi esta ligação em livro.
+- **Pedro de Moraes de Antas** (1561–1648): Da família Moraes de Antas. O FamilySearch leva este ramo a nobres medievais, com datas que não fecham, então ele para nos avós.
+- **Pedro Álvares Cabral (não é o navegador)**: Tem o mesmo nome do navegador, mas é outra pessoa, que viveu um século depois.
+- **Cacique Tibiriçá (Martim Afonso)** (c. 1475–1562): Líder tupiniquim e aliado dos portugueses na fundação de São Paulo, em 1554. Foi batizado como Martim Afonso e morreu em 25 de dezembro de 1562.
+- **Mulher de Tibiriçá, sem nome registrado** (c. 1475–1559): O nome dela não ficou registrado. O FamilySearch a inclui como mulher de Tibiriçá.
+- **Antão Leme** (1486–1566): Neto de Martim Leme, de Bruges. Um dos primeiros Leme no Brasil.
+- **Cacique Amyipaguana, dos guaianás** (m. 1520): O FamilySearch o dá como pai de Tibiriçá, mas isso é tradição, sem documento.
+- **Antônio Leme** (n. 1457): Filho de Martim Leme. Estabeleceu a família na Ilha da Madeira no fim dos anos 1400.
+- **Martim Leme (Maerten Lem), de Bruges** (1425–1485): Mercador de Bruges, na atual Bélgica, que se instalou em Portugal em meados dos anos 1400. É a origem da família Leme.
+- **Gilles Lem** (n. 1285): O nome mais antigo da árvore, de Flandres, na atual Bélgica, por volta de 1285. Vem só do FamilySearch.

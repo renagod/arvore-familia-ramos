@@ -1,0 +1,141 @@
+# Árvore da família Ramos
+
+De Anápolis, em Goiás, até o cacique Tibiriçá: 667 antepassados em 23 gerações.
+
+**[Abrir a árvore interativa](https://renagod.github.io/arvore-familia-ramos/)** · [Todas as relações, uma por uma](RELACOES.md) · [O que se sabe de cada um](HISTORIAS.md)
+
+Esta árvore segue só o lado do avô Wasington Ramos. As ligações não têm todas a mesma força, e este texto explica quais estão provadas, quais são prováveis e quais ainda são dúvida.
+
+## Como ler as provas
+
+| Nível | O que quer dizer |
+| --- | --- |
+| **Certidão** | Está nas certidões de óbito guardadas pela família |
+| **Livro ou estudo** | A pessoa ou o casal também aparece em genealogia publicada, artigo ou documento antigo transcrito |
+| **Só árvore de usuários** | Vem do FamilySearch, onde qualquer pessoa pode editar, e ainda não foi conferida em documento |
+
+## 1. O que está provado por certidão
+
+```mermaid
+graph BT
+  R["Renato, Ana Clara e Gabriella"] --> M["Mãe"]
+  M --> W["Wasington Ramos<br>1949–2022"]
+  W --> PF["Péricles Ramos Filho<br>m. 1982"]
+  W --> OL["Olga de Souza Ramos<br>m. 2004"]
+  PF --> PE["Péricles Ramos<br>m. 1959"]
+  PF --> LE["Leonor Louzada Ramos<br>m. 1969"]
+  OL --> JD["João Dantas Pires"]
+  OL --> MS["Maria de Souza Novaes"]
+  PE --> FL["Floro Ramos"]
+  PE --> IS["Isaura Batista Ramos"]
+  LE --> JO["Josias Rodrigues Siqueira"]
+  LE --> ML["Maria Louzada Siqueira"]
+```
+
+As setas vão do filho para os pais. As certidões param em Floro, Isaura, Josias, Maria Louzada, João e Maria de Souza.
+
+## 2. Isaura era filha do coronel Zeca Batista?
+
+**Muito provável.** O FamilySearch tem uma Isaura Batista, nascida em Pirenópolis em 1877, casada com Floro em Anápolis em 1896 e filha do coronel José da Silva Batista e de Francisca de Siqueira.
+
+É a mesma família porque a ficha bate com as certidões em vários pontos:
+
+- o filho Péricles morreu em 29 de março de 1959, o mesmo dia da certidão;
+- a nora Eleonora Louzada morreu em 28 de dezembro de 1969, também o mesmo dia;
+- o neto Péricles é casado com Olga e tem um filho Washington.
+
+Há ainda uma foto de cerca de 1900 em que Isaura aparece com o coronel. Falta ver o registro original de casamento ou de batismo.
+
+## 3. Os pais de Floro
+
+**Provável, mas é o ponto mais fraco da árvore.** O FamilySearch diz que Floro nasceu em Jaraguá por volta de 1864, filho de Inácio de Sousa Ramos e Flora de Camargo Brito. Nem a ficha dele nem a de Flora têm documento anexado.
+
+A favor: a família lembrava que Floro era metido com política, e ele esteve no conselho municipal de Anápolis em 1893 e 1907.
+
+Quase tudo o que vem depois por este lado depende desta ligação, inclusive a Ana das Dores que deu nome a Anápolis e o caminho até Tibiriçá.
+
+**O que resolveria:** o batismo de Floro, em Jaraguá por volta de 1864, ou o casamento dele com Isaura em 18 de abril de 1896, que deve citar os pais dos dois.
+
+## 4. De Flora até o cacique Tibiriçá
+
+```mermaid
+graph BT
+  A["Floro Ramos"] -.-> B["Flora de Camargo Brito<br>1835–1897"]
+  B -.-> C["Baltazar de Camargo Brito<br>1796–1854"]
+  C --> D["José Soares de Camargo<br>n. 1762"]
+  D --> E["Anna Maria Garcia<br>n. 1746"]
+  E --> F["Maria das Neves Garcia"]
+  F --> G["Anna Maria Garcia"]
+  G --> H["Jorge Rodrigues Velho<br>m. 1699"]
+  H --> I["Maria Betting"]
+  I --> J["Custódia Dias"]
+  J --> K["Suzana Dias<br>m. 1634"]
+  K --> L["Beatriz Dias"]
+  L --> T["Cacique Tibiriçá<br>m. 1562"]
+```
+
+Linha pontilhada: só árvore de usuários. Linha cheia: também em livro, estudo ou registro citado.
+
+- **Flora e Baltazar.** A ligação entre os dois vem só de árvores de usuários. Um artigo de genealogia de 1942 confirma que houve um capitão Baltazar Soares de Camargo, natural de Campinas, de prestígio em Jaraguá e com muitos descendentes.
+- **Baltazar, José e Anna Maria.** O FamilySearch cita os registros de batismo e o casamento de José com Martinha Paes da Silva, em Campinas, em 1789. As imagens ainda não foram abertas.
+- **De Anna Maria até Suzana Dias.** Este trecho está na *Genealogia Paulistana*, de Silva Leme, e em estudos da ASBRAP. É a parte mais firme do caminho.
+- **Beatriz e Tibiriçá.** Os estudiosos divergem se ela era filha ou neta dele.
+
+## 5. Da esposa de Zeca Batista até Raposo Tavares
+
+Francisca de Siqueira → Manuel Barbo de Siqueira → Maria da Penha Campos → Ana Timótea Curado → Maria Cerqueira de Assunção → Maria Pinheiro da Fonseca → Manuel Pinheiro da Fonseca → Antônia Pinheiro Raposo → **Antônio Raposo Tavares**
+
+- **Ana Timótea e os pais dela** estão em um estudo sobre a família Curado, de Pirenópolis. O general Joaquim Xavier Curado, conde de São João das Duas Barras, era irmão dela.
+- **Antônia** aparece em uma petição antiga como filha legítima de Raposo Tavares com Lucrécia Leme.
+- **Falta conferir** os elos do meio: Maria da Penha não tem fonte anexada, e os Pinheiro da Fonseca vêm do FamilySearch, que cita um batismo de 1693.
+
+Raposo Tavares é um nome conhecido, mas as expedições dele atacaram missões e escravizaram indígenas. Os dois lados dessa história estão nesta árvore.
+
+## 6. Quem veio de fora
+
+| Pessoa | Origem | Situação |
+| --- | --- | --- |
+| Geraldo Betting | Ducado de Gueldres, na atual Holanda | Em livro |
+| Martim Leme | Bruges, na atual Bélgica | Em estudos sobre a família Leme |
+| Cornélio de Arzão | Flandres | Ele está em estudos; a ligação com a filha Ana ainda precisa ser conferida |
+| Martim Rodrigues Tenório | Espanha | Em estudo sobre Santo Amaro |
+| Antônio Raposo Tavares | São Miguel do Pinheiro, Portugal | Em biografias |
+
+Há também uma mulher tapuia, sem nome registrado, que o FamilySearch dá como esposa de Pedro Afonso, nos anos 1500.
+
+## 7. O que não fecha
+
+- **Josias ou Tobias.** A certidão de Leonor diz que o pai era Josias Rodrigues Siqueira. O FamilySearch diz Tobias, e um casamento de 1930 em São Paulo cita um casal Tobias Rodrigues e Maria Lousada, vindo de Minas Gerais, com filho nascido em Goiás em 1907. Se for a mesma família, o certo deve ser Tobias.
+- **Bráulio Louzada.** O FamilySearch o dá como pai de Maria Louzada, mas ele nasceu em 1871 e a neta teria nascido por volta de 1900. Ficou fora.
+- **João Ramalho e Bartira.** O FamilySearch chega a eles por Ana Camacho. Um estudo da ASBRAP dá outros pais para ela. Ficaram fora.
+- **O rei Pedro I de Portugal e Inês de Castro.** O caminho passa por um homem nascido em 1450 cuja mãe teria nascido em 1511. Ficaram fora, junto com outros ramos de nobres medievais.
+- **Mãe de Manoel de Brito Leme.** O FamilySearch diz Maria Leme. O título do registro de casamento dele, de 1737, diz Ana de Almeida.
+- **Idade de Efigênia.** Ela teria nascido em 1820, com o pai aos 15 anos e a mãe aos 13. Alguma data está errada.
+- **Pais de Anna Francisca de Jesus e de João de Matos.** As datas do FamilySearch são impossíveis. Ficaram fora.
+
+## 8. Próximos documentos a procurar
+
+1. Casamento de Floro e Isaura, Anápolis, 18 de abril de 1896.
+2. Batismo de Floro, Jaraguá, por volta de 1864.
+3. Batismo de Flora, Jaraguá, por volta de 1835, para confirmar que era filha de Baltazar.
+4. Casamento de Tobias (ou Josias) Rodrigues Siqueira e Maria Louzada, em Conquista (MG) ou Anápolis, por volta de 1895.
+5. Casamento de Olga e Péricles Ramos Filho, que pode levar aos avós de Olga em Catalão.
+
+## Fontes
+
+- Certidões de óbito da família.
+- [FamilySearch](https://www.familysearch.org/), árvore familiar, consultada em dezembro de 2026.
+- Luiz Gonzaga da Silva Leme, *Genealogia Paulistana*, títulos [Garcias Velhos](http://www.arvore.net.br/Paulistana/Garcias_2.htm), [Pires](http://www.arvore.net.br/Paulistana/Pires_4.htm) e [Camargos](http://www.arvore.net.br/paulistana/Camrg_4.htm).
+- ASBRAP: [Domingos Luís, o Carvoeiro](https://www.asbrap.org.br/artigos/rev9_art9.pdf), [Camacho](https://www.asbrap.org.br/artigos/rev13_art9.pdf), [Borba Gato](https://www.asbrap.org.br/artigos/rev16_art7.pdf) e [Leme](https://www.asbrap.org.br/artigos/rev12_art5.pdf).
+- [Estudo sobre a família Fleury Curado](https://www.revista.ueg.br/index.php/sapiencia/article/view/11217/7978), UEG.
+- [Família Leme na Madeira](https://run.unl.pt/handle/10362/95051), Margarida Leme.
+- [Flamengos em São Paulo, 1580–1640](https://www.scielo.br/j/tem/a/nJLHQ63BhzBwLchjWxYdTDB/), SciELO.
+- [Povoadores de Santo Amaro](https://revistas.pucsp.br/index.php/cordis/article/download/59243/40522/184746), PUC-SP.
+- [Artigo de genealogia de 1942](https://memoriadefamilia.com.br/pdf/72_1942_BarbaraEliodora8773_Alvarenga8776.pdf) que cita Baltazar Soares de Camargo.
+- [Transcrição da petição de Antônia Pinheiro Raposo](https://bibdig.biblioteca.unesp.br/bitstreams/624a78be-aacd-4a18-9f5f-31c66b905d5e/download), Biblioteca Digital da Unesp.
+
+Parte dessas fontes foi lida só em trechos. Antes de usar esta árvore como prova, confira o documento original.
+
+---
+
+Pesquisa e página feitas com ajuda do Claude em dezembro de 2026. Imagens de fundo geradas no Gemini.
