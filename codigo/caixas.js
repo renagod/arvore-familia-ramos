@@ -2,7 +2,7 @@
 const W=184,H=64,LV=158,G1=26,G2=30,COR={c:'#ffb857',l:'#fff3dc','':'#94b3ff'};
 export function caixas({P,ID,irm,st,FT,foto,hero,pal,show,getSel,getLine,wide,calm}){
   let ger=6;const cl=(x,a,b)=>Math.min(b,Math.max(a,x));
-  const open=new Set(),base=()=>{open.clear();P.forEach(a=>{if(a.g<ger-1&&!a.rel&&a.par.length)open.add(a.i)})};let nos=new Map(),ext=[0,0,0,0],pinned=null,hov=null;const wrap=new Map();
+  const open=new Set(),base=()=>{open.clear();P.forEach(a=>{if(a.g<ger-1&&!a.rel&&a.par.length&&(wide()||ger>6||a.k!=='avo'))open.add(a.i)})};let nos=new Map(),ext=[0,0,0,0],pinned=null,hov=null;const wrap=new Map();
   const sibs=i=>irm(i).filter(x=>P[x].sis);
   function monta(){const novo=new Map(),arr=[];
     const rec=(i,ref,de)=>{const sb=ref?[]:sibs(i).map((x,j)=>({x,dx:P[P[i].kid]?.par.length===2?(P[P[i].kid].par[0]===i?-1:1)*(W+G2)*(j+1):(j%2?1:-1)*(W+G2)*(1+(j>>1))})),n={i,ref,de,x:0,y:0,sb,kids:[]};let L=[-W/2+Math.min(0,...sb.map(s=>s.dx))],R=[W/2+Math.max(0,...sb.map(s=>s.dx))];
