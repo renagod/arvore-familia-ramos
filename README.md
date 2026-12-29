@@ -1,12 +1,12 @@
 # Árvore da família Ramos
 
-![A árvore em pontos de luz, de 1285 até hoje](capa.jpg)
+![A árvore em pontos de luz, de 1285 até hoje](capa-2.jpg)
 
 De Anápolis, em Goiás, até o cacique Tibiriçá: 667 antepassados em 23 gerações.
 
 **[Abrir a árvore interativa](https://renagod.github.io/arvore-familia-ramos/)** · [Todas as relações, uma por uma](RELACOES.md) · [O que se sabe de cada um](HISTORIAS.md)
 
-Na página, cada luz é uma pessoa e a altura mostra o ano de nascimento, às vezes estimado. Os fios vermelhos ligam os casais, e a legenda explica as outras cores. Puxe a árvore para mover e arraste o fundo para girar. Em **Procurar**, dá para viajar do Renato até alguém, geração por geração.
+Na página, cada luz é uma pessoa e a altura mostra o ano de nascimento, às vezes estimado. Os fios vermelhos ligam os casais, e a legenda explica as outras cores. Arraste para mover. No celular, use dois dedos para aproximar e girar. No computador, a roda do mouse aproxima e o botão direito gira. Em **Procurar**, dá para viajar do Renato até alguém, geração por geração.
 
 Esta árvore segue só o lado do avô Wasington Ramos. As ligações não têm todas a mesma força, e este texto explica quais estão provadas, quais são prováveis e quais ainda são dúvida.
 

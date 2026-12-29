@@ -8,7 +8,9 @@
 <meta property="og:description" content="De Anápolis até o cacique Tibiriçá: cada luz é uma pessoa da família.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://renagod.github.io/arvore-familia-ramos/">
-<meta property="og:image" content="https://renagod.github.io/arvore-familia-ramos/capa.jpg">
+<meta property="og:image" content="https://renagod.github.io/arvore-familia-ramos/capa-2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500&family=Alegreya+Sans:wght@400;500;700&display=swap">
@@ -17,21 +19,25 @@
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#050914;color:var(--ink);font:19px/1.45 "Alegreya Sans",system-ui,sans-serif}
 button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}p{margin:0}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:3px}
-#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:move}#c.over{cursor:grab}#c.pull{cursor:grabbing}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:default}#c.over{cursor:grab}#c.pull{cursor:grabbing}
 #labs{position:fixed;inset:0;overflow:hidden;pointer-events:none}
-.nm,.yr{position:absolute;left:0;top:0;white-space:nowrap;opacity:0;will-change:transform}
-.nm{font-size:17px;line-height:1.4;color:#dfe6f5;text-shadow:0 0 5px #050914,0 0 10px #050914,0 0 2px #050914;visibility:hidden}.nm.on{visibility:visible}
-.nm.he{font:500 21px/1.2 Alegreya,Georgia,serif;color:#ffe3b3}.nm.big{font:500 25px/1.2 Alegreya,Georgia,serif;color:#fff;text-shadow:0 0 8px #050914,0 0 16px #050914}
-.yr{font-size:17px;color:var(--soft);transition:opacity .4s;font-variant-numeric:tabular-nums}
+.nm,.yr{position:absolute;left:0;top:0;white-space:nowrap;will-change:transform}
+.nm{padding:2px 6px;border-radius:4px;font-size:18px;line-height:1.3;color:#e8eefb;text-shadow:0 0 6px #050914,0 0 12px #050914,0 0 2px #050914;opacity:0;visibility:hidden}.nm.on{opacity:1;visibility:visible;animation:in .22s ease-out}@keyframes in{from{opacity:0}}
+.nm b{font-weight:inherit}.nm i{font:500 16px/1 "Alegreya Sans",system-ui,sans-serif;color:var(--soft);margin-left:8px}.nm i:empty{display:none}
+.nm.he{font:500 22px/1.3 Alegreya,Georgia,serif;color:#ffe3b3}.nm.big{font:500 26px/1.3 Alegreya,Georgia,serif;color:#fff}.nm.hov{color:#241603}.nm.hov i{color:#5a3a08}
+.near .nm{background:rgb(6 11 23/.72)}.near .nm.big{background:rgb(6 11 23/.85)}.nm.hov,.near .nm.hov{background:#ffc872;text-shadow:none}.nm.par i{color:#ff9aa2}
+.nm.sr::before,.nm.sl::before{content:'';position:absolute;top:50%;width:11px;height:11px;margin-top:-5.5px;border:1.5px solid rgb(232 238 251/.75);border-radius:50%}.nm.sr::before{left:-15px}.nm.sl::before{right:-15px}
+#ring{position:absolute;left:-16px;top:-16px;width:32px;height:32px;border:2px solid #ffc872;border-radius:50%;opacity:0;transition:opacity .25s;will-change:transform}
+.yr{font-size:17px;color:var(--soft);opacity:0;transition:opacity .4s;font-variant-numeric:tabular-nums}
 header{position:fixed;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top)) 16px 0 20px;pointer-events:none;z-index:3}
 header>*{pointer-events:auto}
-h1{margin:0;font:500 28px/1.1 Alegreya,Georgia,serif}
+h1{margin:0;font:500 clamp(32px,3.4vw,44px)/1.1 Alegreya,Georgia,serif}
 h1 button{padding:10px 0}
-#mb{padding:12px 4px;min-height:44px;font-weight:500;color:var(--gold)}
+#mb{display:flex;align-items:center;gap:8px;padding:0 16px 0 12px;min-height:46px;font-weight:500;color:var(--ink);background:rgb(16 26 48/.92);border:1px solid #33456a;border-radius:23px}#mb svg{width:20px;height:20px}
 #menu{position:fixed;top:calc(68px + env(safe-area-inset-top));right:12px;width:min(calc(100vw - 24px),360px);max-height:calc(100dvh - 96px);overflow:auto;background:rgb(10 17 32/.97);border:1px solid #26344f;border-radius:6px;padding:14px 18px 16px;z-index:5}
 #q{width:100%;height:46px;background:none;border:0;border-bottom:1px solid #4a5d82;font-size:18px;border-radius:0}#q::placeholder{color:var(--soft)}
 #menu h2{font:500 21px/1.2 Alegreya,Georgia,serif;margin:18px 0 4px}
-#ways button,#hits button{display:block;width:100%;text-align:left;padding:9px 0;min-height:44px}#hits small{color:var(--soft);margin-left:8px;font-size:17px}#hits p{padding:12px 0}
+#ways button,#hits button{display:block;width:100%;text-align:left;padding:9px 0;min-height:44px}#hits small{display:block;color:var(--soft);font-size:17px}#hits p{padding:12px 0}
 #ways button:hover,#hits button:hover,.rel button:hover{color:var(--gold)}
 .more{margin-top:12px;padding-top:14px;border-top:1px solid #26344f}.more a{color:var(--gold)}
 #leg{position:fixed;left:20px;bottom:calc(16px + env(safe-area-inset-bottom));margin:0;padding:0;list-style:none;font-size:17px;line-height:1.55;color:#cfd8ea;text-shadow:0 0 6px #050914,0 0 12px #050914;pointer-events:none;transition:opacity .4s;z-index:2}
@@ -49,24 +55,28 @@ h1 button{padding:10px 0}
 #cap{position:fixed;left:20px;right:20px;bottom:calc(96px + env(safe-area-inset-bottom));text-align:center;pointer-events:none;visibility:hidden}
 .trip #cap{visibility:visible}#tn{font:500 clamp(31px,7vw,46px)/1.1 Alegreya,Georgia,serif;text-shadow:0 0 14px #050914,0 0 30px #050914}#td{font-size:21px;color:var(--gold);margin-top:6px;text-shadow:0 0 8px #050914}#tm{font-size:21px;color:#ff9aa2;margin-top:2px;min-height:1.45em;text-shadow:0 0 8px #050914}
 #skip{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(26px + env(safe-area-inset-bottom));padding:12px 18px;min-height:46px;color:var(--soft);visibility:hidden;z-index:4}.trip #skip{visibility:visible}
-.trip .nm{visibility:hidden}
-[hidden]{display:none!important}
-@media(max-width:819px){.sel #leg{opacity:0}#foot{left:20px;right:20px;top:calc(64px + env(safe-area-inset-top));bottom:auto;text-align:left}}
-@media(min-width:820px){#sheet{left:auto;top:0;width:400px;max-height:none;border-top:0;border-left:1px solid #26344f;padding:78px 28px 28px;transform:translateX(102%)}#x{top:14px;right:16px}.sel #mb{visibility:hidden}}
+#ctl{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom) + var(--sb,0px));display:flex;gap:8px;z-index:3;transition:bottom .35s ease,opacity .3s}
+#ctl button{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:rgb(16 26 48/.92);border:1px solid #33456a;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}#ctl button:active{background:#2a3b60}#ctl svg{width:24px;height:24px;pointer-events:none}
+.trip #ctl{opacity:0;visibility:hidden}#lb{display:none}
+[hidden]{display:none!important}.tq{display:none}@media(pointer:coarse){.tq{display:inline}.ms{display:none}}
+@media(max-width:819px){.sel #leg,.near:not(.lo) #leg{opacity:0}#zi,#zo{display:none!important}body:not(.sel) #ctl{flex-direction:column}#foot{left:20px;right:20px;top:calc(68px + env(safe-area-inset-top));bottom:auto;text-align:left}
+.near:not(.sel):not(.trip) #lb{display:block;position:fixed;left:14px;bottom:calc(16px + env(safe-area-inset-bottom));min-height:48px;padding:0 16px;border-radius:24px;background:rgb(16 26 48/.92);border:1px solid #33456a;z-index:3}.near.lo #leg{bottom:calc(76px + env(safe-area-inset-bottom))}
+#sheet{max-height:46dvh}}
+@media(min-width:820px){#sheet{left:auto;top:0;width:400px;max-height:none;border-top:0;border-left:1px solid #26344f;padding:78px 28px 28px;transform:translateX(102%)}#x{top:14px;right:16px}.sel #ctl{right:416px}#foot{right:300px}.sel #mb{visibility:hidden}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <canvas id="c" role="img" aria-label="Árvore da família em três dimensões. Cada ponto de luz é uma pessoa. Use Procurar para chegar a alguém pelo nome."></canvas>
-<div id="labs" aria-hidden="true"></div>
-<header><h1><button id="home" type="button" title="Ver a árvore inteira">Família Ramos</button></h1><button id="mb" type="button" aria-expanded="false" aria-controls="menu">Procurar</button></header>
+<div id="labs" aria-hidden="true"><div id="ring"></div></div>
+<header><h1><button id="home" type="button" title="Ver a árvore inteira">Família Ramos</button></h1><button id="mb" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 20 20" fill="none" stroke="#ffc872" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg>Procurar</button></header>
 <div id="menu" hidden>
   <input id="q" type="search" autocomplete="off" placeholder="Nome ou sobrenome" aria-label="Nome ou sobrenome">
   <div id="hits"></div>
   <div id="pre"><h2>Viajar até</h2><div id="ways"></div>
   <p class="more"><a href="https://github.com/renagod/arvore-familia-ramos#readme" target="_blank" rel="noopener">Ler as relações em texto</a></p></div>
 </div>
-<p id="foot">Puxe a árvore para mover. Arraste o fundo para girar.</p>
+<p id="foot"><span class="tq">Arraste para mover. Com dois dedos, aproxime e gire.</span><span class="ms">Arraste para mover, role para aproximar. O botão direito gira.</span></p>
 <ul id="leg" aria-label="Legenda">
 <li><svg viewBox="0 0 26 18" aria-hidden="true"><circle cx="13" cy="9" r="5" fill="#ffb857"/></svg>Pessoa citada em certidão</li>
 <li><svg viewBox="0 0 26 18" aria-hidden="true"><circle cx="13" cy="9" r="5" fill="#fff3dc"/></svg>Citada em livro ou estudo</li>
@@ -75,8 +85,10 @@ h1 button{padding:10px 0}
 <li><svg viewBox="0 0 26 18" aria-hidden="true"><path d="M1 6C8 13 18 13 25 6" fill="none" stroke="#ff2f45" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="11" r="1.7" fill="#ffd9d6"/></svg>Casal</li>
 <li><svg viewBox="0 0 26 18" aria-hidden="true"><path d="M13 17V2M8 7l5-5 5 5" fill="none" stroke="#a9b6d0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Mais alto, mais antigo</li>
 </ul>
-<aside id="sheet" aria-labelledby="sn"><button id="x" type="button" aria-label="Fechar">×</button><h2 id="sn"></h2><p id="sm"></p><p id="st"></p><button id="trip" type="button">Viajar do Renato até aqui</button><div id="sr"></div></aside>
-<div id="cap" aria-live="polite"><p id="tn"></p><p id="td"></p><p id="tm"></p></div><button id="skip" type="button">Pular</button>
+<aside id="sheet" aria-labelledby="sn"><button id="x" type="button" aria-label="Fechar">×</button><h2 id="sn"></h2><p id="sm"></p><div id="sr"></div><p id="st"></p><button id="trip" type="button">Viajar do Renato até aqui</button></aside>
+<div id="cap" aria-live="polite"><p id="tn"></p><p id="td"></p><p id="tm"></p></div><button id="lb" type="button">Legenda</button>
+<div id="ctl"><button id="rl" type="button" aria-label="Girar para a esquerda" title="Girar"><svg viewBox="0 0 24 24" fill="none" stroke="#eef1f8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12a7 7 0 1 1 2.2 5.1"/><path d="M2.4 9.2L5 12.2l3-2.6"/></svg></button><button id="rr" type="button" aria-label="Girar para a direita" title="Girar"><svg viewBox="0 0 24 24" fill="none" stroke="#eef1f8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12a7 7 0 1 0-2.2 5.1"/><path d="M21.6 9.2L19 12.2l-3-2.6"/></svg></button><button id="zi" type="button" aria-label="Aproximar" title="Aproximar"><svg viewBox="0 0 24 24" fill="none" stroke="#eef1f8" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button><button id="zo" type="button" aria-label="Afastar" title="Afastar"><svg viewBox="0 0 24 24" fill="none" stroke="#eef1f8" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></button><button id="all" type="button" aria-label="Ver a árvore inteira" title="Ver a árvore inteira"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc872" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+<button id="skip" type="button">Pular</button>
 <script src="x.js"></script>
 </body>
 </html>
