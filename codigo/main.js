@@ -106,7 +106,7 @@ function names(ms){const w=innerWidth,h=innerHeight,up=$('sheet').classList.cont
   if(!trip)for(const a of P){const s=SP[a.i];if(!s||s[0]<6||s[0]>R-6||s[1]<top||s[1]>Bm-6)continue;const k=cam.position.distanceTo(a.p)/D,dc=Math.hypot(s[0]-cx,s[1]-cy),he=hero.has(a.i);let q;
     if(a.i===sel)q=-900;else if(a.i===hov)q=-1000;else if(role.has(a.i))q=-800+role.get(a.i).n;else if(k<.55||k>1.75)continue;else if(sel>=0&&!moved){if(!pth.has(a.i))continue;q=500+dc}
     else if(far){if(!he)continue;q=HERO.indexOf(a.k)*20}else q=dc+Math.max(0,k-1.15)*420+Math.max(0,.9-k)*420-(he?140:0)-(a.s==='c'?60:0);
-    if(lab.has(a.i))q-=70;c.push([q,a,s])}
+    if(q>-800+30&&lab.has(a.i))q-=70;c.push([q,a,s])}
   c.sort((a,b)=>a[0]-b[0]);const used=boxes.slice(),keep=new Set();hits=[];const max=wide()?sel>=0&&!moved?12:15:sel>=0&&!moved?8:8;
   for(const r of ring){const rt=v4.setFromMatrixColumn(cam.matrixWorld,0).setY(0).normalize(),s=proj(V(rt.x*-r.r,r.h,rt.z*-r.r)),on=s&&!trip&&s[1]>top&&s[1]<Bm-10&&far&&!boxes.some(b=>s[1]>b[1]-8&&s[1]<b[3]+8&&Math.max(8,s[0]-44)<b[2]),x=on?Math.max(8,s[0]-44):0;r.l.style.opacity=on?.75:0;if(on){used.push([x-4,s[1]-12,x+40,s[1]+12]);r.l.style.transform=`translate(${x.toFixed(1)}px,${(s[1]-12).toFixed(1)}px)`}}
   for(const x of c)if(x[0]<=-800)used.push([x[2][0]-7,x[2][1]-7,x[2][0]+7,x[2][1]+7,x[1].i]);
