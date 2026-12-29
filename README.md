@@ -56,6 +56,8 @@ Wasington teve pelo menos três irmãos, todos já mortos: Eurípedes, Wellingto
 
 **O lado da avó.** Os pais dela eram Antônio Soares da Silva, que morreu em Anápolis, e Anália Matos da Silva, nascida em Ipirá, na Bahia, em 11 de março de 1927. A informação é da família e foi registrada no FamilySearch pela Gabriella, sem documento anexado. Ipirá se chamava Santana do Camisão até 1931. Em dezembro de 2026, o FamilySearch não mostrava imagens de livros da cidade com nenhum dos dois nomes.
 
+A família conta que Antônio parece ter trabalhado na construção de Brasília. Se foi pela Novacap, pode haver uma ficha funcional dele no Arquivo Público do Distrito Federal.
+
 Os pais de Anália eram Tertuliano José de Matos e Maria Lina de Matos. Quem contou foi a avó, neta deles, em dezembro de 2026. Nenhum dos dois apareceu nas buscas do FamilySearch. Há uma família José de Matos na região, a de [Anacleto](https://www.familysearch.org/pt/tree/person/details/MT54-SBW), batizado em Argoim em 1899 e com um filho nascido em Ipirá, mas nada liga uma à outra, e a avó, que veio da Bahia ainda bebê, não reconheceu os nomes.
 
 ## 2. Isaura era filha do coronel Zeca Batista?
@@ -150,6 +152,7 @@ Há também uma mulher tapuia, sem nome registrado, que o FamilySearch dá como 
 5. Casamento de Olga e Péricles Ramos Filho, que pode levar aos avós de Olga em Catalão.
 6. Óbitos de Antônio Soares da Silva, em Anápolis, e de Anália Matos da Silva, que devem trazer os pais de cada um.
 7. Nascimento ou casamento de Anália, em Ipirá (antiga Santana do Camisão), por volta de 1927, que deve citar Tertuliano e Maria Lina.
+8. Ficha funcional ou carteira de trabalho de Antônio, da época da construção de Brasília.
 
 ## Fontes
 
