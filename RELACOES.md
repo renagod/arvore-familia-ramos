@@ -40,10 +40,10 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 
 ## Pentavós
 
-- **Inácio de Sousa Ramos** (n. 1831). Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Na árvore, é pai ou mãe de Floro Sant’Ana Ramos. Prova: só árvore de usuários.
-- **Flora de Camargo Brito** (1835–1897). Filiação: Capitão Baltazar de Camargo Brito e Escolástica da Silva Valença. Na árvore, é pai ou mãe de Floro Sant’Ana Ramos. Prova: só árvore de usuários.
-- **Coronel Zeca Batista** (1856–1910). Filiação: Comendador Teodoro da Silva Batista e Efigênia Pereira de Siqueira Leal. Na árvore, é pai ou mãe de Isaura Batista Ramos. Prova: só árvore de usuários.
-- **Francisca de Siqueira** (1857–1935). Filiação: Comendador Manuel Barbo de Siqueira e Maria Luíza Abrantes. Na árvore, é pai ou mãe de Isaura Batista Ramos. Prova: só árvore de usuários.
+- **Inácio de Sousa Ramos** (n. 1831). Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Na árvore, é pai ou mãe de Floro Sant’Ana Ramos. Prova: livro ou estudo.
+- **Flora de Camargo Brito** (1835–1897). Filiação: Capitão Baltazar de Camargo Brito e Escolástica da Silva Valença. Na árvore, é pai ou mãe de Floro Sant’Ana Ramos. Prova: livro ou estudo.
+- **Coronel Zeca Batista** (1856–1910). Filiação: Comendador Teodoro da Silva Batista e Efigênia Pereira de Siqueira Leal. Na árvore, é pai ou mãe de Isaura Batista Ramos. Prova: livro ou estudo.
+- **Francisca de Siqueira** (1857–1935). Filiação: Comendador Manuel Barbo de Siqueira e Maria Luíza Abrantes. Na árvore, é pai ou mãe de Isaura Batista Ramos. Prova: livro ou estudo.
 
 ## Hexavós
 
@@ -53,8 +53,8 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 - **Escolástica da Silva Valença** (n. c. 1805). Filiação: Francisco da Silva Valença e Ana de Barros. Na árvore, é pai ou mãe de Flora de Camargo Brito. Prova: só árvore de usuários.
 - **Comendador Teodoro da Silva Batista** (1800–1868). Filiação: João Batista de Matos e Eulália da Conceição Pereira. Na árvore, é pai ou mãe de Coronel Zeca Batista. Prova: só árvore de usuários.
 - **Efigênia Pereira de Siqueira Leal** (n. c. 1820). Filiação: João Pereira Leal e Ana Eufrásia de Siqueira. Na árvore, é pai ou mãe de Coronel Zeca Batista. Prova: só árvore de usuários.
-- **Comendador Manuel Barbo de Siqueira** (1819–1899). Filiação: Capitão José Gomes de Siqueira e Maria da Penha Campos. Na árvore, é pai ou mãe de Francisca de Siqueira. Prova: só árvore de usuários.
-- **Maria Luíza Abrantes** (1829–1912). Filiação: Capitão Brás Luís de Pina e Francisca da Costa Abrantes. Na árvore, é pai ou mãe de Francisca de Siqueira. Prova: só árvore de usuários.
+- **Comendador Manuel Barbo de Siqueira** (1819–1899). Filiação: Capitão José Gomes de Siqueira e Maria da Penha Campos. Na árvore, é pai ou mãe de Francisca de Siqueira. Prova: livro ou estudo.
+- **Maria Luíza Abrantes** (1829–1912). Filiação: Capitão Brás Luís de Pina e Francisca da Costa Abrantes. Na árvore, é pai ou mãe de Francisca de Siqueira. Prova: livro ou estudo.
 
 ## 8 gerações acima
 

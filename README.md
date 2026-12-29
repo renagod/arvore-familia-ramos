@@ -62,9 +62,11 @@ Os pais de Anália eram Tertuliano José de Matos e Maria Lina de Matos. Quem co
 
 ## 2. Isaura era filha do coronel Zeca Batista?
 
-**Muito provável.** O FamilySearch tem uma Isaura Batista, nascida em Pirenópolis em 1877, casada com Floro em Anápolis em 1896 e filha do coronel José da Silva Batista e de Francisca de Siqueira.
+**Sim, segundo um livro de 1954.** A *Revista Genealógica Latina* (volumes 6 e 7, página 70) lista Isaura Batista entre os filhos do coronel, morto em 7 de dezembro de 1910, e a dá como casada com Floro. A mesma página traz a esposa do coronel, Francisca de Siqueira, como filha do comendador Manuel Barbo de Siqueira e de Maria Luíza Abrantes.
 
-É a mesma família porque a ficha bate com as certidões em vários pontos:
+O FamilySearch já tinha uma Isaura Batista, nascida em Pirenópolis em 1877, casada com Floro em Anápolis em 1896 e filha do coronel José da Silva Batista e de Francisca de Siqueira.
+
+A ficha também bate com as certidões em vários pontos:
 
 - o filho Péricles morreu em 29 de março de 1959, o mesmo dia da certidão;
 - a nora Eleonora Louzada morreu em 28 de dezembro de 1969, também o mesmo dia;
@@ -74,23 +76,23 @@ Há ainda uma foto de cerca de 1900 com a família do coronel. A legenda impress
 
 ![O coronel Zeca Batista e a família, por volta de 1900](fotos/familia-zeca-batista.jpg)
 
+No texto digitalizado da revista, o ano de nascimento de Isaura aparece como 1871. Deve ser erro de leitura de 1877, porque a mesma página põe o casamento dos pais em meados dos anos 1870 e o batismo da mãe em 1857.
+
 Falta ver o registro original de casamento ou de batismo.
 
 ## 3. Os pais de Floro
 
-**Provável, mas é o ponto mais fraco da árvore.** O FamilySearch diz que Floro nasceu em Jaraguá por volta de 1864, filho de Inácio de Sousa Ramos e Flora de Camargo Brito. Nem a ficha dele nem a de Flora têm documento anexado.
+**Confirmado em livro.** A *Revista Genealógica Latina*, volumes 6 e 7, de 1954, página 70, diz que Isaura casou em Anápolis, em 18 de abril de 1896, com Floro Sant'Ana Ramos, filho de Inácio de Sousa Ramos, de Silvânia, e de Flora de Camargo. São os mesmos pais que o FamilySearch dá, com Floro nascido em Jaraguá por volta de 1864.
 
-A favor: a família lembrava que Floro era metido com política, e ele esteve no conselho municipal de Anápolis em 1893 e 1907.
+Só um trecho da página pôde ser lido. Ele corta o nome de Flora depois de "Camargo", então o "Brito" continua vindo só do FamilySearch. A revista diz que Inácio era de Silvânia; o FamilySearch diz que ele nasceu em Pirenópolis.
 
-Quase tudo o que vem depois por este lado depende desta ligação, inclusive a Ana das Dores que deu nome a Anápolis e o caminho até Tibiriçá.
-
-**O que resolveria:** o batismo de Floro, em Jaraguá por volta de 1864, ou o casamento dele com Isaura em 18 de abril de 1896, que deve citar os pais dos dois.
+**O que ainda falta:** o batismo de Floro ou o casamento dele com Isaura, que são os documentos originais.
 
 ## 4. De Flora até o cacique Tibiriçá
 
 ```mermaid
 graph BT
-  A["Floro Ramos"] -.-> B["Flora de Camargo Brito<br>1835–1897"]
+  A["Floro Ramos"] --> B["Flora de Camargo Brito<br>1835–1897"]
   B -.-> C["Baltazar de Camargo Brito<br>1796–1854"]
   C --> D["José Soares de Camargo<br>n. 1762"]
   D --> E["Anna Maria Garcia<br>n. 1746"]
@@ -153,6 +155,7 @@ Há também uma mulher tapuia, sem nome registrado, que o FamilySearch dá como 
 6. Óbitos de Antônio Soares da Silva, em Anápolis, e de Anália Matos da Silva, que devem trazer os pais de cada um.
 7. Nascimento ou casamento de Anália, em Ipirá (antiga Santana do Camisão), por volta de 1927, que deve citar Tertuliano e Maria Lina.
 8. Ficha funcional ou carteira de trabalho de Antônio, da época da construção de Brasília.
+9. O livro sobre os habitantes de Anápolis e suas descendências que a avó leu há muitos anos. Ela não lembra o título.
 
 ## Fontes
 
@@ -160,6 +163,7 @@ Há também uma mulher tapuia, sem nome registrado, que o FamilySearch dá como 
 - [FamilySearch](https://www.familysearch.org/), árvore familiar, consultada em dezembro de 2026.
 - Luiz Gonzaga da Silva Leme, *Genealogia Paulistana*, títulos [Garcias Velhos](http://www.arvore.net.br/Paulistana/Garcias_2.htm), [Pires](http://www.arvore.net.br/Paulistana/Pires_4.htm) e [Camargos](http://www.arvore.net.br/paulistana/Camrg_4.htm).
 - ASBRAP: [Domingos Luís, o Carvoeiro](https://www.asbrap.org.br/artigos/rev9_art9.pdf), [Camacho](https://www.asbrap.org.br/artigos/rev13_art9.pdf), [Borba Gato](https://www.asbrap.org.br/artigos/rev16_art7.pdf) e [Leme](https://www.asbrap.org.br/artigos/rev12_art5.pdf).
+- [*Revista Genealógica Latina*, volumes 6 e 7, 1954](https://books.google.com.br/books?id=fWVlAAAAMAAJ), página 70, lida em trechos no Google Livros.
 - [Estudo sobre a família Fleury Curado](https://www.revista.ueg.br/index.php/sapiencia/article/view/11217/7978), UEG.
 - [Família Leme na Madeira](https://run.unl.pt/handle/10362/95051), Margarida Leme.
 - [Flamengos em São Paulo, 1580–1640](https://www.scielo.br/j/tem/a/nJLHQ63BhzBwLchjWxYdTDB/), SciELO.

@@ -16,14 +16,14 @@ josias|Josias Rodrigues Siqueira||||c
 mlou|Maria Louzada Siqueira||||c
 floro|Floro Sant’Ana Ramos|1864–1937|inacio|flora|c
 isaura|Isaura Batista Ramos|n. 1877|zeca|fran|c
-inacio|Inácio de Sousa Ramos|n. 1831|gomes|anad
+inacio|Inácio de Sousa Ramos|n. 1831|gomes|anad|l
 gomes|Capitão Gomes Pereira Ramos|m. 1865|ags|avn
 anad|Ana das Dores de Almeida|n. 1812|aja|afj
 ags|Alferes Antônio Gomes de Sousa|1776–1815||
 avn|Anna Vitória do Nascimento|n. 1776||
 aja|Alferes Antônio José de Almeida|||
 afj|Anna Francisca de Jesus|||
-flora|Flora de Camargo Brito|1835–1897|balt|escv
+flora|Flora de Camargo Brito|1835–1897|balt|escv|l
 balt|Capitão Baltazar de Camargo Brito|1796–1854|jozes|mart|l
 escv|Escolástica da Silva Valença|n. c. 1805|fsv|abar
 fsv|Francisco da Silva Valença|||
@@ -402,8 +402,8 @@ jpp|Capitão José Preto Pimentel|1570–1653|apre|aal
 cdgu|Catarina Dias Guedes|1587–1653|gvg|fcar
 gvg|Gaspar Vaz Guedes|||
 fcar|Francisca Cardoso|||
-zeca|Coronel Zeca Batista|1856–1910|teo|efi
-fran|Francisca de Siqueira|1857–1935|mbarb|mla
+zeca|Coronel Zeca Batista|1856–1910|teo|efi|l
+fran|Francisca de Siqueira|1857–1935|mbarb|mla|l
 teo|Comendador Teodoro da Silva Batista|1800–1868|jbm|eul
 efi|Efigênia Pereira de Siqueira Leal|n. c. 1820|jpl|aes
 jbm|João Batista de Matos|n. 1760|csm|rmc
@@ -513,8 +513,8 @@ dper|Domingos Pereira|n. 1670||
 mafe|Margarida Fernandes|||
 mrod2|Manuel Rodrigues|||
 mrod3|Maria Rodrigues|||
-mbarb|Comendador Manuel Barbo de Siqueira|1819–1899|jgs|mpc
-mla|Maria Luíza Abrantes|1829–1912|blp|fca
+mbarb|Comendador Manuel Barbo de Siqueira|1819–1899|jgs|mpc|l
+mla|Maria Luíza Abrantes|1829–1912|blp|fca|l
 blp|Capitão Brás Luís de Pina|n. 1790||
 fca|Francisca da Costa Abrantes|1795–1873|sfca|mtc
 sfca|Sargento-mor Francisco da Costa Abrantes|m. 1828|joacp|daes
