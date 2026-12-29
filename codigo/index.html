@@ -69,7 +69,7 @@ h1 button{padding:10px 0}
 @media(min-width:820px){#sheet{left:auto;top:0;width:400px;max-height:none;border-top:0;border-left:1px solid #26344f;padding:78px 28px 28px;transform:translateX(102%)}#x{top:14px;right:16px}.sel #ctl{right:416px}#foot{right:300px}.sel #mb{visibility:hidden}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 #p{position:fixed;inset:0;width:100%;height:100%;display:none;touch-action:none;background:#070d1b}#p.over{cursor:pointer}#p.pull{cursor:grabbing}
-[data-modo=arvore] #p,[data-modo=mapa] #p{display:block}[data-modo=arvore] :is(#c,#labs,#foot,#rl,#rr,.l3),[data-modo=mapa] :is(#c,#labs,#foot,#rl,#rr,#leg,#lb){display:none!important}
+[data-modo]:not([data-modo="3d"]) #p{display:block}:is([data-modo=arvore],[data-modo=leque]) :is(#c,#labs,#foot,#rl,#rr,.l3),[data-modo=mapa] :is(#c,#labs,#foot,#rl,#rr,#leg,#lb){display:none!important}
 #modos{display:flex;padding:3px;background:rgb(16 26 48/.92);border:1px solid #33456a;border-radius:25px}#modos button{min-height:40px;padding:0 18px;border-radius:20px;font-weight:500;color:var(--soft)}#modos button[aria-pressed=true]{background:var(--gold);color:#241603;font-weight:700}
 #tempo{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom));width:430px;display:flex;align-items:center;gap:12px;padding:8px 18px 8px 8px;background:rgb(16 26 48/.94);border:1px solid #33456a;border-radius:32px;z-index:3}
 #tempo button{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);display:grid;place-items:center}#tempo svg{width:24px;height:24px;fill:#241603}#tempo .pa,#tempo.on .pl{display:none}#tempo.on .pa{display:block}
@@ -79,7 +79,7 @@ h1 button{padding:10px 0}
 #tempo input::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-8px;border-radius:50%;background:#fff3dc;border:0}#tempo input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff3dc;border:0}
 .trip #tempo{visibility:hidden}@media(min-width:820px){#foot{left:464px!important}}#nl,#tudo{display:none}
 [data-modo=mapa]:not(.sel) #nl:not(:empty),[data-modo=arvore]:not(.sel) #nl:not(:empty){display:block;position:fixed;left:14px;bottom:calc(88px + env(safe-area-inset-bottom));padding:5px 14px;border-radius:18px;background:rgb(16 26 48/.92);color:var(--soft);font-size:17px;line-height:1.35;pointer-events:none;z-index:2}
-[data-modo=arvore] header,[data-modo=mapa] header{padding-bottom:20px;background:linear-gradient(rgb(5 9 20/.96) 55%,transparent)}
+[data-modo]:not([data-modo="3d"]) header{padding-bottom:20px;background:linear-gradient(rgb(5 9 20/.96) 55%,transparent)}
 [data-modo=arvore] #tudo{display:flex;align-items:center;position:fixed;right:14px;top:calc(72px + env(safe-area-inset-top));min-height:46px;border-radius:23px;background:rgb(16 26 48/.92);border:1px solid #33456a;font-weight:500;z-index:2}#tudo button{width:46px;height:46px;font-size:24px;line-height:1;color:var(--gold)}#gn{min-width:6.2em;text-align:center}.nm.mor{opacity:.55}.sel #tudo{display:none!important}
 .gente{list-style:none;margin:12px 0 0;padding:0}.gente button{display:block;width:100%;text-align:left;padding:9px 0;border-bottom:1px solid #26344f}.gente small{display:block;color:var(--soft);font-size:17px}
 @media(max-width:819px){header{flex-wrap:wrap;row-gap:8px}#modos{order:3;width:100%}#modos button{flex:1;padding:0}#menu{top:calc(120px + env(safe-area-inset-top))}#tempo{left:10px;right:10px;width:auto}.sel #tempo{visibility:hidden}#leg,#foot{margin-bottom:0}
@@ -87,15 +87,15 @@ body:not(.sel) #ctl{bottom:calc(88px + env(safe-area-inset-bottom))}#foot{top:ca
 @media(max-width:819px) and (orientation:landscape){header{flex-wrap:nowrap}#modos{order:0;width:auto}#modos button{padding:0 16px}#menu{top:68px}#foot{top:72px!important}}
 .sm{color:var(--soft);font-size:16px;line-height:1.35}
 #lb{position:fixed;left:14px;bottom:calc(88px + env(safe-area-inset-bottom));min-height:46px;padding:0 16px;border-radius:23px;background:rgb(16 26 48/.92);border:1px solid #33456a;font-weight:500;z-index:3}#lb small{font-size:16px;font-weight:400;color:var(--soft);margin-left:9px}#lb .fe,.lo #lb .ab{display:none}.lo #lb .fe{display:inline}
-#leg{left:14px;bottom:calc(142px + env(safe-area-inset-bottom));padding:12px 18px 12px 12px;background:rgb(10 17 32/.95);border:1px solid #26344f;border-radius:6px;text-shadow:none}body:not(.lo) #leg,.trip :is(#lb,#leg){display:none}@media(max-width:819px){.sel :is(#lb,#leg){display:none}}
+[data-modo=leque] #leg li:nth-child(4){display:none}#leg{left:14px;bottom:calc(142px + env(safe-area-inset-bottom));padding:12px 18px 12px 12px;background:rgb(10 17 32/.95);border:1px solid #26344f;border-radius:6px;text-shadow:none}body:not(.lo) #leg,.trip :is(#lb,#leg){display:none}@media(max-width:819px){.sel :is(#lb,#leg){display:none}}
 @media(min-width:820px){[data-modo=arvore]:not(.sel) #nl:not(:empty){bottom:calc(142px + env(safe-area-inset-bottom))}}
 </style>
 </head>
 <body>
 <canvas id="c" role="img" aria-label="Árvore da família em três dimensões. Cada ponto de luz é uma pessoa. Use Procurar para chegar a alguém pelo nome."></canvas>
-<canvas id="p" role="img" aria-label="Árvore em caixas ou mapa da família. Use Procurar para chegar a alguém pelo nome."></canvas>
+<canvas id="p" role="img" aria-label="Árvore em caixas, leque ou mapa da família. Use Procurar para chegar a alguém pelo nome."></canvas>
 <div id="labs" aria-hidden="true"><div id="ring"></div></div>
-<header><h1><button id="home" type="button" title="Ver a árvore inteira">Família Ramos</button></h1><nav id="modos" aria-label="Jeito de ver"><button id="m-3d" type="button" aria-pressed="true">3D</button><button id="m-arvore" type="button" aria-pressed="false">Árvore</button><button id="m-mapa" type="button" aria-pressed="false">Mapa</button></nav><button id="mb" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 20 20" fill="none" stroke="#ffc872" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg>Procurar</button></header>
+<header><h1><button id="home" type="button" title="Ver a árvore inteira">Família Ramos</button></h1><nav id="modos" aria-label="Jeito de ver"><button id="m-3d" type="button" aria-pressed="true">3D</button><button id="m-arvore" type="button" aria-pressed="false">Árvore</button><button id="m-leque" type="button" aria-pressed="false">Leque</button><button id="m-mapa" type="button" aria-pressed="false">Mapa</button></nav><button id="mb" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 20 20" fill="none" stroke="#ffc872" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg>Procurar</button></header>
 <div id="menu" hidden>
   <input id="q" type="search" autocomplete="off" placeholder="Nome ou sobrenome" aria-label="Nome ou sobrenome">
   <div id="hits"></div>
