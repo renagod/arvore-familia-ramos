@@ -15,6 +15,7 @@ floro|m|1937|anapolis
 isaura|n|1877|pirenopolis
 isaura|c|1896|anapolis
 inacio|n|1831|pirenopolis
+inacio|v|1887|silvania|?
 gomes|v|1827|pirenopolis
 anad|v|1859|anapolis
 zeca|v|1877|pirenopolis

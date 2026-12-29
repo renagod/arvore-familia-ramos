@@ -1,6 +1,7 @@
 anapolis|Anápolis|Goiás|-16.327|-48.953|
 pirenopolis|Pirenópolis|Goiás|-15.852|-48.959|
 jaragua|Jaraguá|Goiás|-15.757|-49.335|
+silvania|Silvânia|Goiás|-16.659|-48.608|
 catalao|Catalão|Goiás|-18.166|-47.946|
 conquista|Conquista|Minas Gerais|-19.937|-47.542|
 minas|Minas Gerais|Minas Gerais|-18.9|-44.3|aprox

@@ -86,6 +86,13 @@ Falta ver o registro original de casamento ou de batismo.
 
 Só um trecho da página pôde ser lido. Ele corta o nome de Flora depois de "Camargo", então o "Brito" continua vindo só do FamilySearch. A revista diz que Inácio era de Silvânia; o FamilySearch diz que ele nasceu em Pirenópolis.
 
+**O jornal *O Anápolis* reforça.** Foram lidas pelo texto digitalizado as edições de abril de 1942 a janeiro de 1944, na [Hemeroteca Digital do IHGG](https://hemeroteca.ihgg.org/):
+
+- **11 de outubro de 1942, página 4.** Lopo de Sousa Ramos, irmão de Floro, convida para a missa por outro irmão, o professor Gomes de Sousa Ramos, morto em Uberaba. O aviso diz que o professor era da família Ramos de Bonfim, Jaraguá, e sobrinho do fundador da cidade. Combina com Inácio, pai deles, ser irmão do fundador.
+- **11 de julho de 1943, página 2.** Na história de Bonfim, hoje Silvânia, Inácio de Sousa Ramos aparece entre os vereadores eleitos em 1887.
+- **10 de outubro de 1943, páginas 2 e 4.** Lopo morreu em Anápolis, aos 75 anos, no dia 1º segundo a notícia; o decreto da prefeitura é do dia 2. Morava em Aracati, deixou viúva e seis filhos, um deles chamado Inácio, como o avô. O decreto o chama de Lopo Santana Ramos, membro da primeira junta que governou o município, em 1892.
+- **27 de dezembro de 1942, página 2.** A lista de jurados traz Péricles Ramos, comerciário. Pode ser o pai ou o filho.
+
 **O que ainda falta:** o batismo de Floro ou o casamento dele com Isaura, que são os documentos originais.
 
 ## 4. De Flora até o cacique Tibiriçá
@@ -164,6 +171,7 @@ Há também uma mulher tapuia, sem nome registrado, que o FamilySearch dá como 
 - Luiz Gonzaga da Silva Leme, *Genealogia Paulistana*, títulos [Garcias Velhos](http://www.arvore.net.br/Paulistana/Garcias_2.htm), [Pires](http://www.arvore.net.br/Paulistana/Pires_4.htm) e [Camargos](http://www.arvore.net.br/paulistana/Camrg_4.htm).
 - ASBRAP: [Domingos Luís, o Carvoeiro](https://www.asbrap.org.br/artigos/rev9_art9.pdf), [Camacho](https://www.asbrap.org.br/artigos/rev13_art9.pdf), [Borba Gato](https://www.asbrap.org.br/artigos/rev16_art7.pdf) e [Leme](https://www.asbrap.org.br/artigos/rev12_art5.pdf).
 - [*Revista Genealógica Latina*, volumes 6 e 7, 1954](https://books.google.com.br/books?id=fWVlAAAAMAAJ), página 70, lida em trechos no Google Livros.
+- *O Anápolis*, 1942 e 1943, na [Hemeroteca Digital do IHGG](https://hemeroteca.ihgg.org/).
 - [Estudo sobre a família Fleury Curado](https://www.revista.ueg.br/index.php/sapiencia/article/view/11217/7978), UEG.
 - [Família Leme na Madeira](https://run.unl.pt/handle/10362/95051), Margarida Leme.
 - [Flamengos em São Paulo, 1580–1640](https://www.scielo.br/j/tem/a/nJLHQ63BhzBwLchjWxYdTDB/), SciELO.
