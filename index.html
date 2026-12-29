@@ -105,56 +105,59 @@ const kids={};D.forEach(r=>[r[3],r[4]].forEach(p=>p&&(kids[p]??=[]).push(r[0])))
 kids.mae.push(...Object.keys(SIB));
 const down=k=>{const o=[k];while(kid[k])o.push(k=kid[k]);return o};
 const NAMES=['','Mãe','Avô','Bisavós','Trisavós','Tetravós','Pentavós','Hexavós'];
-const NW=172,NH=66,GX=18,GY=78;
+const NW=172,NH=66,GX=18,GY=78,ROW=NH+GY,COL=NW+GX;
 const key=k=>down(k).reverse().join('/');
-let open=new Set(),sel=null,hot=new Set(),pos={},root={x:0,y:0};
-const start=()=>{open=new Set();for(const k in gen)if(gen[k]<(innerWidth>=800?4:3))open.add(key(k))};
+const HOME='renato/mae/was';
+let foc=HOME,sel=null,pos={};
 const view=$('view'),world=$('world'),nodes=$('nodes'),art=$('art');
-let T={x:0,y:0,k:1};
-const wide=()=>innerWidth>=800;
+let T={x:0,y:0,k:1},anim=0;
+const wide=()=>innerWidth>=800,calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 const apply=()=>world.style.transform=`translate(${T.x}px,${T.y}px) scale(${T.k})`;
-let anim=0;
-const fly=(x,y,k,now)=>{cancelAnimationFrame(anim);const a={...T},t0=performance.now();
-  if(now||matchMedia('(prefers-reduced-motion:reduce)').matches){T={x,y,k};return apply()}
-  const f=t=>{const u=Math.min(1,(t-t0)/480),e=1-(1-u)**3;T={x:a.x+(x-a.x)*e,y:a.y+(y-a.y)*e,k:a.k+(k-a.k)*e};apply();if(u<1)anim=requestAnimationFrame(f)};anim=requestAnimationFrame(f)};
-const area=()=>{const up=$('sheet').classList.contains('up'),t=118;return wide()?{x:0,y:t,w:innerWidth-(up?412:0),h:innerHeight-t}:{x:0,y:t,w:innerWidth,h:innerHeight*(up?.48:1)-t-(up?0:62)}};
-const center=(q,k,now)=>{const p=pos[q];if(!p)return;const a=area();k??=T.k;fly(a.x+a.w/2-(p.x+(p.sib?SW:NW)/2)*k,a.y+a.h/2-(p.y+NH/2)*k,k,now)};
-const home=now=>{const xs=Object.values(pos),l=Math.min(...xs.map(p=>p.x)),r=Math.max(...xs.map(p=>p.x+(p.sib?SW:NW))),t=Math.min(...xs.map(p=>p.y))-60,b=Math.max(...xs.map(p=>p.y))+NH+30,a=area();
-  const k=Math.max(wide()?.35:.46,Math.min(1.05,a.w/(r-l+30),a.h/(b-t)));
-  const c=pos.renato;fly(a.x+a.w/2-(k*(r-l)>a.w?c.x+NW/2:(l+r)/2)*k,a.y+a.h-b*k,k,now)};
-function layout(){
-  pos={};const list=[];
-  const W=(id,q)=>{const n={id,q,ch:[]};if(open.has(q))n.ch=P[id].par.map(p=>W(p,q+'/'+p));n.w=Math.max(NW,n.ch.reduce((s,c)=>s+c.w,0)+GX*Math.max(0,n.ch.length-1));return n};
-  const place=(n,x,d)=>{let cx=x;const sw=n.ch.reduce((s,c)=>s+c.w,0)+GX*Math.max(0,n.ch.length-1);cx+=(n.w-sw)/2;for(const c of n.ch){place(c,cx,d+1);cx+=c.w+GX}
-    n.x=n.ch.length?(n.ch[0].x+n.ch.at(-1).x)/2:x+(n.w-NW)/2;n.y=-d*(NH+GY);n.g=d;pos[n.q]=n;list.push(n)};
-  const r=W('renato','renato');place(r,0,0);
-  for(const k in SIB){const e=SIB[k][1],m={id:k,q:k,ch:[],w:SW,sib:1,x:e<0?r.x-GX-SW:r.x+NW+GX,y:0,g:0};pos[k]=m;list.push(m)}
-  let br='',ht='',fl=['','',''];let s=11;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
-  const frag=document.createDocumentFragment();
-  for(const n of list){
-    if(n.sib){const c=pos['renato/mae'];if(c){const x1=n.x+SW/2,y1=n.y+NH/2,x2=c.x+NW/2,y2=c.y+NH-4,m=(y1+y2)/2,on=hot.has(n.q);const d=`<path d="M${x1} ${y1}C${x1} ${m} ${x2} ${m} ${x2} ${y2}" stroke-width="${on?13:11}"/>`;on?ht+=d:br+=d}}
-    for(const c of n.ch){const x1=n.x+NW/2,y1=n.y+NH/2,x2=c.x+NW/2,y2=c.y+NH-4,m=(y1+y2)/2,w=Math.max(3,15-n.g*1.7),on=hot.has(c.q)&&hot.has(n.q);
-      const d=`<path d="M${x1} ${y1}C${x1} ${m} ${x2} ${m} ${x2} ${y2}" stroke-width="${on?w+2:w}"/>`;on?ht+=d:br+=d}
-    const has=!n.sib&&P[n.id].par.length,isOpen=open.has(n.q);
-    if(has&&!isOpen){const big=Math.min(1,cnt(n.id).size/120);for(let i=0;i<9+big*10;i++){const a=rnd()*6.283,q=Math.sqrt(rnd()),z=8+rnd()*8+big*5,x=n.x+NW/2+Math.cos(a)*q*(56+big*30),y=n.y-10+Math.sin(a)*q*(20+big*10);
+const fly=(x,y,now)=>{cancelAnimationFrame(anim);const a={x:T.x,y:T.y},t0=performance.now();
+  if(now||calm()){T.x=x;T.y=y;return apply()}
+  const f=t=>{const u=Math.min(1,Math.max(0,(t-t0)/380)),e=1-(1-u)**3;T.x=a.x+(x-a.x)*e;T.y=a.y+(y-a.y)*e;apply();if(u<1)anim=requestAnimationFrame(f)};anim=requestAnimationFrame(f)};
+const area=()=>{const up=$('sheet').classList.contains('up'),t=122;return wide()?{y:t,w:innerWidth-(up?412:0),h:innerHeight-t-20}:{y:t,w:innerWidth,h:(up?innerHeight*.48:innerHeight-66)-t}};
+const cx=n=>n.x+n.w/2;
+const spot=q=>{const p=pos[q],a=area(),up=P[p.id].par.length&&q===foc?.7:.5;return[a.w/2-cx(p)*T.k,a.y+a.h*up-(p.y+NH/2)*T.k]};
+const center=(q,now)=>{if(pos[q])fly(...spot(q),now)};
+function home(now){const xs=Object.values(pos),l=Math.min(...xs.map(p=>p.x)),r=Math.max(...xs.map(p=>p.x+p.w)),t=Math.min(...xs.map(p=>p.y))-60,b=NH+20,a=area();
+  T.k=Math.max(.5,Math.min(1.05,a.w/(r-l+24),a.h/(b-t)));fly(a.w/2-(l+r)/2*T.k,a.y+a.h-b*T.k,now)}
+/* a linha da pessoa em foco sobe reta; o outro pai ou mãe fica ao lado; acima dela, os pais */
+function layout(anchor){
+  const old=pos;pos={};const E=[],a=foc.split('/');
+  const put=(id,q,x,y,o)=>pos[q]={id,q,x:x-(o?.w||NW)/2,y,w:NW,...o};
+  let q=a[0];put(a[0],q,0,0,{main:1});
+  if(!SIB[a[0]])for(const k in SIB){const e=SIB[k][1];put(k,k,e*(NW/2+GX+SW/2),0,{w:SW,sib:1})}
+  for(let i=1;i<a.length;i++){const c=q,kid=P[a[i-1]],o=kid.par.find(x=>x!==a[i]);q+='/'+a[i];const y=-i*ROW;put(a[i],q,0,y,{main:1});E.push([c,q]);
+    if(o){const w=wide()?NW:126;put(o,c+'/'+o,(a[i]===kid.pai?1:-1)*(NW/2+12+w/2),y,{w});E.push([c,c+'/'+o])}}
+  if(!SIB[a[0]]&&pos['renato/mae'])for(const k in SIB)E.push([k,'renato/mae']);
+  const deep=wide()?2:1;
+  const rise=(c,x,d)=>{const p=P[pos[c].id].par;if(d>deep||!p.length)return;const sp=COL*2**(deep-d);p.forEach((id,i)=>{const nx=p.length<2?x:x+(i?.5:-.5)*sp,nq=c+'/'+id;put(id,nq,nx,pos[c].y-ROW);E.push([c,nq]);rise(nq,nx,d+1)})};
+  rise(foc,0,1);
+  let br='',ht='';const fl=['','',''];let s=11;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+  for(const[c,p]of E){const A=pos[c],B=pos[p],x1=cx(A),y1=A.y+NH/2,x2=cx(B),y2=B.y+NH-4,m=(y1+y2)/2,on=A.main&&B.main,d=`<path d="M${x1} ${y1}C${x1} ${m} ${x2} ${m} ${x2} ${y2}" stroke-width="${on?11:7}"/>`;on?ht+=d:br+=d}
+  const frag=document.createDocumentFragment(),o0=anchor&&old[anchor],n0=anchor&&pos[anchor],shift=[];
+  for(const n of Object.values(pos)){
+    const p=P[n.id],hid=!n.sib&&p.par.length&&!pos[n.q+'/'+p.par[0]];
+    if(hid){const big=Math.min(1,cnt(n.id).size/120);for(let i=0;i<9+big*10;i++){const g=rnd()*6.283,u=Math.sqrt(rnd()),z=8+rnd()*8+big*5,x=cx(n)+Math.cos(g)*u*(50+big*24),y=n.y-10+Math.sin(g)*u*(20+big*10);
       fl[0]+=`<circle cx="${x+2}" cy="${y+5}" r="${z}"/>`;fl[1]+=`<circle cx="${x}" cy="${y}" r="${z*.9}"/>`;if(rnd()<.7)fl[2]+=`<circle cx="${x-z*.25}" cy="${y-z*.3}" r="${z*.42}"/>`}}
-    const b=el('button',null,'p'+(P[n.id].s==='c'?' c':'')+(hot.has(n.q)?' on':'')+(sel===n.q?' sel':''));b.type='button';b.style.left=n.x+'px';b.style.top=n.y+'px';if(n.sib)b.style.width=SW+'px';b.dataset.q=n.q;b.append(el('b',P[n.id].n));if(P[n.id].d)b.append(el('small',P[n.id].d));frag.append(b);
-    if(has){const t=el('button',isOpen?'–':'+'+cnt(n.id).size,'m'+(isOpen?' open':''));t.type='button';t.dataset.t=n.q;t.setAttribute('aria-label',(isOpen?'Recolher':'Abrir')+' os pais de '+P[n.id].n);t.style.left=n.x+NW/2+'px';t.style.top=n.y-(isOpen?26:30)+'px';frag.append(t)}
+    const b=el('button',null,'p'+(p.s==='c'?' c':'')+(n.main&&foc!==HOME?' on':'')+(sel===n.q?' sel':''));b.type='button';b.style.cssText=`left:${n.x}px;top:${n.y}px;width:${n.w}px`;b.dataset.q=n.q;b.append(el('b',p.n));if(p.d)b.append(el('small',p.d));frag.append(b);
+    const mv=[b];
+    if(hid){const t=el('button','+'+cnt(n.id).size,'m');t.type='button';t.dataset.t=n.q;t.setAttribute('aria-label','Ver os pais de '+p.n);t.style.left=cx(n)+'px';t.style.top=n.y-30+'px';frag.append(t);mv.push(t)}
+    const w=old[n.q];shift.push([mv,w&&o0&&n0?[(w.x-o0.x)-(n.x-n0.x),(w.y-o0.y)-(n.y-n0.y)]:null]);
   }
-  art.innerHTML=`<g fill="none" stroke-linecap="round" stroke="var(--bark)">${br}</g><g fill="none" stroke-linecap="round" stroke="var(--gold)">${ht}</g><g fill="var(--y1)">${fl[0]}</g><g fill="var(--y2)">${fl[1]}</g><g fill="var(--y3)">${fl[2]}</g>`;
+  art.innerHTML=`<g fill="none" stroke-linecap="round" stroke="var(--bark)">${br}${ht}</g><g fill="var(--y1)">${fl[0]}</g><g fill="var(--y2)">${fl[1]}</g><g fill="var(--y3)">${fl[2]}</g>`;
   nodes.replaceChildren(frag);
+  if(!calm()){art.animate([{opacity:0},{opacity:1}],320);for(const[els,d]of shift)for(const e of els){if(!d)e.animate([{opacity:0},{opacity:1}],320);else if(d[0]||d[1])e.animate([{translate:`${d[0]}px ${d[1]}px`},{translate:'0 0'}],{duration:320,easing:'ease-out'})}}
 }
-const mark=q=>{sel=q;hot=new Set();if(q){const a=q.split('/');a.forEach((_,i)=>hot.add(a.slice(0,i+1).join('/')))}};
-function toggle(q){const p=pos[q],sx=p.x*T.k+T.x,sy=p.y*T.k+T.y;const was=open.has(q);
-  if(was){for(const o of[...open])if(o===q||o.startsWith(q+'/'))open.delete(o);if(sel&&sel.startsWith(q+'/')){mark(null);shut()}}else open.add(q);
-  layout();const n=pos[q];T.x=sx-n.x*T.k;T.y=sy-n.y*T.k;apply();
-  if(!was){const a=area(),top=n.y-(NH+GY)-40,need=a.y+20-(top*T.k+T.y);if(need>0)fly(T.x,T.y+need,T.k)}
-  nodes.querySelector(`[data-t="${CSS.escape(q)}"]`)?.focus({preventScroll:true})}
+/* troca o foco sem mexer no zoom: a pessoa tocada parte de onde está na tela */
+function focus(q){const w=pos[q],sx=w&&w.x*T.k+T.x,sy=w&&w.y*T.k+T.y;foc=q;T.k=Math.min(1.2,Math.max(.72,T.k));layout(w&&q);
+  if(w){T.x=sx-pos[q].x*T.k;T.y=sy-pos[q].y*T.k;center(q)}else center(q,true)}
 const SRC={c:'Consta nas certidões da família.',l:'Aparece também em livro ou estudo de genealogia.','':'Vem de uma árvore feita por usuários do FamilySearch, ainda sem conferir em documento.'};
 const own=['renato','mae',...Object.keys(SIB)];
 function auto(k){const p=P[k],pr=[p.pai,p.mae].filter(Boolean).map(x=>P[x].n);
   return(pr.length===2?`Os pais eram ${pr[0]} e ${pr[1]}. `:pr.length?`Só um dos pais é conhecido: ${pr[0]}. `:'A árvore para aqui: os pais não são conhecidos. ')+'Ainda não achei uma história sobre esta pessoa.'}
-function show(q,move=true){const k=q.split('/').at(-1),p=P[k];mark(q);layout();
+function show(q){const k=q.split('/').at(-1),p=P[k];sel=q;
   $('sn').textContent=p.n;const g=gen[k];
   $('sm').textContent=[p.d,g>7?g+' gerações acima do Renato':g>1?({2:'avô',3:'bisavós',4:'trisavós',5:'tetravós',6:'pentavós',7:'hexavós'})[g].replace(/^./,c=>c.toUpperCase())+' do Renato':''].filter(Boolean).join(' · ');
   $('st').textContent=(R[k]||auto(k))+(own.includes(k)?'':' '+SRC[p.s]);
@@ -164,10 +167,9 @@ function show(q,move=true){const k=q.split('/').at(-1),p=P[k];mark(q);layout();
   const c=q.split('/').slice(0,-1);block('Filhos na árvore',(kids[k]||[]).map(x=>[x,x===c.at(-1)?c.join('/'):key(x)]));
   const o=$('path');o.replaceChildren();q.split('/').reverse().forEach((x,i,a)=>{const li=el('li'),b=el('button',P[x].n);b.type='button';b.onclick=()=>go(a.slice(i).reverse().join('/'));li.append(b);o.append(li)});
   $('sd').hidden=!gen[k];$('sheet').classList.add('up');$('sheet').scrollTop=0;
-  if(move)center(q,Math.max(T.k,.85))}
+  focus(q)}
 const shut=()=>$('sheet').classList.remove('up');
-function go(q){const a=q.split('/');a.slice(0,-1).forEach((_,i)=>open.add(a.slice(0,i+1).join('/')));show(q)}
-function only(k){if(!gen[k]){start();return show(key(k))}const q=key(k),a=q.split('/');open=new Set();a.slice(0,-1).forEach((_,i)=>open.add(a.slice(0,i+1).join('/')));show(q)}
+const go=show,only=k=>show(key(k));
 [['tib','Cacique Tibiriçá'],['anad','Ana de Anápolis'],['zeca','Zeca Batista'],['suz','Suzana Dias'],['art','Raposo Tavares'],['gbet','O holandês'],['ml2','Os Leme, de Bruges'],['cor','O flamengo'],['tapu','A mulher tapuia']].forEach(([k,t])=>{const b=el('button',t);b.type='button';b.onclick=()=>only(k);$('ways').append(b)});
 {const a=el('a','Ler em texto');a.href='https://github.com/renagod/arvore-familia-ramos#readme';a.target='_blank';a.rel='noopener';$('ways').append(a)}
 /* mover e aproximar */
@@ -180,13 +182,13 @@ addEventListener('pointermove',e=>{const o=pt.get(e.pointerId);if(!o)return;cons
   pt.set(e.pointerId,n)});
 const end=e=>{pt.delete(e.pointerId);if(!pt.size)view.classList.remove('drag')};
 addEventListener('pointerup',end);addEventListener('pointercancel',end);
-view.addEventListener('click',e=>{if(moved>7&&e.detail)return;const b=e.target.closest('button');if(!b)return;if(b.dataset.t)toggle(b.dataset.t);else show(b.dataset.q)});
+view.addEventListener('click',e=>{if(moved>7&&e.detail)return;const b=e.target.closest('button');if(!b)return;if(b.dataset.t){const up=$('sheet').classList.contains('up');if(up)show(b.dataset.t);else{sel=null;focus(b.dataset.t)}}else show(b.dataset.q)});
 view.addEventListener('wheel',e=>{e.preventDefault();zoomAt(e.clientX,e.clientY,Math.exp(-e.deltaY*(e.ctrlKey?.01:.0015)))},{passive:false});
-nodes.addEventListener('focusin',e=>{if(!e.target.matches(':focus-visible'))return;view.scrollTop=view.scrollLeft=0;const q=e.target.dataset.q;if(q)center(q)});
+nodes.addEventListener('focusin',e=>{if(!e.target.matches(':focus-visible'))return;view.scrollTop=view.scrollLeft=0;const q=e.target.dataset.q;if(q&&pos[q])center(q)});
 const mid=()=>{const a=area();return[a.x+a.w/2,a.y+a.h/2]};
 $('zi').onclick=()=>zoomAt(...mid(),1.35);$('zo').onclick=()=>zoomAt(...mid(),1/1.35);
-$('zh').onclick=()=>{shut();mark(null);start();layout();home()};
-$('x').onclick=()=>{shut();mark(null);layout()};
+$('zh').onclick=()=>{shut();sel=null;foc=HOME;layout();home(true)};
+$('x').onclick=()=>{shut();sel=null;nodes.querySelector('.sel')?.classList.remove('sel');center(foc)};
 addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('hits').hidden){$('q').value='';find()}else $('x').click()}});
 /* procurar */
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -196,7 +198,7 @@ function find(){const v=norm($('q').value.trim()),h=$('hits');h.hidden=!v;$('way
   if(!r.length)h.append(el('p','Ninguém com esse nome.'));
   r.slice(0,60).forEach(([k])=>{const b=el('button',P[k].n);b.type='button';b.append(el('small',[P[k].d,gen[k]>1?gen[k]+' gerações acima':''].filter(Boolean).join(' · ')));b.onclick=()=>{$('q').value='';find();$('q').blur();only(k)};h.append(b)})}
 $('q').oninput=find;
-start();layout();home(true);let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lw){lw=innerWidth;sel?center(sel,T.k,true):home(true)}});
+layout();home(true);let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lw){lw=innerWidth;layout();foc===HOME&&!sel?home(true):center(foc,true)}});
 }
 </script>
 </body>
