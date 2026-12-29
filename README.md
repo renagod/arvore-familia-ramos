@@ -2,7 +2,7 @@
 
 ![A árvore em pontos de luz, de 1285 até hoje](capa-3.jpg)
 
-De Anápolis, em Goiás, até o cacique Tibiriçá: 670 antepassados em 23 gerações.
+De Anápolis, em Goiás, até o cacique Tibiriçá: 672 antepassados em 23 gerações.
 
 **[Abrir a árvore interativa](https://renagod.github.io/arvore-familia-ramos/)** · [Todas as relações, uma por uma](RELACOES.md) · [O que se sabe de cada um](HISTORIAS.md)
 
@@ -36,6 +36,8 @@ graph BT
   M -.-> A["Avó"]
   A -.-> AS["Antônio Soares da Silva"]
   A -.-> AN["Anália Matos da Silva<br>n. 1927"]
+  AN -.-> TJ["Tertuliano José de Matos"]
+  AN -.-> LN["Maria Lina de Matos"]
   W --> PF["Péricles Ramos Filho<br>m. 1982"]
   W --> OL["Olga de Souza Ramos<br>m. 2004"]
   PF --> PE["Péricles Ramos<br>m. 1959"]
@@ -53,6 +55,8 @@ As setas vão do filho para os pais. As pontilhadas são relato da família, ain
 Wasington teve pelo menos três irmãos, todos já mortos: Eurípedes, Wellington e Euricles. Quem contou foi a família; as certidões deles ainda não foram vistas.
 
 **O lado da avó.** Os pais dela eram Antônio Soares da Silva, que morreu em Anápolis, e Anália Matos da Silva, nascida em Ipirá, na Bahia, em 11 de março de 1927. A informação é da família e foi registrada no FamilySearch pela Gabriella, sem documento anexado. Ipirá se chamava Santana do Camisão até 1931. Em dezembro de 2026, o FamilySearch não mostrava imagens de livros da cidade com nenhum dos dois nomes.
+
+Os pais de Anália eram Tertuliano José de Matos e Maria Lina de Matos. Quem contou foi a avó, neta deles, em dezembro de 2026. Nenhum dos dois apareceu nas buscas do FamilySearch. Há uma família José de Matos na região, a de [Anacleto](https://www.familysearch.org/pt/tree/person/details/MT54-SBW), batizado em Argoim em 1899 e com um filho nascido em Ipirá, mas nada liga uma à outra por enquanto.
 
 ## 2. Isaura era filha do coronel Zeca Batista?
 
@@ -145,6 +149,7 @@ Há também uma mulher tapuia, sem nome registrado, que o FamilySearch dá como 
 4. Casamento de Tobias (ou Josias) Rodrigues Siqueira e Maria Louzada, em Conquista (MG) ou Anápolis, por volta de 1895.
 5. Casamento de Olga e Péricles Ramos Filho, que pode levar aos avós de Olga em Catalão.
 6. Óbitos de Antônio Soares da Silva, em Anápolis, e de Anália Matos da Silva, que devem trazer os pais de cada um.
+7. Nascimento ou casamento de Anália, em Ipirá (antiga Santana do Camisão), por volta de 1927, que deve citar Tertuliano e Maria Lina.
 
 ## Fontes
 
