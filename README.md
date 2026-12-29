@@ -48,7 +48,11 @@ As setas vão do filho para os pais. As certidões param em Floro, Isaura, Josia
 - a nora Eleonora Louzada morreu em 28 de dezembro de 1969, também o mesmo dia;
 - o neto Péricles é casado com Olga e tem um filho Washington.
 
-Há ainda uma foto de cerca de 1900 em que Isaura aparece com o coronel. Falta ver o registro original de casamento ou de batismo.
+Há ainda uma foto de cerca de 1900 com a família do coronel. A legenda impressa cita Isaura, "à época, casada e grávida", ao lado da mãe, dona Chiquinha, e do pai.
+
+![O coronel Zeca Batista e a família, por volta de 1900](fotos/familia-zeca-batista.jpg)
+
+Falta ver o registro original de casamento ou de batismo.
 
 ## 3. Os pais de Floro
 
@@ -142,4 +146,4 @@ Parte dessas fontes foi lida só em trechos. Antes de usar esta árvore como pro
 
 ---
 
-Pesquisa e página feitas com ajuda do Claude em dezembro de 2026. Para mudar pessoas ou resumos, edite `codigo/pessoas.txt` e `codigo/resumos.txt` e rode `codigo/build.sh`.
+Pesquisa e página feitas com ajuda do Claude em dezembro de 2026. As fotos vieram do FamilySearch, na [ficha de Péricles Ramos](https://www.familysearch.org/pt/tree/person/memories/GJYL-KP4) e na [de Isaura Batista](https://www.familysearch.org/pt/tree/person/memories/M75J-66G). Para mudar pessoas ou resumos, edite `codigo/pessoas.txt` e `codigo/resumos.txt` e rode `codigo/build.sh`.

@@ -27,6 +27,10 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;bo
 .nm.he{font:500 22px/1.3 Alegreya,Georgia,serif;color:#ffe3b3}.nm.big{font:500 26px/1.3 Alegreya,Georgia,serif;color:#fff}.nm.hov{color:#241603}.nm.hov i{color:#5a3a08}
 .near .nm{background:rgb(6 11 23/.72)}.near .nm.big{background:rgb(6 11 23/.85)}.nm.hov,.near .nm.hov{background:#ffc872;text-shadow:none}.nm.par i{color:#ff9aa2}
 .nm.sr::before,.nm.sl::before{content:'';position:absolute;top:50%;width:11px;height:11px;margin-top:-5.5px;border:1.5px solid rgb(232 238 251/.75);border-radius:50%}.nm.sr::before{left:-15px}.nm.sl::before{right:-15px}
+.nm img{display:none}.nm.ph{display:flex;align-items:center;padding:4px 12px 4px 4px;border-radius:40px;background:rgb(6 11 23/.8)}.nm.ph img{display:block;width:46px;height:46px;border-radius:50%;margin-right:8px;object-fit:cover}.nm.ph.big img{width:68px;height:68px}
+#hd{display:flex;gap:16px;align-items:center}#ph{flex:none;padding:0;width:104px;height:104px;border-radius:6px;overflow:hidden}#ph img{width:100%;height:100%;object-fit:cover;display:block}
+#ti{width:132px;height:132px;border-radius:50%;object-fit:cover;margin-bottom:12px;box-shadow:0 0 0 2px #ffc872,0 0 40px #050914}
+#fv{border:0;padding:0;margin:auto;background:none;color:var(--ink);max-width:min(94vw,860px);text-align:center}#fv::backdrop{background:rgb(3 6 14/.92)}#fv img{display:block;margin:auto;max-width:100%;max-height:74dvh}#fv p{padding:14px 8px 0}#fv button{position:fixed;top:10px;right:12px;width:48px;height:48px;font-size:30px}
 #ring{position:absolute;left:-16px;top:-16px;width:32px;height:32px;border:2px solid #ffc872;border-radius:50%;opacity:0;transition:opacity .25s;will-change:transform}
 .yr{font-size:17px;color:var(--soft);opacity:0;transition:opacity .4s;font-variant-numeric:tabular-nums}
 header{position:fixed;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top)) 16px 0 20px;pointer-events:none;z-index:3}
@@ -61,7 +65,7 @@ h1 button{padding:10px 0}
 [hidden]{display:none!important}.tq{display:none}@media(pointer:coarse){.tq{display:inline}.ms{display:none}}
 @media(max-width:819px){.sel #leg,.near:not(.lo) #leg{opacity:0}#zi,#zo{display:none!important}body:not(.sel) #ctl{flex-direction:column}#foot{left:20px;right:20px;top:calc(68px + env(safe-area-inset-top));bottom:auto;text-align:left}
 .near:not(.sel):not(.trip) #lb{display:block;position:fixed;left:14px;bottom:calc(16px + env(safe-area-inset-bottom));min-height:48px;padding:0 16px;border-radius:24px;background:rgb(16 26 48/.92);border:1px solid #33456a;z-index:3}.near.lo #leg{bottom:calc(76px + env(safe-area-inset-bottom))}
-#sheet{max-height:46dvh}}
+#sheet{max-height:46dvh}.nm.ph img{width:32px;height:32px}#ph{width:88px;height:88px}}
 @media(min-width:820px){#sheet{left:auto;top:0;width:400px;max-height:none;border-top:0;border-left:1px solid #26344f;padding:78px 28px 28px;transform:translateX(102%)}#x{top:14px;right:16px}.sel #ctl{right:416px}#foot{right:300px}.sel #mb{visibility:hidden}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -85,8 +89,9 @@ h1 button{padding:10px 0}
 <li><svg viewBox="0 0 26 18" aria-hidden="true"><path d="M1 6C8 13 18 13 25 6" fill="none" stroke="#ff2f45" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="11" r="1.7" fill="#ffd9d6"/></svg>Casal</li>
 <li><svg viewBox="0 0 26 18" aria-hidden="true"><path d="M13 17V2M8 7l5-5 5 5" fill="none" stroke="#a9b6d0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Mais alto, mais antigo</li>
 </ul>
-<aside id="sheet" aria-labelledby="sn"><button id="x" type="button" aria-label="Fechar">×</button><h2 id="sn"></h2><p id="sm"></p><div id="sr"></div><p id="st"></p><button id="trip" type="button">Viajar do Renato até aqui</button></aside>
-<div id="cap" aria-live="polite"><p id="tn"></p><p id="td"></p><p id="tm"></p></div><button id="lb" type="button">Legenda</button>
+<aside id="sheet" aria-labelledby="sn"><button id="x" type="button" aria-label="Fechar">×</button><div id="hd"><button id="ph" type="button" aria-label="Ver a foto inteira" hidden><img id="phi" alt=""></button><div><h2 id="sn"></h2><p id="sm"></p></div></div><div id="sr"></div><p id="st"></p><button id="trip" type="button">Viajar do Renato até aqui</button></aside>
+<div id="cap" aria-live="polite"><img id="ti" alt="" hidden><p id="tn"></p><p id="td"></p><p id="tm"></p></div><button id="lb" type="button">Legenda</button>
+<dialog id="fv"><img id="big" alt=""><p id="bl"></p><button type="button" aria-label="Fechar">×</button></dialog>
 <div id="ctl"><button id="rl" type="button" aria-label="Girar para a esquerda" title="Girar"><svg viewBox="0 0 24 24" fill="none" stroke="#eef1f8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12a7 7 0 1 1 2.2 5.1"/><path d="M2.4 9.2L5 12.2l3-2.6"/></svg></button><button id="rr" type="button" aria-label="Girar para a direita" title="Girar"><svg viewBox="0 0 24 24" fill="none" stroke="#eef1f8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12a7 7 0 1 0-2.2 5.1"/><path d="M21.6 9.2L19 12.2l-3-2.6"/></svg></button><button id="zi" type="button" aria-label="Aproximar" title="Aproximar"><svg viewBox="0 0 24 24" fill="none" stroke="#eef1f8" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button><button id="zo" type="button" aria-label="Afastar" title="Afastar"><svg viewBox="0 0 24 24" fill="none" stroke="#eef1f8" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></button><button id="all" type="button" aria-label="Ver a árvore inteira" title="Ver a árvore inteira"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc872" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
 <button id="skip" type="button">Pular</button>
 <script src="x.js"></script>
