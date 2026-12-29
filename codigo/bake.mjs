@@ -24,6 +24,10 @@ const TOT=1100;for(let it=0;it<TOT;it++){const q=1-it/TOT,fx=new Float64Array(n)
 for(let i=0;i<n;i++){const r=Math.hypot(x[i],z[i]);y[i]-=r*r*.012}
 const f3=v=>+v.toFixed(3),g=ord.map(k=>gen[k]);
 const out=ord.map((k,i)=>[k,P[k][1],P[k][2],P[k][5],g[i],par[i],f3(x[i]),f3(y[i]),f3(z[i]),w[i],[P[k][3],P[k][4]].filter(Boolean).map(p=>ix[p])]);
-fs.writeFileSync('dados.json',JSON.stringify({p:out,r:res,k:K}));
+// anos para a linha do tempo: [nasceu, é estimado?, morreu, é estimado?]. Sem data de morte, conta 65 anos de vida
+const tempo=ord.map(k=>{const d=P[k][2];let b=null,m=null,x;if(x=d.match(/^(?:c\. )?(\d{4})–(?:c\. )?(\d{4})$/)){b=+x[1];m=+x[2]}else if(x=d.match(/^n\. (?:c\. )?(\d{4})$/))b=+x[1];else if(x=d.match(/^m\. (\d{4})$/))m=+x[1];const eb=b==null,em=m==null;if(eb)b=m!=null?m-60:Y[k];if(em)m=b+65;if(k==='renato'||k==='mae')m=2100;return[b,+eb,m,+em]});
+const txt=(f,n)=>fs.readFileSync(f,'utf8').trim().split('\n').map(l=>{const q=l.split('|');while(q.length<n)q.push('');return q});
+const lug=txt('lugares.txt',6).map(q=>[q[0],q[1],q[2],+q[3],+q[4],q[5]?1:0]),vid=txt('vidas.txt',5).map(q=>{if(!(q[0]in ix)||!lug.some(l=>l[0]===q[3]))throw Error('vidas.txt: '+q);return[ix[q[0]],q[1],q[2]?+q[2]:tempo[ix[q[0]]][0],q[3],q[2]?0:1,q[4]?1:0]});
+fs.writeFileSync('dados.json',JSON.stringify({p:out,r:res,k:K,t:tempo,l:lug,v:vid}));
 let near=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(Math.hypot(x[i]-x[j],y[i]-y[j],z[i]-z[j])<.09)near++;
 console.log(n,'pessoas; altura',f3(Math.max(...y)),'raio',f3(Math.max(...x.map((v,i)=>Math.hypot(v,z[i])))),'muito juntos',near,'mais antigo',Math.min(...Object.values(Y)));

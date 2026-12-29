@@ -63,31 +63,53 @@ h1 button{padding:10px 0}
 #ctl button{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:rgb(16 26 48/.92);border:1px solid #33456a;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}#ctl button:active{background:#2a3b60}#ctl svg{width:24px;height:24px;pointer-events:none}
 .trip #ctl{opacity:0;visibility:hidden}#lb{display:none}
 [hidden]{display:none!important}.tq{display:none}@media(pointer:coarse){.tq{display:inline}.ms{display:none}}
-@media(max-width:819px){.sel #leg,.near:not(.lo) #leg{opacity:0}#zi,#zo{display:none!important}body:not(.sel) #ctl{flex-direction:column}#foot{left:20px;right:20px;top:calc(68px + env(safe-area-inset-top));bottom:auto;text-align:left}
-.near:not(.sel):not(.trip) #lb{display:block;position:fixed;left:14px;bottom:calc(16px + env(safe-area-inset-bottom));min-height:48px;padding:0 16px;border-radius:24px;background:rgb(16 26 48/.92);border:1px solid #33456a;z-index:3}.near.lo #leg{bottom:calc(76px + env(safe-area-inset-bottom))}
+@media(max-width:819px){.sel #leg,body:not(.lo) #leg{opacity:0;visibility:hidden}#zi,#zo{display:none!important}body:not(.sel) #ctl{flex-direction:column}#foot{left:20px;right:20px;top:calc(68px + env(safe-area-inset-top));bottom:auto;text-align:left}
+body:not(.sel):not(.trip) #lb{display:block;position:fixed;left:14px;bottom:calc(16px + env(safe-area-inset-bottom));min-height:48px;padding:0 16px;border-radius:24px;background:rgb(16 26 48/.92);border:1px solid #33456a;z-index:3}.lo #leg{bottom:calc(72px + env(safe-area-inset-bottom));padding:10px 16px 10px 10px;background:rgb(10 17 32/.94);border:1px solid #26344f;border-radius:6px}
 #sheet{max-height:46dvh}.nm.ph img{width:32px;height:32px}#ph{width:88px;height:88px}}
 @media(min-width:820px){#sheet{left:auto;top:0;width:400px;max-height:none;border-top:0;border-left:1px solid #26344f;padding:78px 28px 28px;transform:translateX(102%)}#x{top:14px;right:16px}.sel #ctl{right:416px}#foot{right:300px}.sel #mb{visibility:hidden}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#p{position:fixed;inset:0;width:100%;height:100%;display:none;touch-action:none;background:#070d1b}#p.over{cursor:pointer}#p.pull{cursor:grabbing}
+[data-modo=arvore] #p,[data-modo=mapa] #p{display:block}[data-modo=arvore] :is(#c,#labs,#foot,#rl,#rr,.l3),[data-modo=mapa] :is(#c,#labs,#foot,#rl,#rr,#leg,#lb){display:none!important}
+#modos{display:flex;padding:3px;background:rgb(16 26 48/.92);border:1px solid #33456a;border-radius:25px}#modos button{min-height:40px;padding:0 18px;border-radius:20px;font-weight:500;color:var(--soft)}#modos button[aria-pressed=true]{background:var(--gold);color:#241603;font-weight:700}
+#tempo{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom));width:430px;display:flex;align-items:center;gap:12px;padding:8px 18px 8px 8px;background:rgb(16 26 48/.94);border:1px solid #33456a;border-radius:32px;z-index:3}
+#tempo button{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);display:grid;place-items:center}#tempo svg{width:24px;height:24px;fill:#241603}#tempo .pa,#tempo.on .pl{display:none}#tempo.on .pa{display:block}
+#tempo div{flex:1;min-width:0}#tempo p{display:flex;justify-content:space-between;align-items:baseline;gap:10px;line-height:1.2}#tempo b{font:500 21px/1.1 Alegreya,Georgia,serif;font-variant-numeric:tabular-nums lining-nums}#tempo small{font-size:16px;color:var(--soft);font-variant-numeric:tabular-nums}
+#tempo input{display:block;width:100%;height:26px;margin:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer;touch-action:none}
+#tempo input::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(90deg,#ffc872 var(--p),#3d5079 var(--p))}#tempo input::-moz-range-track{height:4px;border-radius:2px;background:linear-gradient(90deg,#ffc872 var(--p),#3d5079 var(--p))}
+#tempo input::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-8px;border-radius:50%;background:#fff3dc;border:0}#tempo input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff3dc;border:0}
+.trip #tempo{visibility:hidden}#leg{margin-bottom:76px}@media(min-width:820px){#foot{left:464px!important}}#nl,#tudo{display:none}
+[data-modo=mapa]:not(.sel) #nl:not(:empty),[data-modo=arvore]:not(.sel) #nl:not(:empty){display:block;position:fixed;left:14px;bottom:calc(88px + env(safe-area-inset-bottom));padding:5px 14px;border-radius:18px;background:rgb(16 26 48/.92);color:var(--soft);font-size:17px;line-height:1.35;pointer-events:none;z-index:2}
+[data-modo=arvore] header,[data-modo=mapa] header{padding-bottom:20px;background:linear-gradient(rgb(5 9 20/.96) 55%,transparent)}[data-modo=arvore] #leg{left:464px;right:180px;margin:0;bottom:calc(20px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:0 18px}[data-modo=arvore] #leg li:nth-child(n+4),[data-modo=arvore].sel #leg{display:none}
+[data-modo=arvore] #tudo{display:flex;align-items:center;position:fixed;right:14px;top:calc(72px + env(safe-area-inset-top));min-height:46px;border-radius:23px;background:rgb(16 26 48/.92);border:1px solid #33456a;font-weight:500;z-index:2}#tudo button{width:46px;height:46px;font-size:24px;line-height:1;color:var(--gold)}#gn{min-width:6.2em;text-align:center}.nm.mor{opacity:.55}.sel #tudo{display:none!important}
+.gente{list-style:none;margin:12px 0 0;padding:0}.gente button{display:block;width:100%;text-align:left;padding:9px 0;border-bottom:1px solid #26344f}.gente small{display:block;color:var(--soft);font-size:17px}
+@media(max-width:819px){header{flex-wrap:wrap;row-gap:8px}#modos{order:3;width:100%}#modos button{flex:1;padding:0}#menu{top:calc(120px + env(safe-area-inset-top))}#tempo{left:10px;right:10px;width:auto}.sel #tempo{visibility:hidden}#leg,#foot{margin-bottom:0}
+body:not(.sel) #ctl{bottom:calc(88px + env(safe-area-inset-bottom))}#foot{top:calc(120px + env(safe-area-inset-top))!important}#leg{margin-bottom:74px}#nl{max-width:calc(100vw - 92px)}[data-modo=arvore] #nl{bottom:calc(146px + env(safe-area-inset-bottom))!important}body:not(.sel):not(.trip) #lb{bottom:calc(88px + env(safe-area-inset-bottom))!important}[data-modo=arvore] #tudo{right:auto;left:14px;top:auto;bottom:calc(88px + env(safe-area-inset-bottom))}[data-modo=arvore] :is(#leg,#lb){display:none!important}}
+@media(max-width:819px) and (orientation:landscape){header{flex-wrap:nowrap}#modos{order:0;width:auto}#modos button{padding:0 16px}#menu{top:68px}#foot{top:72px!important}}
+.sm{color:var(--soft);font-size:16px;line-height:1.35}
 </style>
 </head>
 <body>
 <canvas id="c" role="img" aria-label="Árvore da família em três dimensões. Cada ponto de luz é uma pessoa. Use Procurar para chegar a alguém pelo nome."></canvas>
+<canvas id="p" role="img" aria-label="Árvore em caixas ou mapa da família. Use Procurar para chegar a alguém pelo nome."></canvas>
 <div id="labs" aria-hidden="true"><div id="ring"></div></div>
-<header><h1><button id="home" type="button" title="Ver a árvore inteira">Família Ramos</button></h1><button id="mb" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 20 20" fill="none" stroke="#ffc872" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg>Procurar</button></header>
+<header><h1><button id="home" type="button" title="Ver a árvore inteira">Família Ramos</button></h1><nav id="modos" aria-label="Jeito de ver"><button id="m-3d" type="button" aria-pressed="true">3D</button><button id="m-arvore" type="button" aria-pressed="false">Árvore</button><button id="m-mapa" type="button" aria-pressed="false">Mapa</button></nav><button id="mb" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 20 20" fill="none" stroke="#ffc872" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg>Procurar</button></header>
 <div id="menu" hidden>
   <input id="q" type="search" autocomplete="off" placeholder="Nome ou sobrenome" aria-label="Nome ou sobrenome">
   <div id="hits"></div>
   <div id="pre"><h2>Viajar até</h2><div id="ways"></div>
-  <p class="more"><a href="https://github.com/renagod/arvore-familia-ramos#readme" target="_blank" rel="noopener">Ler as relações em texto</a></p></div>
+  <p class="more"><a href="https://github.com/renagod/arvore-familia-ramos#readme" target="_blank" rel="noopener">Ler as relações em texto</a></p>
+  <p class="more sm">Na linha do tempo, quem não tem data registrada entra com ano estimado. Contornos do mapa: Natural Earth.</p></div>
 </div>
 <p id="foot"><span class="tq">Arraste para mover. Com dois dedos, aproxime e gire.</span><span class="ms">Arraste para mover, role para aproximar. O botão direito gira.</span></p>
+<p id="nl"></p><div id="tudo" role="group" aria-label="Quantas gerações abrir"><button id="ge" type="button" aria-label="Uma geração a menos">–</button><span id="gn" aria-live="polite">6 gerações</span><button id="gm" type="button" aria-label="Uma geração a mais">+</button></div>
+<div id="tempo"><button type="button" aria-label="Tocar a linha do tempo"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pl" d="M8 5.5v13l11-6.5z"/><path class="pa" d="M7.5 6h3.4v12H7.5zM13.1 6h3.4v12h-3.4z"/></svg></button><div><p><b></b><small></small></p><input type="range" step="1" aria-label="Ano"></div></div>
 <ul id="leg" aria-label="Legenda">
 <li><svg viewBox="0 0 26 18" aria-hidden="true"><circle cx="13" cy="9" r="5" fill="#ffb857"/></svg>Certidão ou relato da família</li>
 <li><svg viewBox="0 0 26 18" aria-hidden="true"><circle cx="13" cy="9" r="5" fill="#fff3dc"/></svg>Citada em livro ou estudo</li>
 <li><svg viewBox="0 0 26 18" aria-hidden="true"><circle cx="13" cy="9" r="5" fill="#94b3ff"/></svg>Só no FamilySearch</li>
 <li><svg viewBox="0 0 26 18" aria-hidden="true"><defs><linearGradient id="lg"><stop stop-color="#ffb35c"/><stop offset="1" stop-color="#9db4ee"/></linearGradient></defs><path d="M0 13C8 13 16 5 26 5.01" fill="none" stroke="url(#lg)" stroke-width="2.4" stroke-linecap="round"/></svg>De pais para filhos</li>
 <li><svg viewBox="0 0 26 18" aria-hidden="true"><path d="M1 6C8 13 18 13 25 6" fill="none" stroke="#ff2f45" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="11" r="1.7" fill="#ffd9d6"/></svg>Casal</li>
-<li><svg viewBox="0 0 26 18" aria-hidden="true"><path d="M13 17V2M8 7l5-5 5 5" fill="none" stroke="#a9b6d0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Mais alto, mais antigo</li>
+<li class="l3"><svg viewBox="0 0 26 18" aria-hidden="true"><path d="M13 17V2M8 7l5-5 5 5" fill="none" stroke="#a9b6d0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Mais alto, mais antigo</li>
 </ul>
 <aside id="sheet" aria-labelledby="sn"><button id="x" type="button" aria-label="Fechar">×</button><div id="hd"><button id="ph" type="button" aria-label="Ver a foto inteira" hidden><img id="phi" alt=""></button><div><h2 id="sn"></h2><p id="sm"></p></div></div><div id="sr"></div><p id="st"></p><button id="trip" type="button">Viajar do Renato até aqui</button></aside>
 <div id="cap" aria-live="polite"><img id="ti" alt="" hidden><p id="tn"></p><p id="td"></p><p id="tm"></p></div><button id="lb" type="button">Legenda</button>

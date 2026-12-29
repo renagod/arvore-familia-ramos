@@ -6,7 +6,15 @@ De Anápolis, em Goiás, até o cacique Tibiriçá: 667 antepassados em 23 gera�
 
 **[Abrir a árvore interativa](https://renagod.github.io/arvore-familia-ramos/)** · [Todas as relações, uma por uma](RELACOES.md) · [O que se sabe de cada um](HISTORIAS.md)
 
-Na página, cada luz é uma pessoa e a altura mostra o ano de nascimento, às vezes estimado. Os fios vermelhos ligam os casais, e a legenda explica as outras cores. Arraste para mover. No celular, use dois dedos para aproximar e girar. No computador, a roda do mouse aproxima e o botão direito gira. Em **Procurar**, dá para viajar do Renato até alguém, geração por geração.
+A página tem três jeitos de ver a mesma família:
+
+- **[3D](https://renagod.github.io/arvore-familia-ramos/)**: cada luz é uma pessoa e a altura mostra o ano de nascimento. Os fios vermelhos ligam os casais.
+- **[Árvore](https://renagod.github.io/arvore-familia-ramos/#arvore)**: caixas e setas. O número no canto da caixa abre os antepassados daquela pessoa.
+- **[Mapa](https://renagod.github.io/arvore-familia-ramos/#mapa)**: onde cada um nasceu, casou, viveu e morreu, com setas para as mudanças. Por enquanto, 48 pessoas têm lugar tirado de certidão, livro, estudo ou da ficha do FamilySearch.
+
+A linha do tempo, no canto de baixo, vale para os três. Quem ainda não nasceu some, e quem já morreu fica apagado. Sem data registrada, o nascimento é estimado pelos parentes. Sem data de morte, a conta usa 65 anos de vida. Por isso o número de vivos é aproximado.
+
+Arraste para mover. No celular, use dois dedos para aproximar. No computador, use a roda do mouse. Em **Procurar**, dá para achar qualquer pessoa pelo nome.
 
 Esta árvore segue só o lado do avô Wasington Ramos. As ligações não têm todas a mesma força, e este texto explica quais estão provadas, quais são prováveis e quais ainda são dúvida.
 
@@ -148,4 +156,6 @@ Parte dessas fontes foi lida só em trechos. Antes de usar esta árvore como pro
 
 ---
 
-Pesquisa e página feitas com ajuda do Claude em dezembro de 2026. As fotos vieram do FamilySearch, na [ficha de Péricles Ramos](https://www.familysearch.org/pt/tree/person/memories/GJYL-KP4) e na [de Isaura Batista](https://www.familysearch.org/pt/tree/person/memories/M75J-66G). Para mudar pessoas ou resumos, edite `codigo/pessoas.txt` e `codigo/resumos.txt` e rode `codigo/build.sh`.
+Pesquisa e página feitas com ajuda do Claude em dezembro de 2026. As fotos vieram do FamilySearch, na [ficha de Péricles Ramos](https://www.familysearch.org/pt/tree/person/memories/GJYL-KP4) e na [de Isaura Batista](https://www.familysearch.org/pt/tree/person/memories/M75J-66G). Os contornos do mapa são do [Natural Earth](https://www.naturalearthdata.com/), em domínio público, no formato preparado pelo projeto [genealogia-brasil](https://github.com/jotage0410/genealogia-brasil), de licença MIT, que também inspirou as telas de árvore e mapa.
+
+Para mudar pessoas, resumos ou lugares, edite `pessoas.txt`, `resumos.txt`, `lugares.txt` e `vidas.txt` na pasta `codigo` e rode `build.sh` ali.
