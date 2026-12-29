@@ -1,6 +1,6 @@
 # Árvore da família Ramos
 
-![A árvore em pontos de luz, de 1285 até hoje](capa-2.jpg)
+![A árvore em pontos de luz, de 1285 até hoje](capa-3.jpg)
 
 De Anápolis, em Goiás, até o cacique Tibiriçá: 667 antepassados em 23 gerações.
 
