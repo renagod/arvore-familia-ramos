@@ -52,7 +52,7 @@ graph BT
 
 As setas vão do filho para os pais. As pontilhadas são relato da família, ainda sem certidão. As certidões param em Floro, Isaura, Josias, Maria Louzada, João e Maria de Souza.
 
-Wasington teve pelo menos três irmãos, todos já mortos: Eurípedes, Wellington e Euricles. Quem contou foi a família; as certidões deles ainda não foram vistas.
+Wasington teve pelo menos três irmãos, todos já mortos: Eurípedes, Wellington e Euricles. Eurípedes e Euricles eram gêmeos, uns três anos mais velhos que ele, então nasceram por volta de 1946. Quem contou foi a família; as certidões deles ainda não foram vistas.
 
 **O lado da avó.** Os pais dela eram Antônio Soares da Silva, que morreu em Anápolis, e Anália Matos da Silva, nascida em Ipirá, na Bahia, em 11 de março de 1927. A informação é da família e foi registrada no FamilySearch pela Gabriella, sem documento anexado. Ipirá se chamava Santana do Camisão até 1931. Em dezembro de 2026, o FamilySearch não mostrava imagens de livros da cidade com nenhum dos dois nomes.
 
@@ -161,7 +161,7 @@ Há também uma mulher tapuia, sem nome registrado, que o FamilySearch dá como 
 2. Batismo de Floro, Jaraguá, por volta de 1864.
 3. Batismo de Flora, Jaraguá, por volta de 1835, para confirmar que era filha de Baltazar.
 4. Casamento de Tobias (ou Josias) Rodrigues Siqueira e Maria Louzada, em Conquista (MG) ou Anápolis, por volta de 1895.
-5. Casamento de Olga e Péricles Ramos Filho, que pode levar aos avós de Olga em Catalão.
+5. Casamento de Olga e Péricles Ramos Filho, provavelmente entre 1944 e 1946, que pode levar aos avós de Olga em Catalão.
 6. Óbitos de Antônio Soares da Silva, em Anápolis, e de Anália Matos da Silva, que devem trazer os pais de cada um.
 7. Nascimento ou casamento de Anália, em Ipirá (antiga Santana do Camisão), por volta de 1927, que deve citar Tertuliano e Maria Lina.
 8. Ficha funcional ou carteira de trabalho de Antônio, da época da construção de Brasília.
