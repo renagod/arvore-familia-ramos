@@ -21,7 +21,7 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 - **Olga de Souza Ramos** (1921–2004). Filiação: João Dantas Pires e Maria de Souza Novaes. Na árvore, é pai ou mãe de Wasington Ramos. Prova: certidão.
 - **Sebastião de Souza Pires** (1920–1991). Filiação: João Dantas Pires e Maria de Souza Novaes. Irmão de Olga de Souza Ramos. Prova: edital de casamento em jornal de 1946.
 - **Natal de Souza Pires** (m. 2002). Filiação: João Dantas Pires e Maria de Souza Novaes. Irmão de Olga de Souza Ramos. Prova: só árvore de usuários.
-- **Geralda de Souza Pires**. Filiação: João Dantas Pires e Maria de Souza Novaes. Irmã de Olga de Souza Ramos. Prova: só árvore de usuários.
+- **Geralda de Souza Pires**. Filiação: João Dantas Pires e Maria de Souza Novaes. Irmã de Olga de Souza Ramos. Prova: árvore de usuários e relato da família.
 - **Antônio Soares da Silva**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Avó. Prova: relato da família.
 - **Anália Matos da Silva** (n. 1927). Filiação: Tertuliano José de Matos e Maria Lina de Matos. Na árvore, é pai ou mãe de Avó. Prova: relato da família.
 
