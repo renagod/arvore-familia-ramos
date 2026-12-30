@@ -62,7 +62,9 @@ Os pais de Anália eram Tertuliano José de Matos e Maria Lina de Matos. Quem co
 
 ## 2. Isaura era filha do coronel Zeca Batista?
 
-**Sim, segundo um livro de 1954.** A *Revista Genealógica Latina* (volumes 6 e 7, página 70) lista Isaura Batista entre os filhos do coronel, morto em 7 de dezembro de 1910, e a dá como casada com Floro. A mesma página traz a esposa do coronel, Francisca de Siqueira, como filha do comendador Manuel Barbo de Siqueira e de Maria Luíza Abrantes.
+**Sim.** O obituário dela diz isso com todas as letras. Saiu no jornal *O Anápolis* de 1º de julho de 1948, página 4, na [Hemeroteca Digital do IHGG](https://hemeroteca.ihgg.org/): Isaura Batista Ramos, filha de José da Silva Batista, o coronel Zeca Batista, nasceu em Pirenópolis em 17 de janeiro de 1877 e morreu na manhã de 28 de junho de 1948. Deixou 8 filhos, 27 netos e 5 bisnetos.
+
+Um livro de 1954 confirma. A *Revista Genealógica Latina* (volumes 6 e 7, página 70) lista Isaura Batista entre os filhos do coronel, morto em 7 de dezembro de 1910, e a dá como casada com Floro. A mesma página traz a esposa do coronel, Francisca de Siqueira, como filha do comendador Manuel Barbo de Siqueira e de Maria Luíza Abrantes.
 
 O FamilySearch já tinha uma Isaura Batista, nascida em Pirenópolis em 1877, casada com Floro em Anápolis em 1896 e filha do coronel José da Silva Batista e de Francisca de Siqueira.
 
@@ -76,7 +78,7 @@ Há ainda uma foto de cerca de 1900 com a família do coronel. A legenda impress
 
 ![O coronel Zeca Batista e a família, por volta de 1900](fotos/familia-zeca-batista.jpg)
 
-No texto digitalizado da revista, o ano de nascimento de Isaura aparece como 1871. Deve ser erro de leitura de 1877, porque a mesma página põe o casamento dos pais em meados dos anos 1870 e o batismo da mãe em 1857.
+No texto digitalizado da revista, o ano de nascimento de Isaura aparece como 1871. É erro: o obituário e o FamilySearch dizem 1877, e a mesma página põe o casamento dos pais em meados dos anos 1870 e o batismo da mãe em 1857.
 
 Falta ver o registro original de casamento ou de batismo.
 
@@ -86,11 +88,12 @@ Falta ver o registro original de casamento ou de batismo.
 
 Só um trecho da página pôde ser lido. Ele corta o nome de Flora depois de "Camargo", então o "Brito" continua vindo só do FamilySearch. A revista diz que Inácio era de Silvânia; o FamilySearch diz que ele nasceu em Pirenópolis.
 
-**O jornal *O Anápolis* reforça.** Foram lidas pelo texto digitalizado as edições de abril de 1942 a janeiro de 1944, na [Hemeroteca Digital do IHGG](https://hemeroteca.ihgg.org/):
+**O jornal *O Anápolis* reforça.** Foi pesquisado o texto digitalizado das edições de abril de 1942 a dezembro de 1944 e de parte das de 1947 e 1948, na [Hemeroteca Digital do IHGG](https://hemeroteca.ihgg.org/):
 
 - **11 de outubro de 1942, página 4.** Lopo de Sousa Ramos, irmão de Floro, convida para a missa por outro irmão, o professor Gomes de Sousa Ramos, morto em Uberaba. O aviso diz que o professor era da família Ramos de Bonfim, Jaraguá, e sobrinho do fundador da cidade. Combina com Inácio, pai deles, ser irmão do fundador.
 - **11 de julho de 1943, página 2.** Na história de Bonfim, hoje Silvânia, Inácio de Sousa Ramos aparece entre os vereadores eleitos em 1887.
 - **10 de outubro de 1943, páginas 2 e 4.** Lopo morreu em Anápolis, aos 75 anos, no dia 1º segundo a notícia; o decreto da prefeitura é do dia 2. Morava em Aracati, deixou viúva e seis filhos, um deles chamado Inácio, como o avô. O decreto o chama de Lopo Santana Ramos, membro da primeira junta que governou o município, em 1892.
+- **31 de março de 1944, página 14.** A lista de ruas do novo bairro Jundiaí, em homenagem póstuma, inclui Floro Ramos, Lopo Ramos e Antônio de Sousa Ramos.
 - **27 de dezembro de 1942, página 2.** A lista de jurados traz Péricles Ramos, comerciário. Pode ser o pai ou o filho.
 
 **O que ainda falta:** o batismo de Floro ou o casamento dele com Isaura, que são os documentos originais.
@@ -171,7 +174,7 @@ Há também uma mulher tapuia, sem nome registrado, que o FamilySearch dá como 
 - Luiz Gonzaga da Silva Leme, *Genealogia Paulistana*, títulos [Garcias Velhos](http://www.arvore.net.br/Paulistana/Garcias_2.htm), [Pires](http://www.arvore.net.br/Paulistana/Pires_4.htm) e [Camargos](http://www.arvore.net.br/paulistana/Camrg_4.htm).
 - ASBRAP: [Domingos Luís, o Carvoeiro](https://www.asbrap.org.br/artigos/rev9_art9.pdf), [Camacho](https://www.asbrap.org.br/artigos/rev13_art9.pdf), [Borba Gato](https://www.asbrap.org.br/artigos/rev16_art7.pdf) e [Leme](https://www.asbrap.org.br/artigos/rev12_art5.pdf).
 - [*Revista Genealógica Latina*, volumes 6 e 7, 1954](https://books.google.com.br/books?id=fWVlAAAAMAAJ), página 70, lida em trechos no Google Livros.
-- *O Anápolis*, 1942 e 1943, na [Hemeroteca Digital do IHGG](https://hemeroteca.ihgg.org/).
+- *O Anápolis*, 1942 a 1944, 1947 e 1948, na [Hemeroteca Digital do IHGG](https://hemeroteca.ihgg.org/).
 - [Estudo sobre a família Fleury Curado](https://www.revista.ueg.br/index.php/sapiencia/article/view/11217/7978), UEG.
 - [Família Leme na Madeira](https://run.unl.pt/handle/10362/95051), Margarida Leme.
 - [Flamengos em São Paulo, 1580–1640](https://www.scielo.br/j/tem/a/nJLHQ63BhzBwLchjWxYdTDB/), SciELO.

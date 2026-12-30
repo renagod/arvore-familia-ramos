@@ -34,7 +34,7 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 ## Tetravós
 
 - **Floro Sant’Ana Ramos** (1864–1937). Filiação: Inácio de Sousa Ramos e Flora de Camargo Brito. Na árvore, é pai ou mãe de Péricles Ramos. Prova: certidão.
-- **Isaura Batista Ramos** (n. 1877). Filiação: Coronel Zeca Batista e Francisca de Siqueira. Na árvore, é pai ou mãe de Péricles Ramos. Prova: certidão.
+- **Isaura Batista Ramos** (1877–1948). Filiação: Coronel Zeca Batista e Francisca de Siqueira. Na árvore, é pai ou mãe de Péricles Ramos. Prova: certidão.
 - **Josias Rodrigues Siqueira**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Leonor Louzada Ramos. Prova: certidão.
 - **Maria Louzada Siqueira**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Leonor Louzada Ramos. Prova: certidão.
 

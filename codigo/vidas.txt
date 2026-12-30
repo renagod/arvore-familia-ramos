@@ -14,6 +14,7 @@ floro|c|1896|anapolis
 floro|m|1937|anapolis
 isaura|n|1877|pirenopolis
 isaura|c|1896|anapolis
+isaura|m|1948|anapolis
 inacio|n|1831|pirenopolis
 inacio|v|1887|silvania|?
 gomes|v|1827|pirenopolis
