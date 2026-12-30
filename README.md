@@ -60,6 +60,10 @@ Três irmãos de Wasington já morreram: Eurípedes, Wellington e Euricles. Eur�
 
 ![O edital e a nota do casamento, em O Anápolis](fotos/casamento-pericles-filho-e-olga-1946.png)
 
+**Péricles Filho em Recife.** Quatro anos antes do casamento, ele servia em Recife. O retrato de farda, guardado no álbum da família, traz escrito "Tirada em 26/12/942, Recife - Pernambuco". Outra foto do álbum, de um homem de farda, tem a dedicatória "Ao Péricles, uma lembrança do nosso tempo de caserna", de 1942, assinada R.P. A família conta que ele só não foi para a guerra porque ficou doente. Falta achar um documento do serviço militar, como o certificado de reservista.
+
+![Péricles Ramos Filho em Recife, dezembro de 1942](fotos/pericles-filho-recife-1942.jpg)
+
 **Os pais e os irmãos de Olga.** A certidão de óbito de [João Dantas Pires](https://www.familysearch.org/pt/tree/person/memories/G7V3-Q5V), que outro ramo da família pôs no FamilySearch, diz que ele nasceu em Catalão, era operário e morreu em Anápolis em 27 de agosto de 1964, aos 75 anos. Era filho de Francisco Pires e Francisca Pires e casado com Maria de Souza Novaes, e deixou quatro filhos. Quem declarou a morte foi Péricles Ramos Filho, marido de Olga, o que confirma que é a mesma família.
 
 Os quatro filhos devem ser Olga, Sebastião, Natal e Geralda. Sebastião de Souza Pires (1920–1991) aparece também no jornal: o edital do casamento dele com Benedita Garcia, filha de Antonio Garcia Manha e Pillar Garcia Algarte, saiu em 2 de maio de 1946, página 2, com os mesmos pais. Natal e Geralda, nascidos em Pires do Rio, vêm do FamilySearch, que dá a ela o apelido de Nenzica. A família confirma: Eurípedes, filho de Olga, falava sempre da "tia Nenzica". Também vêm só do FamilySearch as datas de Maria de Souza Novaes (1898–1971), nascida em Ipameri. O batismo de João em Catalão, por volta de 1889, e o casamento dele com Maria, por volta de 1918, são os próximos passos.
@@ -214,6 +218,6 @@ Parte dessas fontes foi lida só em trechos. Antes de usar esta árvore como pro
 
 ---
 
-Pesquisa e página feitas com ajuda do Claude em dezembro de 2026. As fotos vieram do FamilySearch, na [ficha de Péricles Ramos](https://www.familysearch.org/pt/tree/person/memories/GJYL-KP4) e na [de Isaura Batista](https://www.familysearch.org/pt/tree/person/memories/M75J-66G). Os contornos do mapa são do [Natural Earth](https://www.naturalearthdata.com/), em domínio público, no formato preparado pelo projeto [genealogia-brasil](https://github.com/jotage0410/genealogia-brasil), de licença MIT, que também inspirou as telas de árvore, leque e mapa.
+Pesquisa e página feitas com ajuda do Claude em dezembro de 2026. O retrato de Péricles Filho é do álbum da família. As outras fotos vieram do FamilySearch, na [ficha de Péricles Ramos](https://www.familysearch.org/pt/tree/person/memories/GJYL-KP4) e na [de Isaura Batista](https://www.familysearch.org/pt/tree/person/memories/M75J-66G). Os contornos do mapa são do [Natural Earth](https://www.naturalearthdata.com/), em domínio público, no formato preparado pelo projeto [genealogia-brasil](https://github.com/jotage0410/genealogia-brasil), de licença MIT, que também inspirou as telas de árvore, leque e mapa.
 
 Para mudar pessoas, resumos ou lugares, edite `pessoas.txt`, `resumos.txt`, `lugares.txt` e `vidas.txt` na pasta `codigo` e rode `build.sh` ali.
