@@ -2,7 +2,7 @@
 
 ![A árvore em pontos de luz, de 1285 até hoje](capa-3.jpg)
 
-De Anápolis, em Goiás, até o cacique Tibiriçá: 672 antepassados em 23 gerações.
+De Anápolis, em Goiás, até o cacique Tibiriçá: 674 antepassados em 23 gerações.
 
 **[Abrir a árvore interativa](https://renagod.github.io/arvore-familia-ramos/)** · [Todas as relações, uma por uma](RELACOES.md) · [O que se sabe de cada um](HISTORIAS.md)
 
@@ -42,15 +42,17 @@ graph BT
   W --> OL["Olga de Souza Ramos<br>m. 2004"]
   PF --> PE["Péricles Ramos<br>m. 1959"]
   PF --> LE["Leonor Louzada Ramos<br>m. 1969"]
-  OL --> JD["João Dantas Pires"]
-  OL --> MS["Maria de Souza Novaes"]
+  OL --> JD["João Dantas Pires<br>1889–1964"]
+  OL --> MS["Maria de Souza Novaes<br>1898–1971"]
+  JD --> FP["Francisco Pires"]
+  JD --> FC["Francisca Pires"]
   PE --> FL["Floro Ramos"]
   PE --> IS["Isaura Batista Ramos"]
   LE --> JO["Josias Rodrigues Siqueira"]
   LE --> ML["Maria Louzada Siqueira"]
 ```
 
-As setas vão do filho para os pais. As pontilhadas são relato da família, ainda sem certidão. As certidões param em Floro, Isaura, Josias, Maria Louzada, João e Maria de Souza.
+As setas vão do filho para os pais. As pontilhadas são relato da família, ainda sem certidão. As certidões param em Floro, Isaura, Josias, Maria Louzada, Maria de Souza, Francisco e Francisca Pires.
 
 Wasington teve pelo menos três irmãos, todos já mortos: Eurípedes, Wellington e Euricles. Eurípedes e Euricles eram gêmeos, uns três anos mais velhos que ele, então devem ter nascido em 1946 ou 1947. Quem contou foi a família; as certidões deles ainda não foram vistas. Não há nota do nascimento em *O Anápolis* de 1945 nem de 1946.
 
@@ -58,7 +60,9 @@ Wasington teve pelo menos três irmãos, todos já mortos: Eurípedes, Wellingto
 
 ![O edital e a nota do casamento, em O Anápolis](fotos/casamento-pericles-filho-e-olga-1946.png)
 
-**Olga tinha um irmão.** O jornal de 2 de maio de 1946, página 2, traz o edital de Sebastião de Souza Pires, comerciário, nascido no município de Ipameri em 28 de março de 1920 e filho do mesmo casal. Ele ia se casar com Benedita Garcia, filha de Antonio Garcia Manha e Pillar Garcia Algarte. Os registros de Ipameri e Catalão, por volta de 1920, são o lugar para procurar os avós de Olga.
+**Os pais e os irmãos de Olga.** A certidão de óbito de [João Dantas Pires](https://www.familysearch.org/pt/tree/person/memories/G7V3-Q5V), que outro ramo da família pôs no FamilySearch, diz que ele nasceu em Catalão, era operário e morreu em Anápolis em 27 de agosto de 1964, aos 75 anos. Era filho de Francisco Pires e Francisca Pires e casado com Maria de Souza Novaes, e deixou quatro filhos. Quem declarou a morte foi Péricles Ramos Filho, marido de Olga, o que confirma que é a mesma família.
+
+Os quatro filhos devem ser Olga, Sebastião, Natal e Geralda. Sebastião de Souza Pires (1920–1991) aparece também no jornal: o edital do casamento dele com Benedita Garcia, filha de Antonio Garcia Manha e Pillar Garcia Algarte, saiu em 2 de maio de 1946, página 2, com os mesmos pais. Natal e Geralda, nascidos em Pires do Rio, vêm só do FamilySearch, assim como as datas de Maria de Souza Novaes (1898–1971), nascida em Ipameri. O batismo de João em Catalão, por volta de 1889, e o casamento dele com Maria, por volta de 1918, são os próximos passos.
 
 **O lado da avó.** Os pais dela eram Antônio Soares da Silva, que morreu em Anápolis, e Anália Matos da Silva, nascida em Ipirá, na Bahia, em 11 de março de 1927. A informação é da família e foi registrada no FamilySearch pela Gabriella, sem documento anexado. Ipirá se chamava Santana do Camisão até 1931. Em dezembro de 2026, o FamilySearch não mostrava imagens de livros da cidade com nenhum dos dois nomes.
 

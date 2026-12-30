@@ -8,8 +8,10 @@ tertul|Tertuliano José de Matos||||c
 mlina|Maria Lina de Matos||||c
 perf|Péricles Ramos Filho|1921–1982|per|leo|c
 olga|Olga de Souza Ramos|1921–2004|jdp|msn|c
-jdp|João Dantas Pires||||c
-msn|Maria de Souza Novaes||||c
+jdp|João Dantas Pires|1889–1964|jdpai|jdmae|c
+msn|Maria de Souza Novaes|1898–1971|||c
+jdpai|Francisco Pires||||c
+jdmae|Francisca Pires||||c
 per|Péricles Ramos|c. 1897–1959|floro|isaura|c
 leo|Leonor Louzada Ramos|c. 1900–1969|josias|mlou|c
 josias|Josias Rodrigues Siqueira||||c

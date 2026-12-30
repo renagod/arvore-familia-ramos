@@ -19,7 +19,9 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 
 - **Péricles Ramos Filho** (1921–1982). Filiação: Péricles Ramos e Leonor Louzada Ramos. Na árvore, é pai ou mãe de Wasington Ramos. Prova: certidão.
 - **Olga de Souza Ramos** (1921–2004). Filiação: João Dantas Pires e Maria de Souza Novaes. Na árvore, é pai ou mãe de Wasington Ramos. Prova: certidão.
-- **Sebastião de Souza Pires** (n. 1920). Filiação: João Dantas Pires e Maria de Souza Novaes. Irmão de Olga de Souza Ramos. Prova: edital de casamento em jornal de 1946.
+- **Sebastião de Souza Pires** (1920–1991). Filiação: João Dantas Pires e Maria de Souza Novaes. Irmão de Olga de Souza Ramos. Prova: edital de casamento em jornal de 1946.
+- **Natal de Souza Pires** (m. 2002). Filiação: João Dantas Pires e Maria de Souza Novaes. Irmão de Olga de Souza Ramos. Prova: só árvore de usuários.
+- **Geralda de Souza Pires**. Filiação: João Dantas Pires e Maria de Souza Novaes. Irmã de Olga de Souza Ramos. Prova: só árvore de usuários.
 - **Antônio Soares da Silva**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Avó. Prova: relato da família.
 - **Anália Matos da Silva** (n. 1927). Filiação: Tertuliano José de Matos e Maria Lina de Matos. Na árvore, é pai ou mãe de Avó. Prova: relato da família.
 
@@ -34,13 +36,15 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 - **Lourival Ramos** (n. 1909). Filiação: Floro Sant’Ana Ramos e Isaura Batista Ramos. Irmão de Péricles Ramos. Prova: livro ou estudo.
 - **Gentil Ramos** (n. 1911). Filiação: Floro Sant’Ana Ramos e Isaura Batista Ramos. Irmão de Péricles Ramos. Prova: livro ou estudo.
 - **Leonor Louzada Ramos** (c. 1900–1969). Filiação: Josias Rodrigues Siqueira e Maria Louzada Siqueira. Na árvore, é pai ou mãe de Péricles Ramos Filho. Prova: certidão.
-- **João Dantas Pires**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Olga de Souza Ramos. Prova: certidão.
-- **Maria de Souza Novaes**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Olga de Souza Ramos. Prova: certidão.
+- **João Dantas Pires** (1889–1964). Filiação: Francisco Pires e Francisca Pires. Na árvore, é pai ou mãe de Olga de Souza Ramos. Prova: certidão.
+- **Maria de Souza Novaes** (1898–1971). Filiação: pais não encontrados. Na árvore, é pai ou mãe de Olga de Souza Ramos. Prova: certidão.
 - **Tertuliano José de Matos**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Anália Matos da Silva. Prova: relato da família.
 - **Maria Lina de Matos**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Anália Matos da Silva. Prova: relato da família.
 
 ## Tetravós
 
+- **Francisco Pires**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de João Dantas Pires. Prova: certidão.
+- **Francisca Pires**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de João Dantas Pires. Prova: certidão.
 - **Floro Sant’Ana Ramos** (1864–1937). Filiação: Inácio de Sousa Ramos e Flora de Camargo Brito. Na árvore, é pai ou mãe de Péricles Ramos. Prova: certidão.
 - **Isaura Batista Ramos** (1877–1948). Filiação: Coronel Zeca Batista e Francisca de Siqueira. Na árvore, é pai ou mãe de Péricles Ramos. Prova: certidão.
 - **Josias Rodrigues Siqueira**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Leonor Louzada Ramos. Prova: certidão.

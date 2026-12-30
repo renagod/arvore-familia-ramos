@@ -6,10 +6,12 @@ perf|m|1982|anapolis
 olga|n|1921|catalao
 olga|c|1946|anapolis
 olga|m|2004|anapolis
+jdp|n|1889|catalao
 jdp|v|1920|ipameri|?
-jdp|v|1921|catalao|?
-msn|v|1920|ipameri|?
+jdp|m|1964|anapolis
+msn|n|1898|ipameri
 msn|v|1921|catalao|?
+msn|m|1971|anapolis
 per|n|1897|anapolis
 per|m|1959|anapolis
 leo|n|1900|anapolis
