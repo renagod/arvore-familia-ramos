@@ -128,6 +128,8 @@ Só um trecho da página pôde ser lido. Ele corta o nome de Flora depois de "Ca
 - **31 de março de 1946, página 4.** Em "Subsídios à história de Anápolis", João Luiz de Oliveira conta que Zeca Batista foi o primeiro professor do lugar e presidiu a junta que instalou o município em 10 de março de 1892, tendo Lopo de Sousa Ramos entre os membros. Antônio de Sousa Ramos ajudou na campanha para a vila virar cidade, em 1907. O artigo também dá Gomes de Sousa Ramos como fundador.
 - **27 de dezembro de 1942, página 2.** A lista de jurados traz Alarico Ramos e Nelson Ramos, marceneiros, e Lourival Ramos e Péricles Ramos, comerciários, todos de Anápolis. São quatro nomes dos filhos de Floro, então provavelmente são eles, mas a lista não diz quem eram os pais. Péricles pode ser o pai ou o filho.
 
+**Floro no jornal oficial do estado.** O *Semanario Official*, número 454, de janeiro de 1909, página 3, traz a portaria de 12 de novembro de 1908 que exonera "o cidadão Floro de Sant'Anna Ramos do cargo de Delegado Litterario de Annapolis" e nomeia Antonio Xavier Nunes no lugar dele. O delegado literário fiscalizava as escolas do lugar. A edição está na [Hemeroteca Digital da Biblioteca Nacional](https://memoria.bn.gov.br/DocReader/DocReader.aspx?bib=709484&pagfis=1683).
+
 **O que ainda falta:** o batismo de Floro ou o casamento dele com Isaura, que são os documentos originais.
 
 ## 4. De Flora até o cacique Tibiriçá
