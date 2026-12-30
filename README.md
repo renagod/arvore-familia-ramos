@@ -82,6 +82,23 @@ No texto digitalizado da revista, o ano de nascimento de Isaura aparece como 187
 
 Falta ver o registro original de casamento ou de batismo.
 
+### Os oito filhos de Floro e Isaura
+
+O obituário de 1948 fala em 8 filhos, sem dizer os nomes. A mesma página 70 da *Revista Genealógica Latina* traz a lista: Péricles, Judi, Francisca, Araci, Nelson, Alarico, Lourival e Gentil, "quase todos casados". O FamilySearch tem os mesmos oito, na mesma ordem.
+
+| Filho | Nascimento, em Anápolis | Casamento e morte |
+| --- | --- | --- |
+| **Péricles** | 11 de setembro de 1897 | Com Leonor Louzada. Morreu em Anápolis em 29 de março de 1959 |
+| **Judi** | 18 de agosto de 1899 | Morreu em Anápolis |
+| **Francisca** | 12 de agosto de 1901 | Com José Borges de Almeida |
+| **Araci** | 9 de junho de 1903 | Com Joaquim Crispim de Sousa Sobrinho (1892–1961) |
+| **Nelson** | 27 de julho de 1905 | Com Idalides Rodrigues da Cunha. Morreu em Goiânia em 24 de junho de 1973 |
+| **Alarico** | 28 de julho de 1907 | Nada encontrado |
+| **Lourival** | 27 de abril de 1909 | Com Miguelina de Godói |
+| **Gentil** | 8 de dezembro de 1911 | Com Maria Gabriela de Lima. Morreu em Araguari, em Minas Gerais |
+
+Os nomes têm a prova da revista. Datas e casamentos vêm só do FamilySearch, sem documento anexado, com uma exceção: a morte e o casamento de Péricles, que estão nas certidões. O nascimento dele não fecha por um ano: a certidão de óbito diz 62 anos, e a data do FamilySearch daria 61.
+
 ## 3. Os pais de Floro
 
 **Confirmado em livro.** A *Revista Genealógica Latina*, volumes 6 e 7, de 1954, página 70, diz que Isaura casou em Anápolis, em 18 de abril de 1896, com Floro Sant'Ana Ramos, filho de Inácio de Sousa Ramos, de Silvânia, e de Flora de Camargo. São os mesmos pais que o FamilySearch dá, com Floro nascido em Jaraguá por volta de 1864.

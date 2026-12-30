@@ -25,6 +25,13 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 ## Trisavós
 
 - **Péricles Ramos** (c. 1897–1959). Filiação: Floro Sant’Ana Ramos e Isaura Batista Ramos. Na árvore, é pai ou mãe de Péricles Ramos Filho. Prova: certidão.
+- **Judi Ramos** (n. 1899). Filiação: Floro Sant’Ana Ramos e Isaura Batista Ramos. Irmã de Péricles Ramos. Prova: livro ou estudo.
+- **Francisca Ramos** (n. 1901). Filiação: Floro Sant’Ana Ramos e Isaura Batista Ramos. Irmã de Péricles Ramos. Prova: livro ou estudo.
+- **Araci Ramos** (n. 1903). Filiação: Floro Sant’Ana Ramos e Isaura Batista Ramos. Irmã de Péricles Ramos. Prova: livro ou estudo.
+- **Nelson Ramos** (1905–1973). Filiação: Floro Sant’Ana Ramos e Isaura Batista Ramos. Irmão de Péricles Ramos. Prova: livro ou estudo.
+- **Alarico Ramos** (n. 1907). Filiação: Floro Sant’Ana Ramos e Isaura Batista Ramos. Irmão de Péricles Ramos. Prova: livro ou estudo.
+- **Lourival Ramos** (n. 1909). Filiação: Floro Sant’Ana Ramos e Isaura Batista Ramos. Irmão de Péricles Ramos. Prova: livro ou estudo.
+- **Gentil Ramos** (n. 1911). Filiação: Floro Sant’Ana Ramos e Isaura Batista Ramos. Irmão de Péricles Ramos. Prova: livro ou estudo.
 - **Leonor Louzada Ramos** (c. 1900–1969). Filiação: Josias Rodrigues Siqueira e Maria Louzada Siqueira. Na árvore, é pai ou mãe de Péricles Ramos Filho. Prova: certidão.
 - **João Dantas Pires**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Olga de Souza Ramos. Prova: certidão.
 - **Maria de Souza Novaes**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Olga de Souza Ramos. Prova: certidão.
