@@ -99,7 +99,7 @@ O obituário de 1948 fala em 8 filhos, sem dizer os nomes. A mesma página 70 da
 | **Francisca** | 12 de agosto de 1901 | Com José Borges de Almeida |
 | **Araci** | 9 de junho de 1903 | Com Joaquim Crispim de Sousa Sobrinho (1892–1961) |
 | **Nelson** | 27 de julho de 1905 | Com Idalides Rodrigues da Cunha. Morreu em Goiânia em 24 de junho de 1973 |
-| **Alarico** | 28 de julho de 1907 | Nada encontrado |
+| **Alarico** | 28 de julho de 1907 | Nada encontrado. Provável marceneiro em 1942 |
 | **Lourival** | 27 de abril de 1909 | Com Miguelina de Godói |
 | **Gentil** | 8 de dezembro de 1911 | Com Maria Gabriela de Lima. Morreu em Araguari, em Minas Gerais |
 
@@ -118,7 +118,7 @@ Só um trecho da página pôde ser lido. Ele corta o nome de Flora depois de "Ca
 - **10 de outubro de 1943, páginas 2 e 4.** Lopo morreu em Anápolis, aos 75 anos, no dia 1º segundo a notícia; o decreto da prefeitura é do dia 2. Morava em Aracati, deixou viúva e seis filhos, um deles chamado Inácio, como o avô. O decreto o chama de Lopo Santana Ramos, membro da primeira junta que governou o município, em 1892.
 - **31 de março de 1944, página 14.** A lista de ruas do novo bairro Jundiaí, em homenagem póstuma, inclui Floro Ramos, Lopo Ramos e Antônio de Sousa Ramos.
 - **31 de março de 1946, página 4.** Em "Subsídios à história de Anápolis", João Luiz de Oliveira conta que Zeca Batista foi o primeiro professor do lugar e presidiu a junta que instalou o município em 10 de março de 1892, tendo Lopo de Sousa Ramos entre os membros. Antônio de Sousa Ramos ajudou na campanha para a vila virar cidade, em 1907. O artigo também dá Gomes de Sousa Ramos como fundador.
-- **27 de dezembro de 1942, página 2.** A lista de jurados traz Péricles Ramos, comerciário. Pode ser o pai ou o filho.
+- **27 de dezembro de 1942, página 2.** A lista de jurados traz Alarico Ramos e Nelson Ramos, marceneiros, e Lourival Ramos e Péricles Ramos, comerciários, todos de Anápolis. São quatro nomes dos filhos de Floro, então provavelmente são eles, mas a lista não diz quem eram os pais. Péricles pode ser o pai ou o filho.
 
 **O que ainda falta:** o batismo de Floro ou o casamento dele com Isaura, que são os documentos originais.
 
