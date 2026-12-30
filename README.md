@@ -11,7 +11,7 @@ A página tem quatro jeitos de ver a mesma família:
 - **[3D](https://renagod.github.io/arvore-familia-ramos/)**: cada luz é uma pessoa e a altura mostra o ano de nascimento. Os fios vermelhos ligam os casais.
 - **[Árvore](https://renagod.github.io/arvore-familia-ramos/#arvore)**: caixas e setas. O número no canto da caixa abre os antepassados daquela pessoa.
 - **[Leque](https://renagod.github.io/arvore-familia-ramos/#leque)**: Renato no centro e uma geração por anel. Cada fatia se divide entre o pai, à esquerda, e a mãe, à direita, e a cor mostra o nível da prova.
-- **[Mapa](https://renagod.github.io/arvore-familia-ramos/#mapa)**: onde cada um nasceu, casou, viveu e morreu, com setas para as mudanças. Por enquanto, 50 pessoas têm lugar tirado de certidão, livro, estudo ou da ficha do FamilySearch.
+- **[Mapa](https://renagod.github.io/arvore-familia-ramos/#mapa)**: onde cada um nasceu, casou, viveu e morreu, com setas para as mudanças. Por enquanto, 52 pessoas têm lugar tirado de certidão, livro, estudo ou da ficha do FamilySearch.
 
 A linha do tempo, no canto de baixo, vale para os quatro. Quem ainda não nasceu some, e quem já morreu fica apagado. Sem data registrada, o nascimento é estimado pelos parentes. Sem data de morte, a conta usa 65 anos de vida. Por isso o número de vivos é aproximado.
 
@@ -52,7 +52,13 @@ graph BT
 
 As setas vão do filho para os pais. As pontilhadas são relato da família, ainda sem certidão. As certidões param em Floro, Isaura, Josias, Maria Louzada, João e Maria de Souza.
 
-Wasington teve pelo menos três irmãos, todos já mortos: Eurípedes, Wellington e Euricles. Eurípedes e Euricles eram gêmeos, uns três anos mais velhos que ele, então nasceram por volta de 1946. Quem contou foi a família; as certidões deles ainda não foram vistas.
+Wasington teve pelo menos três irmãos, todos já mortos: Eurípedes, Wellington e Euricles. Eurípedes e Euricles eram gêmeos, uns três anos mais velhos que ele, então devem ter nascido em 1946 ou 1947. Quem contou foi a família; as certidões deles ainda não foram vistas. Não há nota do nascimento em *O Anápolis* de 1945 nem de 1946.
+
+**O casamento de Péricles Filho e Olga.** O edital saiu em *O Anápolis* de 1º de dezembro de 1946, página 3, e confirma os pais dos dois. Péricles Ramos Filho, carpinteiro, nasceu em Anápolis em 4 de setembro de 1921, filho de Péricles Ramos e Leonor Louzada Ramos. Olga de Souza Pires nasceu em Catalão em 13 de agosto de 1921, filha de João Dantas Pires e Maria de Souza Novaes. O edital é de 25 de novembro. A coluna social do dia 5 de dezembro, página 4, marca a festa para o dia 14, em Anápolis, e chama a noiva de Olga Souza Novais.
+
+![O edital e a nota do casamento, em O Anápolis](fotos/casamento-pericles-filho-e-olga-1946.png)
+
+**Olga tinha um irmão.** O jornal de 2 de maio de 1946, página 2, traz o edital de Sebastião de Souza Pires, comerciário, nascido no município de Ipameri em 28 de março de 1920 e filho do mesmo casal. Ele ia se casar com Benedita Garcia, filha de Antonio Garcia Manha e Pillar Garcia Algarte. Os registros de Ipameri e Catalão, por volta de 1920, são o lugar para procurar os avós de Olga.
 
 **O lado da avó.** Os pais dela eram Antônio Soares da Silva, que morreu em Anápolis, e Anália Matos da Silva, nascida em Ipirá, na Bahia, em 11 de março de 1927. A informação é da família e foi registrada no FamilySearch pela Gabriella, sem documento anexado. Ipirá se chamava Santana do Camisão até 1931. Em dezembro de 2026, o FamilySearch não mostrava imagens de livros da cidade com nenhum dos dois nomes.
 
@@ -105,7 +111,7 @@ Os nomes têm a prova da revista. Datas e casamentos vêm só do FamilySearch, s
 
 Só um trecho da página pôde ser lido. Ele corta o nome de Flora depois de "Camargo", então o "Brito" continua vindo só do FamilySearch. A revista diz que Inácio era de Silvânia; o FamilySearch diz que ele nasceu em Pirenópolis.
 
-**O jornal *O Anápolis* reforça.** Foi pesquisado o texto das edições de abril de 1942 a abril de 1946 e de parte das de 1947 e 1948, na [Hemeroteca Digital do IHGG](https://hemeroteca.ihgg.org/):
+**O jornal *O Anápolis* reforça.** Foi pesquisado o texto das edições de abril de 1942 a dezembro de 1946 e de parte das de 1947 e 1948, na [Hemeroteca Digital do IHGG](https://hemeroteca.ihgg.org/):
 
 - **11 de outubro de 1942, página 4.** Lopo de Sousa Ramos, irmão de Floro, convida para a missa por outro irmão, o professor Gomes de Sousa Ramos, morto em Uberaba. O aviso diz que o professor era da família Ramos de Bonfim, Jaraguá, e sobrinho do fundador da cidade. Combina com Inácio, pai deles, ser irmão do fundador.
 - **11 de julho de 1943, página 2.** Na história de Bonfim, hoje Silvânia, Inácio de Sousa Ramos aparece entre os vereadores eleitos em 1887.
@@ -179,7 +185,7 @@ Há também uma mulher tapuia, sem nome registrado, que o FamilySearch dá como 
 2. Batismo de Floro, Jaraguá, por volta de 1864.
 3. Batismo de Flora, Jaraguá, por volta de 1835, para confirmar que era filha de Baltazar.
 4. Casamento de Tobias (ou Josias) Rodrigues Siqueira e Maria Louzada, em Conquista (MG) ou Anápolis, por volta de 1895.
-5. Casamento de Olga e Péricles Ramos Filho, provavelmente entre 1944 e 1946, que pode ter sido em Catalão, a terra dela. Não apareceu em *O Anápolis* até abril de 1946. Pode levar aos avós de Olga em Catalão.
+5. Registro civil do casamento de Olga e Péricles Ramos Filho, em Anápolis, em dezembro de 1946, e os nascimentos de Olga (Catalão, 1921) e de Sebastião (Ipameri, 1920). Os de nascimento devem trazer os avós deles.
 6. Óbitos de Antônio Soares da Silva, em Anápolis, e de Anália Matos da Silva, que devem trazer os pais de cada um.
 7. Nascimento ou casamento de Anália, em Ipirá (antiga Santana do Camisão), por volta de 1927, que deve citar Tertuliano e Maria Lina.
 8. Ficha funcional ou carteira de trabalho de Antônio, da época da construção de Brasília.

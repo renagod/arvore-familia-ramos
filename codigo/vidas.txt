@@ -1,9 +1,15 @@
 was|n|1949|anapolis
 was|m|2022|anapolis
 perf|n|1921|anapolis
+perf|c|1946|anapolis
 perf|m|1982|anapolis
 olga|n|1921|catalao
+olga|c|1946|anapolis
 olga|m|2004|anapolis
+jdp|v|1920|ipameri|?
+jdp|v|1921|catalao|?
+msn|v|1920|ipameri|?
+msn|v|1921|catalao|?
 per|n|1897|anapolis
 per|m|1959|anapolis
 leo|n|1900|anapolis

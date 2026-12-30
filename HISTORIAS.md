@@ -8,12 +8,13 @@ Resumos das pessoas sobre quem a pesquisa achou alguma história ou dúvida, da 
 - **Avó**: Veio da Bahia ainda bebê.
 - **Antônio Soares da Silva**: Morreu em Anápolis. A família conta que ele parece ter trabalhado na construção de Brasília. Faltam as datas e os nomes dos pais dele. A informação é da família, registrada no FamilySearch pela bisneta Gabriella.
 - **Anália Matos da Silva** (n. 1927): Nasceu em 11 de março de 1927 em Ipirá, na Bahia, cidade que até 1931 se chamava Santana do Camisão. A informação é da família, registrada no FamilySearch pela bisneta Gabriella. A avó do Renato lembrou os nomes dos pais dela.
-- **Péricles Ramos Filho** (1921–1982): Nasceu e morreu em Anápolis, em 23 de janeiro de 1982. A família conta que a Rua Péricles Ramos, no bairro Jundiaí, é uma homenagem a ele.
-- **Olga de Souza Ramos** (1921–2004): Nasceu em Catalão e morreu em Anápolis em 13 de dezembro de 2004.
+- **Péricles Ramos Filho** (1921–1982): Nasceu em Anápolis em 4 de setembro de 1921 e morreu na mesma cidade em 23 de janeiro de 1982. Era carpinteiro quando se casou com Olga, em dezembro de 1946: o jornal O Anápolis publicou o edital e marcou a festa para o dia 14. A família conta que a Rua Péricles Ramos, no bairro Jundiaí, é uma homenagem a ele.
+- **Olga de Souza Ramos** (1921–2004): Nasceu em Catalão em 13 de agosto de 1921 e morreu em Anápolis em 13 de dezembro de 2004. No edital do casamento com Péricles Filho, em 1946, o nome de solteira é Olga de Souza Pires. Tinha um irmão, Sebastião.
+- **Sebastião de Souza Pires** (n. 1920): Irmão de Olga. Nasceu no município de Ipameri, em Goiás, em 28 de março de 1920. Era comerciário e morava em Anápolis em 1946, quando saiu no jornal O Anápolis o edital do casamento dele com Benedita Garcia. Os pais citados ali são os mesmos de Olga.
 - **Tertuliano José de Matos**: Avô materno da avó do Renato, que lembrou o nome dele de cabeça. Faltam datas e lugar.
 - **Maria Lina de Matos**: Avó materna da avó do Renato, que lembrou o nome dela de cabeça. Faltam datas e lugar.
-- **João Dantas Pires**: Pai de Olga, segundo a certidão de óbito dela. Ainda não achei mais nada sobre ele.
-- **Maria de Souza Novaes**: Mãe de Olga, segundo a certidão de óbito dela. Ainda não achei mais nada sobre ela.
+- **João Dantas Pires**: Pai de Olga e de Sebastião. O nome está na certidão de óbito dela e nos editais de casamento dos dois, de 1946. A família vivia no sul de Goiás: Sebastião nasceu no município de Ipameri em 1920, e Olga, em Catalão em 1921.
+- **Maria de Souza Novaes**: Mãe de Olga e de Sebastião. O nome está na certidão de óbito dela e nos editais de casamento dos dois, de 1946. Sebastião nasceu no município de Ipameri em 1920, e Olga, em Catalão em 1921.
 - **Péricles Ramos** (c. 1897–1959): Nasceu em Anápolis e morreu na mesma cidade em 29 de março de 1959, aos 62 anos. É o mais velho dos oito filhos de Floro e Isaura. O FamilySearch dá 11 de setembro de 1897 como nascimento, o que daria 61 anos.
 - **Judi Ramos** (n. 1899): Nasceu em Anápolis em 18 de agosto de 1899 e morreu na mesma cidade. O nome está na lista de filhos de Floro e Isaura de uma revista de genealogia de 1954; as datas vêm só do FamilySearch, sem documento anexado.
 - **Francisca Ramos** (n. 1901): Nasceu em Anápolis em 12 de agosto de 1901. Foi casada com José Borges de Almeida. O nome está na lista de filhos de Floro e Isaura de uma revista de genealogia de 1954; as datas e o casamento vêm só do FamilySearch, sem documento anexado.

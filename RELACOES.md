@@ -19,6 +19,7 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 
 - **Péricles Ramos Filho** (1921–1982). Filiação: Péricles Ramos e Leonor Louzada Ramos. Na árvore, é pai ou mãe de Wasington Ramos. Prova: certidão.
 - **Olga de Souza Ramos** (1921–2004). Filiação: João Dantas Pires e Maria de Souza Novaes. Na árvore, é pai ou mãe de Wasington Ramos. Prova: certidão.
+- **Sebastião de Souza Pires** (n. 1920). Filiação: João Dantas Pires e Maria de Souza Novaes. Irmão de Olga de Souza Ramos. Prova: edital de casamento em jornal de 1946.
 - **Antônio Soares da Silva**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Avó. Prova: relato da família.
 - **Anália Matos da Silva** (n. 1927). Filiação: Tertuliano José de Matos e Maria Lina de Matos. Na árvore, é pai ou mãe de Avó. Prova: relato da família.
 
