@@ -1,0 +1,35 @@
+# Dados privados e material bruto (NUNCA versionar no repositório público)
+pesquisa/privado/
+pesquisa/privado/**
+
+# Python e caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node e temporários de build
+node_modules/
+codigo/x.js
+npm-debug.log*
+.npm/
+.cache/
+
+# Temporários, sistema operacional, editor e segredos locais
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.orig
+*.log
+.env
+.env.*
+tmp/
+.tmp/
