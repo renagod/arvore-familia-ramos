@@ -53,6 +53,17 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 ## Pentavós
 
 - **Inácio de Sousa Ramos** (n. 1831). Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Na árvore, é pai ou mãe de Floro Sant’Ana Ramos. Prova: livro ou estudo.
+- **Antônia de Sousa Ramos** (1828–c. 1928). Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Irmã de Inácio de Sousa Ramos. Prova: só árvore de usuários.
+- **Maria de Sousa Ramos** (m. 1829). Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Irmã de Inácio de Sousa Ramos. Prova: só árvore de usuários.
+- **Maria das Dores Ramos** (n. 1835). Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Irmã de Inácio de Sousa Ramos. Prova: só árvore de usuários.
+- **Gomes de Sousa Ramos** (1837–1889). Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Irmão de Inácio de Sousa Ramos. Prova: livro ou estudo.
+- **Belisária Gomes de Sousa** (1840–1924). Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Irmã de Inácio de Sousa Ramos. Prova: só árvore de usuários.
+- **Ana Rosa Gomes de Sousa**. Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Irmã de Inácio de Sousa Ramos. Prova: só árvore de usuários.
+- **Ana Vitória de Sousa Ramos**. Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Irmã de Inácio de Sousa Ramos. Prova: só árvore de usuários.
+- **Josefa Gomes de Sousa** (1846–1919). Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Irmã de Inácio de Sousa Ramos. Prova: só árvore de usuários.
+- **Elisiário Gomes de Sousa**. Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Irmão de Inácio de Sousa Ramos. Prova: só árvore de usuários.
+- **José Joaquim Ramos** (n. 1851). Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Irmão de Inácio de Sousa Ramos. Prova: só árvore de usuários.
+- **Virgínia Gomes de Sousa** (n. 1856). Filiação: Capitão Gomes Pereira Ramos e Ana das Dores de Almeida. Irmã de Inácio de Sousa Ramos. Prova: só árvore de usuários.
 - **Flora de Camargo Brito** (1835–1897). Filiação: Capitão Baltazar de Camargo Brito e Escolástica da Silva Valença. Na árvore, é pai ou mãe de Floro Sant’Ana Ramos. Prova: livro ou estudo.
 - **Coronel Zeca Batista** (1856–1910). Filiação: Comendador Teodoro da Silva Batista e Efigênia Pereira de Siqueira Leal. Na árvore, é pai ou mãe de Isaura Batista Ramos. Prova: livro ou estudo.
 - **Francisca de Siqueira** (1857–1935). Filiação: Comendador Manuel Barbo de Siqueira e Maria Luíza Abrantes. Na árvore, é pai ou mãe de Isaura Batista Ramos. Prova: livro ou estudo.
@@ -60,7 +71,7 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 ## Hexavós
 
 - **Capitão Gomes Pereira Ramos** (m. 1865). Filiação: Alferes Antônio Gomes de Sousa e Anna Vitória do Nascimento. Na árvore, é pai ou mãe de Inácio de Sousa Ramos. Prova: só árvore de usuários.
-- **Ana das Dores de Almeida** (n. 1812). Filiação: Alferes Antônio José de Almeida e Anna Francisca de Jesus. Na árvore, é pai ou mãe de Inácio de Sousa Ramos. Prova: só árvore de usuários.
+- **Ana das Dores de Almeida** (n. 1812). Filiação: Alferes Antônio José de Almeida e Anna Francisca de Jesus. Na árvore, é pai ou mãe de Inácio de Sousa Ramos. Prova: livro ou estudo.
 - **Capitão Baltazar de Camargo Brito** (1796–1854). Filiação: José Soares de Camargo e Martinha Paes da Silva. Na árvore, é pai ou mãe de Flora de Camargo Brito. Prova: livro ou estudo.
 - **Escolástica da Silva Valença** (n. c. 1805). Filiação: Francisco da Silva Valença e Ana de Barros. Na árvore, é pai ou mãe de Flora de Camargo Brito. Prova: só árvore de usuários.
 - **Comendador Teodoro da Silva Batista** (1800–1868). Filiação: João Batista de Matos e Eulália da Conceição Pereira. Na árvore, é pai ou mãe de Coronel Zeca Batista. Prova: só árvore de usuários.

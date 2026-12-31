@@ -130,6 +130,31 @@ Só um trecho da página pôde ser lido. Ele corta o nome de Flora depois de "Ca
 
 **Floro no jornal oficial do estado.** O *Semanario Official*, número 454, de janeiro de 1909, página 3, traz a portaria de 12 de novembro de 1908 que exonera "o cidadão Floro de Sant'Anna Ramos do cargo de Delegado Litterario de Annapolis" e nomeia Antonio Xavier Nunes no lugar dele. O delegado literário fiscalizava as escolas do lugar. A edição está na [Hemeroteca Digital da Biblioteca Nacional](https://memoria.bn.gov.br/DocReader/DocReader.aspx?bib=709484&pagfis=1683).
 
+### Ana das Dores e os doze filhos
+
+![Ana das Dores com o neto Manuel Joaquim e o filho Gomes](fotos/ana-das-dores-e-gomes.jpg)
+
+O retrato está na [ficha de Ana das Dores](https://www.familysearch.org/pt/tree/person/memories/GX43-WP4), no FamilySearch. Outra imagem da mesma ficha é a página de um livro de genealogia com a mesma foto. A legenda diz que são Gomes de Sousa Ramos, fundador de Anápolis, a mãe dele, Ana das Dores de Almeida, e Manuel Joaquim Ramos, sobrinho de um e neto da outra, e supõe que o retrato seja de 1870 ou pouco mais. O título do livro não aparece. Na página da família, a foto foi passada para tons de cinza.
+
+O FamilySearch dá [doze filhos](https://www.familysearch.org/pt/tree/pedigree/descendancy/GX43-WP4) a Ana e ao capitão Gomes Pereira Ramos:
+
+| Filho | Datas | Casamento | Filhos |
+| --- | --- | --- | --- |
+| **Antônia** | 1828 – c. 1928 | Não consta | – |
+| **Maria** | m. 1829 | Não consta | – |
+| **Inácio**, pai de Floro | n. 1831 | Com Flora de Camargo Brito | 8 |
+| **Maria das Dores** | n. 1835 | Com Francisco Gomes Pereira da Silva | 5 |
+| **Gomes**, o fundador | 1837–1889 | Com Mecia Gomes Pereira da Silva, filha de Maria das Dores | 7 |
+| **Belisária** | 1840–1924 | Com Sebastião Soares de Camargo Britto | 9 |
+| **Josefa** | 1846–1919 | Com Domingos Borges de Almeida e depois com João Vaz da Costa | 1 |
+| **José Joaquim** | n. 1851 | Com Ana Joaquina de Araújo Siqueira | 4 |
+| **Virgínia** | n. 1856 | Com Teodoro Gomes Pereira da Silva | 7 |
+| **Ana Rosa** | Não constam | Com o mesmo Teodoro | 3 |
+| **Ana Vitória** | Não constam | Com Alexandre de Paula Albernaz | 4 |
+| **Elisiário** | Não constam | Com Luiza Antônia da Silva | 7 |
+
+As datas, os casamentos e os filhos vêm só do FamilySearch, sem documento anexado. Os anos de Gomes aparecem também em um [estudo da UEG](https://www.bdtd.ueg.br/bitstream/tede/344/2/DISSERTACAO_MARCELINO_DE_CARVALHO_SANTANA.pdf). O FamilySearch diz que ele nasceu em Jaraguá; o [Portal Contexto](https://portalcontexto.com/algumas-curiosidades-histricas/) e o estudo dizem Arraias.
+
 **O que ainda falta:** o batismo de Floro ou o casamento dele com Isaura, que são os documentos originais.
 
 ## 4. De Flora até o cacique Tibiriçá
@@ -220,6 +245,6 @@ Parte dessas fontes foi lida só em trechos. Antes de usar esta árvore como pro
 
 ---
 
-Pesquisa e página feitas com ajuda do Claude em dezembro de 2026. O retrato de Péricles Filho é do álbum da família. As outras fotos vieram do FamilySearch, na [ficha de Péricles Ramos](https://www.familysearch.org/pt/tree/person/memories/GJYL-KP4) e na [de Isaura Batista](https://www.familysearch.org/pt/tree/person/memories/M75J-66G). Os contornos do mapa são do [Natural Earth](https://www.naturalearthdata.com/), em domínio público, no formato preparado pelo projeto [genealogia-brasil](https://github.com/jotage0410/genealogia-brasil), de licença MIT, que também inspirou as telas de árvore, leque e mapa.
+Pesquisa e página feitas com ajuda do Claude em dezembro de 2026. O retrato de Péricles Filho é do álbum da família. As outras fotos vieram do FamilySearch, na [ficha de Péricles Ramos](https://www.familysearch.org/pt/tree/person/memories/GJYL-KP4), na [de Isaura Batista](https://www.familysearch.org/pt/tree/person/memories/M75J-66G) e na [de Ana das Dores](https://www.familysearch.org/pt/tree/person/memories/GX43-WP4). Os contornos do mapa são do [Natural Earth](https://www.naturalearthdata.com/), em domínio público, no formato preparado pelo projeto [genealogia-brasil](https://github.com/jotage0410/genealogia-brasil), de licença MIT, que também inspirou as telas de árvore, leque e mapa.
 
 Para mudar pessoas, resumos ou lugares, edite `pessoas.txt`, `resumos.txt`, `lugares.txt` e `vidas.txt` na pasta `codigo` e rode `build.sh` ali.

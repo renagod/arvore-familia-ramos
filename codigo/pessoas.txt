@@ -20,7 +20,7 @@ floro|Floro Sant’Ana Ramos|1864–1937|inacio|flora|c
 isaura|Isaura Batista Ramos|1877–1948|zeca|fran|c
 inacio|Inácio de Sousa Ramos|n. 1831|gomes|anad|l
 gomes|Capitão Gomes Pereira Ramos|m. 1865|ags|avn
-anad|Ana das Dores de Almeida|n. 1812|aja|afj
+anad|Ana das Dores de Almeida|n. 1812|aja|afj|l
 ags|Alferes Antônio Gomes de Sousa|1776–1815||
 avn|Anna Vitória do Nascimento|n. 1776||
 aja|Alferes Antônio José de Almeida|||
