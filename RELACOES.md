@@ -22,8 +22,10 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 - **Sebastião de Souza Pires** (1920–1991). Filiação: João Dantas Pires e Maria de Souza Novaes. Irmão de Olga de Souza Ramos. Prova: edital de casamento em jornal de 1946.
 - **Natal de Souza Pires** (m. 2002). Filiação: João Dantas Pires e Maria de Souza Novaes. Irmão de Olga de Souza Ramos. Prova: só árvore de usuários.
 - **Geralda de Souza Pires**. Filiação: João Dantas Pires e Maria de Souza Novaes. Irmã de Olga de Souza Ramos. Prova: árvore de usuários e relato da família.
-- **Antônio Soares da Silva**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Avó. Prova: relato da família.
-- **Anália Matos da Silva** (n. 1927). Filiação: Tertuliano José de Matos e Maria Lina de Matos. Na árvore, é pai ou mãe de Avó. Prova: relato da família.
+- **Antônio Soares da Silva** (1923–2010). Filiação: Isaura Francisca da Silva; pai não encontrado. Na árvore, é pai ou mãe de Avó. Prova: relato da família e índice de óbitos do FamilySearch.
+- **Anália Matos da Silva** (1927–1999). Filiação: Tertuliano José de Matos e Maria Lina de Matos. Na árvore, é pai ou mãe de Avó. Prova: relato da família.
+- **Emetério José de Matos** (1922–2006). Filiação: Maria Lina de Matos; pai provável, Tertuliano José de Matos. Provável irmão de Anália Matos da Silva. Prova: índice de óbitos do FamilySearch e relato da família.
+- **Apolônio José de Matos** (1929–2008). Filiação: Maria Lina de Matos; pai provável, Tertuliano José de Matos. Provável irmão de Anália Matos da Silva. Prova: índice de óbitos do FamilySearch e relato da família.
 
 ## Trisavós
 
@@ -40,6 +42,7 @@ Cada linha traz a pessoa, os anos, os pais e o filho por onde ela entra na árvo
 - **Maria de Souza Novaes** (1898–1971). Filiação: pais não encontrados. Na árvore, é pai ou mãe de Olga de Souza Ramos. Prova: certidão.
 - **Tertuliano José de Matos**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Anália Matos da Silva. Prova: relato da família.
 - **Maria Lina de Matos**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Anália Matos da Silva. Prova: relato da família.
+- **Isaura Francisca da Silva**. Filiação: pais não encontrados. Na árvore, é pai ou mãe de Antônio Soares da Silva. Prova: índice de óbitos do FamilySearch.
 
 ## Tetravós
 

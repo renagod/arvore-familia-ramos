@@ -2,7 +2,7 @@
 
 ![A árvore em pontos de luz, de 1285 até hoje](capa-3.jpg)
 
-De Anápolis, em Goiás, até o cacique Tibiriçá: 674 antepassados em 23 gerações.
+De Anápolis, em Goiás, até o cacique Tibiriçá: 675 antepassados em 23 gerações.
 
 **[Abrir a árvore interativa](https://renagod.github.io/arvore-familia-ramos/)** · [Todas as relações, uma por uma](RELACOES.md) · [O que se sabe de cada um](HISTORIAS.md)
 
@@ -34,8 +34,9 @@ graph BT
   R["Renato, Ana Clara e Gabriella"] --> M["Mãe"]
   M --> W["Wasington Ramos<br>1949–2022"]
   M -.-> A["Avó"]
-  A -.-> AS["Antônio Soares da Silva"]
-  A -.-> AN["Anália Matos da Silva<br>n. 1927"]
+  A -.-> AS["Antônio Soares da Silva<br>1923–2010"]
+  AS -.-> IF["Isaura Francisca da Silva"]
+  A -.-> AN["Anália Matos da Silva<br>1927–1999"]
   AN -.-> TJ["Tertuliano José de Matos"]
   AN -.-> LN["Maria Lina de Matos"]
   W --> PF["Péricles Ramos Filho<br>m. 1982"]
@@ -68,11 +69,13 @@ Três irmãos de Wasington já morreram: Eurípedes, Wellington e Euricles. Eur�
 
 Os quatro filhos devem ser Olga, Sebastião, Natal e Geralda. Sebastião de Souza Pires (1920–1991) aparece também no jornal: o edital do casamento dele com Benedita Garcia, filha de Antonio Garcia Manha e Pillar Garcia Algarte, saiu em 2 de maio de 1946, página 2, com os mesmos pais. Natal e Geralda, nascidos em Pires do Rio, vêm do FamilySearch, que dá a ela o apelido de Nenzica. A família confirma: Euricles, filho de Olga, falava sempre da "tia Nenzica". Também vêm só do FamilySearch as datas de Maria de Souza Novaes (1898–1971), nascida em Ipameri. O batismo de João em Catalão, por volta de 1889, e o casamento dele com Maria, por volta de 1918, são os próximos passos.
 
-**O lado da avó.** Os pais dela eram Antônio Soares da Silva, que morreu em Anápolis, e Anália Matos da Silva, nascida em Ipirá, na Bahia, em 11 de março de 1927. A informação é da família e foi registrada no FamilySearch pela Gabriella, sem documento anexado. Ipirá se chamava Santana do Camisão até 1931. Em dezembro de 2026, o FamilySearch não mostrava imagens de livros da cidade com nenhum dos dois nomes.
+**O lado da avó.** Os pais dela eram Antônio Soares da Silva, o vô Toin, e Anália Matos da Silva, nascida em Ipirá, na Bahia, em 11 de março de 1927, e morta em Anápolis em 1999. A informação é da família e foi registrada em parte no FamilySearch pela Gabriella, sem documento anexado. Ipirá se chamava Santana do Camisão até 1931. Em dezembro de 2026, o FamilySearch não mostrava imagens de livros da cidade com nenhum dos dois nomes.
+
+Um [índice de óbitos do FamilySearch](https://www.familysearch.org/ark:/61903/1:1:FNXH-ZRMD) dá as datas de Antônio, de 6 de janeiro de 1923 a 12 de julho de 2010, em Anápolis, e o nome da mãe dele, Isaura Francisca da Silva. Havia dois homens com esse nome mortos na cidade, e foi a família quem reconheceu qual era ele. O índice não mostra a certidão nem o nome do pai.
 
 A família conta que Antônio parece ter trabalhado na construção de Brasília. Se foi pela Novacap, pode haver uma ficha funcional dele no Arquivo Público do Distrito Federal.
 
-Os pais de Anália eram Tertuliano José de Matos e Maria Lina de Matos. Quem contou foi a avó, neta deles, em dezembro de 2026. Nenhum dos dois apareceu nas buscas do FamilySearch. Há uma família José de Matos na região, a de [Anacleto](https://www.familysearch.org/pt/tree/person/details/MT54-SBW), batizado em Argoim em 1899 e com um filho nascido em Ipirá, mas nada liga uma à outra, e a avó, que veio da Bahia ainda bebê, não reconheceu os nomes.
+Os pais de Anália eram Tertuliano José de Matos e Maria Lina de Matos. Quem contou foi a avó, neta deles, em dezembro de 2026. O nome de Maria Lina aparece como mãe em dois registros do mesmo índice: [Emetério José de Matos](https://www.familysearch.org/ark:/61903/1:1:FNDV-YLFF) (1922–2006), morto em Anápolis, e [Apolônio José de Matos](https://www.familysearch.org/ark:/61903/1:1:FN66-2GCZ) (1929–2008), com o óbito registrado em Ipirá e lembrado na família como tio Didi. São provavelmente irmãos de Anália, mas o índice não traz o nome do pai. De Tertuliano ainda não há registro. Há uma família José de Matos na região, a de [Anacleto](https://www.familysearch.org/pt/tree/person/details/MT54-SBW), batizado em Argoim em 1899 e com um filho nascido em Ipirá, mas nada liga uma à outra, e a avó, que veio da Bahia ainda bebê, não reconheceu os nomes.
 
 ## 2. Isaura era filha do coronel Zeca Batista?
 
@@ -221,7 +224,7 @@ Há também uma mulher tapuia, sem nome registrado, que o FamilySearch dá como 
 3. Batismo de Flora, Jaraguá, por volta de 1835, para confirmar que era filha de Baltazar.
 4. Casamento de Tobias (ou Josias) Rodrigues Siqueira e Maria Louzada, em Conquista (MG) ou Anápolis, por volta de 1895.
 5. Registro civil do casamento de Olga e Péricles Ramos Filho, em Anápolis, em dezembro de 1946, e os nascimentos de Olga (Catalão, 1921) e de Sebastião (Ipameri, 1920). Os de nascimento devem trazer os avós deles.
-6. Óbitos de Antônio Soares da Silva, em Anápolis, e de Anália Matos da Silva, que devem trazer os pais de cada um.
+6. Certidões de óbito de Antônio Soares da Silva (Anápolis, 12 de julho de 2010) e de Anália Matos da Silva (Anápolis, 1999), que devem trazer os pais de cada um.
 7. Nascimento ou casamento de Anália, em Ipirá (antiga Santana do Camisão), por volta de 1927, que deve citar Tertuliano e Maria Lina.
 8. Ficha funcional ou carteira de trabalho de Antônio, da época da construção de Brasília.
 9. O livro sobre os habitantes de Anápolis e suas descendências que a avó leu há muitos anos. Ela não lembra o título.

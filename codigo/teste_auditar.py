@@ -47,7 +47,7 @@ def _criar_fixture_dados(
 class TesteRepoReal(unittest.TestCase):
     def test_rel_main_js_real(self) -> None:
         rel = auditar.ler_rel_main_js(RAIZ_REPO / "codigo" / "main.js")
-        self.assertEqual(rel, {"antsoares", "analia", "tertul", "mlina"})
+        self.assertEqual(rel, {"antsoares", "analia", "tertul", "mlina", "isfran"})
 
     def test_dados_reais_placar_avisos_e_gargalos(self) -> None:
         res = auditar.auditar_dados(RAIZ_REPO)
@@ -55,10 +55,10 @@ class TesteRepoReal(unittest.TestCase):
         self.assertEqual(
             res["placar"],
             {
-                "total": 676,
+                "total": 677,
                 "vivos_raiz": 3,
                 "certidao": 13,
-                "relato": 4,
+                "relato": 5,
                 "livro": 86,
                 "usuarios": 570,
             },
@@ -72,7 +72,7 @@ class TesteRepoReal(unittest.TestCase):
         self.assertEqual(
             sem_pais_ids,
             {
-                "antsoares",
+                "isfran",
                 "msn",
                 "tertul",
                 "mlina",
