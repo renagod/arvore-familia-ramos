@@ -10,30 +10,33 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,wide=()=>innerW
 const V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z),mix=(a,b,t)=>a+(b-a)*t,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
 const P=DB.p.map((r,i)=>({i,k:r[0],n:r[1],d:r[2],s:r[3],g:r[4],kid:r[5],p:V(r[6],r[7],r[8]),w:r[9],par:r[10],kids:[]}));P.forEach(a=>a.par.forEach(b=>P[b].kids.push(a.i)));
 const ID={};P.forEach(a=>ID[a.k]=a.i);P[ID.renato].s=P[ID.mae].s='c';
+const coupleApex=(f,m)=>{const A=P[f].p,B=P[m].p;return A.clone().add(B).multiplyScalar(.5).add(V(0,-A.distanceTo(B)*.55*.25,0))};
+const outerNorm=(f,m,c,fb)=>{const A=P[f].p,B=P[m].p,ap=coupleApex(f,m),ux=B.x-A.x,uz=B.z-A.z,ul=Math.hypot(ux,uz)||1;let nx=-uz/ul,nz=ux/ul;const vx=fb?fb[0]:ap.x-P[c].p.x,vz=fb?fb[1]:ap.z-P[c].p.z;if(nx*vx+nz*vz<0){nx=-nx;nz=-nz}return Math.atan2(nz,nx)};
+const fanPos=(ap,ca,sp,r,j,tot,y)=>{const a=ca+(tot>1?j/(tot-1)-.5:0)*sp;return V(ap.x+Math.cos(a)*r,y,ap.z+Math.sin(a)*r)};
 // irmãs ao lado do Renato
 [['anaclara','Ana Clara',-.2],['gabriella','Gabriella',.2]].forEach(([k,n,x])=>{const i=P.length;P.push({i,k,n,d:'',s:'c',g:0,kid:-1,sis:1,p:V(x,-.02,.1),w:1,par:[ID.mae],kids:[]});P[ID.mae].kids.push(i);ID[k]=i;DB.r[k]='Irmã do Renato.'});
 // irmãos do Wasington, contados pela família
-[['euripedes','Eurípedes',-.50,.98,.10],['wellington','Wellington',.50,.90,-.08],['euricles','Euricles',-.44,.70,-.12]].forEach(([k,n,x,y,z])=>{const i=P.length,pr=[ID.perf,ID.olga];P.push({i,k,n,d:'',s:'c',g:2,kid:-1,sis:1,rel:'Tio-avô do Renato',p:V(x,y,z),w:1,par:pr,kids:[]});pr.forEach(b=>P[b].kids.push(i));ID[k]=i;DB.r[k]='Irmão de Wasington e filho de Péricles Ramos Filho e Olga'+(k==='euricles'?', conhecido na família como tio Liquim':'')+'. Já morreu. Quem contou foi a família; a certidão dele ainda não foi vista.'});
+{const ap=coupleApex(ID.perf,ID.olga),ca=outerNorm(ID.perf,ID.olga,ID.was,[0,-1]);[['euripedes','Eurípedes',.96],['wellington','Wellington',.90],['euricles','Euricles',.84]].forEach(([k,n,y],j)=>{const i=P.length,pr=[ID.perf,ID.olga];P.push({i,k,n,d:'',s:'c',g:2,kid:-1,sis:1,rel:'Tio-avô do Renato',p:fanPos(ap,ca,.85,.48,j,3,y),w:1,par:pr,kids:[]});pr.forEach(b=>P[b].kids.push(i));ID[k]=i;DB.r[k]='Irmão de Wasington e filho de Péricles Ramos Filho e Olga'+(k==='euricles'?', conhecido na família como tio Liquim':'')+'. Já morreu. Quem contou foi a família; a certidão dele ainda não foi vista.'})}
 // irmãos do trisavô Péricles: revista de genealogia de 1954 (nomes) e FamilySearch (datas e casamentos)
-[['judi','Judi Ramos','n. 1899',1,'Nasceu em Anápolis em 18 de agosto de 1899 e morreu na mesma cidade.'],
+{const ap=coupleApex(ID.floro,ID.isaura),ca=outerNorm(ID.floro,ID.isaura,ID.per);[['judi','Judi Ramos','n. 1899',1,'Nasceu em Anápolis em 18 de agosto de 1899 e morreu na mesma cidade.'],
  ['francisca','Francisca Ramos','n. 1901',1,'Nasceu em Anápolis em 12 de agosto de 1901. Foi casada com José Borges de Almeida.'],
  ['araci','Araci Ramos','n. 1903',1,'Nasceu em Anápolis em 9 de junho de 1903. Foi casada com Joaquim Crispim de Sousa Sobrinho, que morreu em 1961. O FamilySearch dá dez filhos ao casal, e um deles se chamava Floro, como o avô.'],
  ['nelson','Nelson Ramos','1905–1973',0,'Nasceu em Anápolis em 27 de julho de 1905, morreu em Goiânia em 24 de junho de 1973 e foi sepultado em Anápolis. Foi casado com Idalides Rodrigues da Cunha. Uma das filhas se chamava Isaura, como a avó. Provavelmente era marceneiro: um Nelson Ramos com essa profissão, morador de Anápolis, está na lista de jurados publicada em dezembro de 1942 no jornal O Anápolis.'],
  ['alarico','Alarico Ramos','n. 1907',0,'Nasceu em Anápolis em 28 de julho de 1907. Ainda não achei casamento nem filhos. Provavelmente era marceneiro: um Alarico Ramos com essa profissão, morador de Anápolis, está na lista de jurados publicada em dezembro de 1942 no jornal O Anápolis.'],
  ['lourival','Lourival Ramos','n. 1909',0,'Nasceu em Anápolis em 27 de abril de 1909. Foi casado com Miguelina de Godói. Provavelmente era comerciário: um Lourival Ramos com essa profissão, morador de Anápolis, está na lista de jurados publicada em dezembro de 1942 no jornal O Anápolis.'],
  ['gentil','Gentil Ramos','n. 1911',0,'O caçula. Nasceu em Anápolis em 8 de dezembro de 1911 e morreu em Araguari, em Minas Gerais. Foi casado com Maria Gabriela de Lima.']
-].forEach(([k,n,d,fem,t],j)=>{const i=P.length,pr=[ID.floro,ID.isaura],b=+d.match(/\d{4}/)[0],w=(-62+j*31)*Math.PI/180,q=P[ID.per].p;P.push({i,k,n,d,s:'l',g:4,kid:-1,sis:1,fem,rel:(fem?'Tia':'Tio')+'-trisav'+(fem?'ó':'ô')+' do Renato',v:[b,0,+(d.split('–')[1]||b+65),d.includes('–')?0:1],p:V(q.x+Math.cos(w)*.6,(2000-b)/62,q.z+Math.sin(w)*.6),w:1,par:pr,kids:[]});pr.forEach(x=>P[x].kids.push(i));ID[k]=i;DB.r[k]=t+' O nome está na lista de filhos de Floro e Isaura de uma revista de genealogia de 1954; as datas'+(k==='alarico'||k==='judi'?' vêm':' e o casamento vêm')+' só do FamilySearch, sem documento anexado.'});
+].forEach(([k,n,d,fem,t],j)=>{const i=P.length,pr=[ID.floro,ID.isaura],b=+d.match(/\d{4}/)[0];P.push({i,k,n,d,s:'l',g:4,kid:-1,sis:1,fem,rel:(fem?'Tia':'Tio')+'-trisav'+(fem?'ó':'ô')+' do Renato',v:[b,0,+(d.split('–')[1]||b+65),d.includes('–')?0:1],p:fanPos(ap,ca,1.15,.62,j,7,(2000-b)/62),w:1,par:pr,kids:[]});pr.forEach(x=>P[x].kids.push(i));ID[k]=i;DB.r[k]=t+' O nome está na lista de filhos de Floro e Isaura de uma revista de genealogia de 1954; as datas'+(k==='alarico'||k==='judi'?' vêm':' e o casamento vêm')+' só do FamilySearch, sem documento anexado.'})}
 // irmãos da Olga: edital de 1946 no jornal O Anápolis (Sebastião) e FamilySearch
-[['sebastiao','Sebastião de Souza Pires','1920–1991','l',0,[1920,0,1991,0],[.30,.02,.16],'Irmão de Olga. Nasceu no município de Ipameri, em Goiás, em 28 de março de 1920. Era comerciário quando se casou com Benedita Garcia, em maio de 1946: o edital saiu no jornal O Anápolis. Morreu em Anápolis em 26 de março de 1991, segundo a certidão de óbito que está no FamilySearch.'],
- ['natal','Natal de Souza Pires','m. 2002','',0,[1924,1,2002,0],[.12,-.06,.32],'Irmão de Olga. Nasceu em Pires do Rio, em Goiás, e morreu em Anápolis em 2002. Vem só do FamilySearch, sem documento anexado.'],
- ['geralda','Geralda de Souza Pires','','',1,[1927,1,1992,1],[.34,-.10,-.12],'Irmã de Olga, conhecida como Nenzica. A família lembra dela: Euricles, filho de Olga, falava sempre da "tia Nenzica". O nome completo e o nascimento em Pires do Rio, em Goiás, vêm só do FamilySearch, sem documento anexado. A família confirma que ela já morreu, mas ainda não se sabe a data.']
-].forEach(([k,n,d,s,fem,v,o,t])=>{const i=P.length,pr=[ID.jdp,ID.msn];P.push({i,k,n,d,s,g:3,kid:-1,sis:1,fem,rel:(fem?'Tia-bisavó':'Tio-bisavô')+' do Renato',v,p:P[ID.olga].p.clone().add(V(...o)),w:1,par:pr,kids:[]});pr.forEach(b=>P[b].kids.push(i));ID[k]=i;DB.r[k]=t});
+{const ap=coupleApex(ID.jdp,ID.msn),ca=outerNorm(ID.jdp,ID.msn,ID.olga);[['sebastiao','Sebastião de Souza Pires','1920–1991','l',0,[1920,0,1991,0],'Irmão de Olga. Nasceu no município de Ipameri, em Goiás, em 28 de março de 1920. Era comerciário quando se casou com Benedita Garcia, em maio de 1946: o edital saiu no jornal O Anápolis. Morreu em Anápolis em 26 de março de 1991, segundo a certidão de óbito que está no FamilySearch.'],
+ ['natal','Natal de Souza Pires','m. 2002','',0,[1924,1,2002,0],'Irmão de Olga. Nasceu em Pires do Rio, em Goiás, e morreu em Anápolis em 2002. Vem só do FamilySearch, sem documento anexado.'],
+ ['geralda','Geralda de Souza Pires','','',1,[1927,1,1992,1],'Irmã de Olga, conhecida como Nenzica. A família lembra dela: Euricles, filho de Olga, falava sempre da "tia Nenzica". O nome completo e o nascimento em Pires do Rio, em Goiás, vêm só do FamilySearch, sem documento anexado. A família confirma que ela já morreu, mas ainda não se sabe a data.']
+].forEach(([k,n,d,s,fem,v,t],j)=>{const i=P.length,pr=[ID.jdp,ID.msn];P.push({i,k,n,d,s,g:3,kid:-1,sis:1,fem,rel:(fem?'Tia-bisavó':'Tio-bisavô')+' do Renato',v,p:fanPos(ap,ca,.72,.44,j,3,(2000-v[0])/62),w:1,par:pr,kids:[]});pr.forEach(b=>P[b].kids.push(i));ID[k]=i;DB.r[k]=t})}
 // prováveis irmãos da Anália: índice de óbitos do FamilySearch (mãe Maria Lina de Matos) e memória da família
-[['emeterio','Emetério José de Matos','1922–2006',[1922,0,2006,0],[-.26,.07,.10],'Provável irmão de Anália. Nasceu em 8 de dezembro de 1922 e morreu em Anápolis em 19 de abril de 2006. Um índice de óbitos do FamilySearch dá Maria Lina Matos como mãe, e o sobrenome José de Matos é o mesmo de Tertuliano. A família lembra dele, mas o parentesco exato ainda não está provado: o índice não traz o nome do pai nem a imagem da certidão.'],
- ['apolonio','Apolônio José de Matos','1929–2008',[1929,0,2008,0],[-.16,-.05,-.18],'Provável irmão de Anália, conhecido na família como tio Didi. Nasceu em 4 de fevereiro de 1929 e morreu em 3 de dezembro de 2008, com o óbito registrado em Ipirá, na Bahia. Um índice de óbitos do FamilySearch dá Maria Lina de Matos como mãe, e o sobrenome José de Matos é o mesmo de Tertuliano. O parentesco exato ainda não está provado: o índice não traz o nome do pai nem a imagem da certidão.']
-].forEach(([k,n,d,v,o,t])=>{const i=P.length,pr=[ID.tertul,ID.mlina];P.push({i,k,n,d,s:'c',g:3,kid:-1,sis:1,rel:'Provável tio-bisavô do Renato',v,p:P[ID.analia].p.clone().add(V(...o)),w:1,par:pr,kids:[]});pr.forEach(b=>P[b].kids.push(i));ID[k]=i;DB.r[k]=t});
+{const ap=coupleApex(ID.tertul,ID.mlina),ca=outerNorm(ID.tertul,ID.mlina,ID.analia);[['emeterio','Emetério José de Matos','1922–2006',[1922,0,2006,0],'Provável irmão de Anália. Nasceu em 8 de dezembro de 1922 e morreu em Anápolis em 19 de abril de 2006. Um índice de óbitos do FamilySearch dá Maria Lina Matos como mãe, e o sobrenome José de Matos é o mesmo de Tertuliano. A família lembra dele, mas o parentesco exato ainda não está provado: o índice não traz o nome do pai nem a imagem da certidão.'],
+ ['apolonio','Apolônio José de Matos','1929–2008',[1929,0,2008,0],'Provável irmão de Anália, conhecido na família como tio Didi. Nasceu em 4 de fevereiro de 1929 e morreu em 3 de dezembro de 2008, com o óbito registrado em Ipirá, na Bahia. Um índice de óbitos do FamilySearch dá Maria Lina de Matos como mãe, e o sobrenome José de Matos é o mesmo de Tertuliano. O parentesco exato ainda não está provado: o índice não traz o nome do pai nem a imagem da certidão.']
+].forEach(([k,n,d,v,t],j)=>{const i=P.length,pr=[ID.tertul,ID.mlina];P.push({i,k,n,d,s:'c',g:3,kid:-1,sis:1,rel:'Provável tio-bisavô do Renato',v,p:fanPos(ap,ca,.66,.42,j,2,(2000-v[0])/62),w:1,par:pr,kids:[]});pr.forEach(b=>P[b].kids.push(i));ID[k]=i;DB.r[k]=t})}
 // irmãos do pentavô Inácio, filhos da Ana das Dores: FamilySearch, sem documento. Gomes, o fundador, aparece também em livro, jornal e estudo
-[['antonia','Antônia de Sousa Ramos','1828–c. 1928','',1,[1828,0,1928,1],'Nasceu em Meia Ponte, hoje Pirenópolis, em 26 de março de 1828. Teria morrido em Anápolis por volta de 1928, o que lhe daria cem anos. Não há marido nem filhos registrados. Vem só do FamilySearch, sem documento anexado.'],
+{const ap=coupleApex(ID.gomes,ID.anad),ca=outerNorm(ID.gomes,ID.anad,ID.inacio);[['antonia','Antônia de Sousa Ramos','1828–c. 1928','',1,[1828,0,1928,1],'Nasceu em Meia Ponte, hoje Pirenópolis, em 26 de março de 1828. Teria morrido em Anápolis por volta de 1928, o que lhe daria cem anos. Não há marido nem filhos registrados. Vem só do FamilySearch, sem documento anexado.'],
  ['mariaram','Maria de Sousa Ramos','m. 1829','',1,[1829,1,1829,0],'Morreu em Meia Ponte, hoje Pirenópolis, em 22 de março de 1829. Como os pais se casaram em 1827, deve ter morrido ainda bebê. Vem só do FamilySearch, sem documento anexado.'],
  ['mdores','Maria das Dores Ramos','n. 1835','',1,[1835,0,1900,1],'Nasceu em Meia Ponte, hoje Pirenópolis, em 13 de setembro de 1835, e morreu em Bonfim, hoje Silvânia. Foi casada com Francisco Gomes Pereira da Silva. O FamilySearch lista cinco filhos, entre eles um padre, o Padre Gomes, e Mecia, que se casou com o tio Gomes, o fundador de Anápolis. Vem só do FamilySearch, sem documento anexado.'],
  ['gomesf','Gomes de Sousa Ramos','1837–1889','l',0,[1837,0,1889,0],'É tido como o fundador de Anápolis: em 1871, construiu a capela de Santana que a mãe tinha prometido, e a cidade cresceu em volta dela. Nasceu em 17 de setembro de 1837 e morreu em Anápolis em 22 de setembro de 1889. Sobre o lugar do nascimento as fontes não concordam: o FamilySearch diz Jaraguá, e outras dizem Arraias, hoje no Tocantins. O FamilySearch lista sete filhos dele com Mecia Gomes Pereira da Silva, que era também sobrinha dele.'],
@@ -44,7 +47,7 @@ const ID={};P.forEach(a=>ID[a.k]=a.i);P[ID.renato].s=P[ID.mae].s='c';
  ['elisiario','Elisiário Gomes de Sousa','','',0,[1848,1,1913,1],'Foi casado com Luiza Antônia da Silva. O FamilySearch lista sete filhos, o mais velho de 1874. Não há datas dele registradas. Vem só do FamilySearch, sem documento anexado.'],
  ['jjoaquim','José Joaquim Ramos','n. 1851','',0,[1851,0,1916,1],'Nasceu em Jaraguá em 14 de janeiro de 1851. Foi casado com Ana Joaquina de Araújo Siqueira. O FamilySearch lista quatro filhos, e três deles usavam o sobrenome Sant’Ana Ramos, o mesmo de Floro. Vem só do FamilySearch, sem documento anexado.'],
  ['virginia','Virgínia Gomes de Sousa','n. 1856','',1,[1856,0,1921,1],'Nasceu em Jaraguá em 14 de janeiro de 1856. Foi casada com Teodoro Gomes Pereira da Silva, que morreu em 1889 e aparece também como marido da irmã Ana Rosa. O FamilySearch lista sete filhos. Vem só do FamilySearch, sem documento anexado.']
-].forEach(([k,n,d,s,fem,v,t],j)=>{const i=P.length,pr=[ID.gomes,ID.anad],w=(20+j*131)*Math.PI/180,q=P[ID.inacio].p;P.push({i,k,n,d,s,g:6,kid:-1,sis:1,fem,rel:(fem?'Tia':'Tio')+'-pentav'+(fem?'ó':'ô')+' do Renato',v,p:V(q.x+Math.cos(w)*.62,(2000-v[0])/62,q.z+Math.sin(w)*.62),w:1,par:pr,kids:[]});pr.forEach(b=>P[b].kids.push(i));ID[k]=i;DB.r[k]=t});
+].forEach(([k,n,d,s,fem,v,t],j)=>{const i=P.length,pr=[ID.gomes,ID.anad];P.push({i,k,n,d,s,g:6,kid:-1,sis:1,fem,rel:(fem?'Tia':'Tio')+'-pentav'+(fem?'ó':'ô')+' do Renato',v,p:fanPos(ap,ca,.58,.44+(j%3)*.14,j,11,(2000-v[0])/62),w:1,par:pr,kids:[]});pr.forEach(b=>P[b].kids.push(i));ID[k]=i;DB.r[k]=t})}
 const irm=i=>P[i].par.length?P.filter(b=>b.i!==i&&b.par.length===P[i].par.length&&b.par.every((x,j)=>x===P[i].par[j])).map(b=>b.i):[];
 const HERO=['tib','art','anad','zeca','suz','gbet','ml2','cor','tapu','mrt','was','floro','isaura','glem'],hero=new Set(HERO.map(k=>ID[k]));P.forEach(a=>a.sh=a.n);[['tib','Cacique Tibiriçá'],['art','Raposo Tavares'],['anad','Ana das Dores'],['zeca','Zeca Batista'],['ml2','Martim Leme'],['tapu','Mulher tapuia'],['mrt','Martim Tenório'],['floro','Floro Ramos'],['isaura','Isaura Batista']].forEach(([k,t])=>P[ID[k]].sh=t);
 /* fotos: rosto-<id>.jpg é o recorte; a segunda coluna é a foto inteira, com a legenda */
@@ -52,6 +55,7 @@ const GRP=['familia-zeca-batista','O coronel Zeca Batista e a família, por volt
 const line=i=>{const o=[i];if(P[i].sis)return o;while(P[i].kid>=0)o.push(i=P[i].kid);return o.reverse()};
 /* casais: pai e mãe de alguém da árvore */
 const CP=[],mate=P.map(()=>[]);{const seen=new Set();P.forEach(a=>{if(a.par.length!==2)return;const[f,m]=a.par,k=f+'-'+m;if(seen.has(k))return;seen.add(k);CP.push([f,m]);mate[f].push([m,'Esposa']);mate[m].push([f,'Marido'])})}
+const cpIdx=new Map(CP.map(([f,m],i)=>[f+'-'+m,i])),farCP=CP.map(([f,m])=>P[f].kid!==P[m].kid);
 const couplesOf=set=>CP.map(([f,m])=>set.has(f)||set.has(m));
 /* linha do tempo e modo de ver: 3d, arvore ou mapa */
 let modo='3d',PL=null,AR=null,MP=null,LQ=null;const TP=tempo({el:$('tempo'),DB,P,calm,inicio:()=>modo==='arvore'?Math.min(...[...AR.nos().values()].map(o=>TP.vida[o.i][0]))-6:1450,muda:()=>{lite(sel);nota();if(intro<1){intro=1;dirty=1}}}),st3=i=>TP.st(i);
@@ -68,15 +72,16 @@ c+=(h(v*913.)-.5)*.006;gl_FragColor=vec4(pow(c,vec3(.85)),1.);}`})));
 {const n=1500,p=new Float32Array(n*3),a=new Float32Array(n);let s=3;const R=()=>(s=(s*16807)%2147483647)/2147483647;for(let i=0;i<n;i++){const y=R()*1.0,t=R()*6.283,r=Math.sqrt(1-y*y);p.set([Math.cos(t)*r*150,y*150,Math.sin(t)*r*150],i*3);a[i]=.25+Math.pow(R(),5)*1.4}
 const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));g.setAttribute('a',new THREE.BufferAttribute(a,1));sc.add(new THREE.Points(g,new THREE.ShaderMaterial({...ADD,uniforms:{px},vertexShader:'attribute float a;uniform float px;varying float v;void main(){v=a;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_PointSize=(1.1+a*1.1)*px;}',fragmentShader:'varying float v;void main(){float d=length(gl_PointCoord-.5)*2.;gl_FragColor=vec4(vec3(.72,.80,1.)*smoothstep(1.,.1,d)*v*.55,1.);}'})))}
 /* galhos de luz */
-const E=[];P.forEach(a=>a.par.forEach(b=>E.push([a.i,b,P[b].kid===a.i||(!!a.sis&&b===a.par[0])])));
-/* uma só direção por estrela, a média do ramo que chega com os que saem: a linha nunca faz quina */
-const TG=P.map(a=>{if(a.sis)return P[a.par[0]].p.clone().sub(a.p).normalize().add(V(0,.55,0)).normalize();const o=V();a.par.forEach(b=>{if(P[b].kid===a.i)o.addScaledVector(P[b].p.clone().sub(a.p).normalize(),Math.sqrt(P[b].w))});if(o.lengthSq())o.normalize();if(a.kid>=0)o.add(a.p.clone().sub(P[a.kid].p).normalize());return o.lengthSq()?o.normalize():V(0,1,0)}),dirOf=i=>TG[i].clone();
+const E=[];P.forEach(a=>{if(a.sis&&a.par.length===2)E.push([a.i,a.par[0],1,0,1,cpIdx.get(a.par[0]+'-'+a.par[1])]);else a.par.forEach(b=>{const tr=P[b].kid===a.i||!!a.sis;E.push([a.i,b,tr?1:0,tr?0:1,a.sis?1:0,-1])})});
+const edgeHas=(e,x)=>e[0]===x||e[1]===x||(e[5]>=0&&(CP[e[5]][0]===x||CP[e[5]][1]===x));
+/* uma só direção por estrela, suavizada em direção ao ramo para evitar barrigas nas curvas Bézier */
+const TG=P.map(a=>{if(a.sis){const q=a.par.length===2?coupleApex(a.par[0],a.par[1]):P[a.par[0]].p;return q.clone().sub(a.p).normalize().add(V(0,.55,0)).normalize()}const o=V();a.par.forEach(b=>{if(P[b].kid===a.i)o.addScaledVector(P[b].p.clone().sub(a.p).normalize(),Math.pow(P[b].w,.25))});if(o.lengthSq())o.normalize();if(a.kid>=0)o.add(a.p.clone().sub(P[a.kid].p).normalize());return o.lengthSq()?o.normalize():V(0,1,0)}),dirOf=i=>TG[i].clone();
 /* cada ligação é um fio contínuo: a curva é calculada na placa de vídeo, ponto a ponto, com a direção exata em cada um */
 const ne=E.length,DIV=44,fita=(N)=>{const g=new THREE.InstancedBufferGeometry(),p=[],ix=[];for(let i=0;i<=N;i++){p.push(i/N,-1,0,i/N,1,0);if(i<N){const k=i*2;ix.push(k,k+2,k+1,k+1,k+2,k+3)}}g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setIndex(ix);return g};
-const onE=new Float32Array(ne).fill(1),thick=w=>.95+Math.pow(w/660,.5)*1.05,lg=fita(DIV),lg2=fita(14);
+const onE=new Float32Array(ne);E.forEach((e,i)=>{onE[i]=e[3]?0:1});const thick=w=>.95+Math.pow(w/660,.5)*1.05,lg=fita(DIV),lg2=fita(14);
 const aOn=new THREE.InstancedBufferAttribute(onE,1),aHot=new THREE.InstancedBufferAttribute(new Float32Array(ne),1);
 {const Q=[0,1,2,3].map(()=>new Float32Array(ne*3)),X=new Float32Array(ne*4),cE=new Float32Array(ne);
-  E.forEach(([a,b,main],e)=>{const p=P[a].p,q=P[b].p,L=p.distanceTo(q)*.34;[p,p.clone().addScaledVector(dirOf(a),L),q.clone().addScaledVector(dirOf(b),-L),q].forEach((v,k)=>Q[k].set([v.x,v.y,v.z],e*3));const wb=main?thick(P[b].w):.7;X.set([main?Math.min(thick(P[a].w),wb*1.35):.7,wb,P[a].g,P[a].g+1],e*4);cE[e]=main?1:.2});
+  E.forEach(([a,b,main,,isSis,ci],e)=>{const p=P[a].p,q=ci>=0?coupleApex(...CP[ci]):P[b].p,chD=q.clone().sub(p).normalize(),dA=isSis?dirOf(a):dirOf(a).lerp(chD,.5).normalize(),dB=ci>=0?V(0,1,0):dirOf(b).lerp(chD,.5).normalize(),L=p.distanceTo(q)*.24;[p,p.clone().addScaledVector(dA,L),q.clone().addScaledVector(dB,-L),q].forEach((v,k)=>Q[k].set([v.x,v.y,v.z],e*3));const wb=isSis?.78:main?thick(P[b].w):.7;X.set([isSis?.72:main?Math.min(thick(P[a].w),wb*1.35):.7,wb,P[a].g,P[a].g+1],e*4);cE[e]=isSis?.82:main?1:.2});
   for(const g of[lg,lg2]){['A','C','D','B'].forEach((k,i)=>g.setAttribute(k,new THREE.InstancedBufferAttribute(Q[i],3)));g.setAttribute('X',new THREE.InstancedBufferAttribute(X,4));g.setAttribute('e',new THREE.InstancedBufferAttribute(cE,1));g.setAttribute('on',aOn);g.setAttribute('hot',aHot);g.instanceCount=ne}}
 const pulse={value:-9},dof={value:0},zLens={value:0},beat={value:0};
 const FIO={transparent:true,depthWrite:false,depthTest:false,side:THREE.DoubleSide,blending:THREE.CustomBlending,blendSrc:THREE.OneFactor,blendDst:THREE.OneMinusSrcAlphaFactor};
@@ -92,7 +97,7 @@ float k=o*f*(.80+.20*h);if(flip<0.)k*=.20*exp(fy*.42);gl_FragColor=vec4((c*a+c*h
 const L1=new THREE.Mesh(lg,lm(1)),L2=new THREE.Mesh(lg2,lm(-1));L1.frustumCulled=L2.frustumCulled=false;sc.add(L2,L1);
 /* fio dos casais: vermelho, em curva leve, com um brilho que corre de um ao outro */
 const hn=CP.length,hg=fita(28);
-const hOn=new Float32Array(hn),hHot=new Float32Array(hn);{const a=new Float32Array(hn*3),b=new Float32Array(hn*3),g=new Float32Array(hn*3);
+const hOn=new Float32Array(hn),hHot=new Float32Array(hn);CP.forEach((_,c)=>{hOn[c]=farCP[c]?0:(calm?1:0)});{const a=new Float32Array(hn*3),b=new Float32Array(hn*3),g=new Float32Array(hn*3);
   CP.forEach(([f,m],c)=>{a.set(P[f].p.toArray(),c*3);b.set(P[m].p.toArray(),c*3);g.set([0,Math.min(P[f].g,P[m].g),(c*.618)%1],c*3)});
   [['A',a],['B',b],['G',g]].forEach(([k,v])=>hg.setAttribute(k,new THREE.InstancedBufferAttribute(v,3)))}
 const ahOn=new THREE.InstancedBufferAttribute(hOn,1),ahHot=new THREE.InstancedBufferAttribute(hHot,1);hg.setAttribute('on',ahOn);hg.setAttribute('hot',ahHot);hg.instanceCount=hn;
@@ -126,28 +131,29 @@ const turn=(a,b)=>{let d=(b-a)%(2*Math.PI);if(d>Math.PI)d-=2*Math.PI;if(d<-Math.
 const go=(t,d,z,p=1.58,ms=1300)=>{bakePar();auto=false;lz=0;vel[0]=vel[1]=0;const b={t:t.clone(),D:d,az:az+turn(az,z),po:p};if(calm){tg.copy(b.t);D=d;az=z;po=p;return}fl={a:{t:tg.clone(),D,az,po},b,t:performance.now(),ms}};
 const fromCam=t=>{const v=cam.position.clone().sub(t);D=v.length();po=Math.acos(cl(v.y/D,-1,1));az=Math.atan2(v.x,v.z);tg.copy(t)};
 /* parentes da pessoa, com o papel de cada um */
-const kin=i=>{const a=P[i],o=[];mate[i].forEach(([m,t])=>o.push([m,t.toLowerCase()]));a.par.forEach(x=>o.push([x,a.par.length===2?a.par.indexOf(x)?'mãe':'pai':x===ID.mae?'mãe':x===ID.was?'pai':'']));a.kids.forEach(x=>{if(x!==i)o.push([x,x===ID.renato?'filho':mate[x].length?mate[x][0][1]==='Esposa'?'filho':'filha':P[x].rel?P[x].fem?'filha':'filho':x===ID.mae||P[x].sis?'filha':'']) });irm(i).forEach(x=>o.push([x,P[x].rel&&!P[x].fem||x===ID.renato||x===ID.was||x===ID.per||x===ID.inacio?'irmão':'irmã']));return o};
+const FEM1=new Set([ID.mae,ID.isfran,ID.bag,ID.igoe]);
+const kin=i=>{const a=P[i],o=[];mate[i].forEach(([m,t])=>o.push([m,t.toLowerCase()]));a.par.forEach(x=>o.push([x,a.par.length===2?a.par.indexOf(x)?'mãe':'pai':FEM1.has(x)?'mãe':'pai']));a.kids.forEach(x=>{if(x!==i)o.push([x,x===ID.renato?'filho':x===ID.mae?'filha':mate[x].length?mate[x][0][1]==='Esposa'?'filho':'filha':P[x].rel?P[x].fem?'filha':'filho':P[x].sis?'filha':''])});irm(i).forEach(x=>o.push([x,mate[x].length?mate[x][0][1]==='Esposa'?'irmão':'irmã':P[x].rel&&!P[x].fem||x===ID.renato||x===ID.was||x===ID.per||x===ID.inacio?'irmão':'irmã']));return o};
 /* enquadra a pessoa com pais, par e filhos, girando só o necessário para ninguém ficar em cima de ninguém */
 const frameOf=i=>{const all=[i,...kin(i).map(x=>x[0])].map(x=>P[x].p);let best=-1e9,ba=az;for(let k=-18;k<18;k++){const z=az+k/18*Math.PI,c=Math.cos(z),s=Math.sin(z);let q=-Math.abs(k)*.022;for(let a=0;a<all.length;a++)for(let b=a+1;b<all.length;b++)q+=Math.min(.55,Math.hypot((all[a].x-all[b].x)*c-(all[a].z-all[b].z)*s,(all[a].y-all[b].y)*1.6));if(q>best){best=q;ba=z}}
   const bx=new THREE.Box3().setFromPoints(all),m=bx.getCenter(V()).lerp(P[i].p,.35),c=Math.cos(ba),s=Math.sin(ba);let ex=.2,ey=.2;all.forEach(p=>{ex=Math.max(ex,Math.abs((p.x-m.x)*c-(p.z-m.z)*s));ey=Math.max(ey,Math.abs(p.y-m.y))});
   const w=innerWidth-(wide()?400:0),h=innerHeight-(wide()?0:$('sheet').offsetHeight+(innerHeight>innerWidth?74:0));return{t:m,az:ba,D:cl(Math.max(ey/TAN*innerHeight/(h*.62),ex/TAN*innerHeight/(w*(wide()?.62:.50))),3.4,20)}};
 const lite=(i,fullLine=false)=>{const ln=new Set(i<0?[]:line(i));
-  if(i<0&&spot>=0){const sp=spot,parS=new Set(P[sp].par),kidS=new Set(P[sp].kids),matS=new Set(mate[sp].map(x=>x[0]));
+  if(i<0&&spot>=0){const sp=spot,parS=new Set(P[sp].par),kidS=new Set(P[sp].kids),matS=new Set(mate[sp].map(x=>x[0])),sibS=new Set(irm(sp));
     goal={
-      n:P.map(a=>a.i===sp?1:parS.has(a.i)||kidS.has(a.i)||matS.has(a.i)?.96:.58),
-      h:P.map(a=>a.i===sp?.85:parS.has(a.i)||kidS.has(a.i)||matS.has(a.i)?.65:0),
-      e:E.map(([a,b])=>a===sp||b===sp?1:.42),
-      k:E.map(([a,b])=>a===sp||b===sp?.82:0),
+      n:P.map(a=>a.i===sp?1:parS.has(a.i)||kidS.has(a.i)||matS.has(a.i)?.96:sibS.has(a.i)?.88:.58),
+      h:P.map(a=>a.i===sp?.85:parS.has(a.i)||kidS.has(a.i)||matS.has(a.i)?.65:sibS.has(a.i)?.45:0),
+      e:E.map(e=>edgeHas(e,sp)?1:e[3]?0:sibS.has(e[0])?.75:.42),
+      k:E.map(e=>edgeHas(e,sp)?.82:e[3]?0:sibS.has(e[0])?.48:0),
       c:CP.map(([f,m])=>f===sp||m===sp||parS.has(f)&&parS.has(m)?.85:0)}}
-  else if(i<0){goal={n:P.map(()=>1),h:P.map(()=>0),e:E.map(()=>1),k:E.map(()=>0),c:CP.map(()=>0)}}
-  else if(fullLine){goal={n:P.map(a=>ln.has(a.i)?1:.08),h:P.map(a=>ln.has(a.i)?1:0),e:E.map(([a,b])=>ln.has(a)&&ln.has(b)&&P[b].kid===a?1:.06),k:E.map(([a,b])=>ln.has(a)&&ln.has(b)&&P[b].kid===a?1:0),c:CP.map(([f,m])=>ln.has(f)||ln.has(m)?1:0)}}
+  else if(i<0){goal={n:P.map(()=>1),h:P.map(()=>0),e:E.map(e=>e[3]?0:1),k:E.map(()=>0),c:CP.map(()=>0)}}
+  else if(fullLine){goal={n:P.map(a=>ln.has(a.i)?1:.08),h:P.map(a=>ln.has(a.i)?1:0),e:E.map(e=>!e[3]&&!e[4]&&ln.has(e[0])&&ln.has(e[1])&&P[e[1]].kid===e[0]?1:e[3]?0:.06),k:E.map(e=>!e[3]&&!e[4]&&ln.has(e[0])&&ln.has(e[1])&&P[e[1]].kid===e[0]?1:0),c:CP.map(([f,m],ci)=>farCP[ci]?0:ln.has(f)||ln.has(m)?1:0)}}
   else{const parS=new Set(P[i].par),kidS=new Set(P[i].kids),matS=new Set(mate[i].map(x=>x[0])),sibS=new Set(irm(i));
     goal={
       n:P.map(a=>a.i===i?1:parS.has(a.i)||kidS.has(a.i)||matS.has(a.i)?1:sibS.has(a.i)?.9:ln.has(a.i)?.44:.10),
       h:P.map(a=>a.i===i?1:parS.has(a.i)||kidS.has(a.i)||matS.has(a.i)?.92:sibS.has(a.i)?.72:ln.has(a.i)?.30:0),
-      e:E.map(([a,b,main])=>a===i||b===i?1:sibS.has(a)&&(main||parS.has(b))?.72:ln.has(a)&&ln.has(b)&&P[b].kid===a?.34:.045),
-      k:E.map(([a,b,main])=>a===i||b===i?1:sibS.has(a)&&(main||parS.has(b))?.55:ln.has(a)&&ln.has(b)&&P[b].kid===a?.25:0),
-      c:CP.map(([f,m])=>f===i||m===i||parS.has(f)&&parS.has(m)?1:ln.has(f)||ln.has(m)?.32:0)}}
+      e:E.map(e=>edgeHas(e,i)?1:e[3]?0:sibS.has(e[0])&&(e[4]||parS.has(e[1]))?.76:!e[4]&&ln.has(e[0])&&ln.has(e[1])&&P[e[1]].kid===e[0]?.34:.045),
+      k:E.map(e=>edgeHas(e,i)?1:e[3]?0:sibS.has(e[0])&&(e[4]||parS.has(e[1]))?.55:!e[4]&&ln.has(e[0])&&ln.has(e[1])&&P[e[1]].kid===e[0]?.25:0),
+      c:CP.map(([f,m],ci)=>f===i||m===i||parS.has(f)&&parS.has(m)?1:farCP[ci]?0:ln.has(f)||ln.has(m)?.32:0)}}
   {const F=[0,1,.36],T=TP.T!=null,s=P.map(a=>TP.st(a.i));goal.z=CP.map(([f,m])=>T?s[f]&&s[m]?F[s[f]===1&&s[m]===1?1:2]:0:1);if(T){goal.n=goal.n.map((v,i)=>v*F[s[i]]);goal.h=goal.h.map((v,i)=>s[i]?v:0);goal.e=goal.e.map((v,e)=>v*(s[E[e][0]]===0?0:s[E[e][0]]===1?1:.45));goal.k=goal.k.map((v,e)=>s[E[e][0]]?v:0)}}dirty=1};
 let goal=null;
 const REL=new Set(['antsoares','analia','tertul','mlina','isfran']),SRC={c:'Consta nas certidões da família.',l:'Aparece também em livro ou estudo de genealogia.','':'Vem de uma árvore feita por usuários do FamilySearch, ainda sem conferir em documento.'},GN=['','','Av','Bisav','Trisav','Tetrav','Pentav','Hexav'],parente=a=>a.k==='avo'?'':a.rel?a.rel:a.g<2?'':a.g<8&&(mate[a.i].length||a.g===2)?GN[a.g]+(mate[a.i].length&&mate[a.i][0][1]==='Marido'?'ó':'ô')+' do Renato':a.g+' gerações acima do Renato';
@@ -174,9 +180,9 @@ const inView=a=>{const k=cam.position.distanceTo(a.p)/D;return k>.5&&k<2.3};
 function names(ms){const w=innerWidth,h=innerHeight,up=$('sheet').classList.contains('up'),pad=wide()?12:16,R=up&&wide()?w-404:w,Bm=up&&!wide()?h-$('sheet').offsetHeight:h,top=wide()||w>h?76:132,cx=R/2,cy=(top+Bm)/2,DH=HOME().D,far=D>DH*.62,c=[];
   document.body.classList.toggle('near',D<DH*.8);const pth=sel>=0?new Set(line(sel)):null;
   for(const a of P){const s=st3(a.i)?proj(a.p):null;SP[a.i]=s&&s[0]>-20&&s[0]<R+20&&s[1]>top-20&&s[1]<Bm+10?s:null}
-  {let nS=-1;if(sel<0&&!trip&&zLens.value>.35&&!fl){const rad=Math.min(R,Bm-top)*.32;let bI=-1,bD=1e9,cD=1e9;
-    for(const a of P){const s=SP[a.i];if(!s||s[0]<pad||s[0]>R-pad||s[1]<top||s[1]>Bm-6)continue;const k=cam.position.distanceTo(a.p)/D;if(k<.68||k>1.32)continue;const d=Math.hypot(s[0]-cx,s[1]-cy);if(a.i===spot)cD=d;if(d<bD){bD=d;bI=a.i}}
-    nS=spot>=0&&cD<=rad*1.35&&cD<=bD*1.35?spot:bD<=rad?bI:-1}
+  {let nS=-1;if(sel<0&&!trip&&zLens.value>.35&&!fl){const rad=Math.min(R,Bm-top)*.32;let bM=-1,bMD=1e9,bS=-1,bSD=1e9,cD=1e9;
+    for(const a of P){const s=SP[a.i];if(!s||s[0]<pad||s[0]>R-pad||s[1]<top||s[1]>Bm-6)continue;const k=cam.position.distanceTo(a.p)/D;if(k<.68||k>1.32)continue;const d=Math.hypot(s[0]-cx,s[1]-cy);if(a.i===spot)cD=d;if(a.sis){if(d<bSD){bSD=d;bS=a.i}}else{if(d<bMD){bMD=d;bM=a.i}}}
+    nS=spot>=0&&!P[spot].sis&&cD<=rad*1.35&&cD<=bMD*1.35?spot:bMD<=rad?bM:spot>=0&&P[spot].sis&&cD<=rad*.55&&bMD>rad*1.15?spot:bSD<=rad*.42?bS:-1}
     else if(sel<0&&!trip&&zLens.value>.35&&fl)nS=spot;
     if(nS!==spot){spot=nS;spotRole=spot>=0?new Map(kin(spot).map(([x,t],n)=>[x,{t,n}])):new Map();lite(-1)}}
   const used=boxes.slice(),keep=new Set();hits=[];const max=wide()?sel>=0&&!moved?12:far?14:10:sel>=0&&!moved?7:far?7:5;
@@ -192,10 +198,10 @@ function names(ms){const w=innerWidth,h=innerHeight,up=$('sheet').classList.cont
   for(const x of c)if(x[0]<=-750){const sr=x[1].i===sel||x[1].i===spot?11:7;used.push([x[2][0]-sr,x[2][1]-sr,x[2][0]+sr,x[2][1]+sr,x[1].i])}
   let pi=0;const ug=wide()?4:6;
   for(const[q,a,s]of c){if(keep.size>=max)break;const big=a.i===sel,sp=sel<0&&a.i===spot,ro=sel>=0?role.get(a.i):spotRole.get(a.i),ser=big||sp||hero.has(a.i),f=big?26:ser?19:16;
-    let sub=ro?ro.t:'',pt='',dt='';if(sp){pt=parente(a).replace(' do Renato','').toLowerCase();dt=a.d&&a.d.length<12?a.d:'';sub=[dt,pt].filter(Boolean).join(' · ');if(sub.length>22)sub=pt||dt}
+    let sub=ro?ro.t:'';if(sp)sub=a.d&&a.d.length<12?a.d:'';
     let ph=FT[a.k]&&!far&&(wide()||!big)?big?68:wide()?46:32:0;
     const maxW=R-pad*2,mw=()=>Math.ceil(tw(a,f,ser))+(sub?sub.length*8.2+10:0)+(ph?ph+26:22);
-    if(sp&&mw()>maxW){sub=pt||dt;if(mw()>maxW)sub=''}
+    if(sp&&mw()>maxW)sub='';
     if(mw()>maxW&&ph)ph=0;
     const W=mw(),H=ph?ph+10:Math.ceil(f*1.35)+6,g=big?17:12,old=lab.get(a.i);let bs=1e9,bb=null,bd=0;
     const lo=pad,hi=Math.max(pad,R-W-pad),xc=cl(s[0]-W/2,lo,hi);[[s[0]+g,s[1]-H/2],[s[0]-g-W,s[1]-H/2],[xc,s[1]+g],[xc,s[1]-g-H],[xc,s[1]+g+14],[xc,s[1]-g-H-14],...(ro||big||sp?[[cl(s[0]-W+14,lo,hi),s[1]+g+H],[cl(s[0]-14,lo,hi),s[1]+g+H],...(ph?[[xc,s[1]-g-H-9],[xc,s[1]+g+9],[cl(s[0]-14,lo,hi),s[1]-g-H]]:[[xc,s[1]-g-2*H],[xc,s[1]+g+2*H],[xc,s[1]-g-3*H]])]:[])].forEach(([x,y],sd)=>{const b=[x,y,x+W,y+H];if(x<pad||b[2]>R-pad||y<top-4||b[3]>Bm-6||used.some(u=>u[4]!==a.i&&u[0]<b[2]&&u[2]>b[0]&&u[1]<b[3]&&u[3]>b[1]))return;let k=[0,1.5,3.5,big&&!wide()?-8:3.5,5,5,6.5,6.5,7.5,8.5,9.5][sd]-(old&&old.sd===sd?5:0);for(const t of P){const z=SP[t.i];if(z&&t.i!==a.i&&z[0]>b[0]-3&&z[0]<b[2]+3&&z[1]>b[1]&&z[1]<b[3]&&!far)k+=1.1}if(k<bs){bs=k;bb=b;bd=sd}});
@@ -255,8 +261,8 @@ const troca=(m,foco=true)=>{if(m===modo)return;stop();if($('menu').hidden===fals
 {const q=HOME();D=q.D;tg.copy(q.t);foc.value=D}fit();pose();
 let last=0,ac=0,fc=0,intro=calm?1:0;
 function frame(ms){const dt=Math.min(.05,(ms-last)/1000||0);last=ms;if(modo!=='3d'){PL.frame(dt,ms);return}if(!calm)time.value+=dt;
-  if(intro<1){intro=Math.min(1,intro+dt/2.6);const g=intro*25;for(let i=0;i<n;i++)sOn[i]=cl(g-P[i].g);for(let e=0;e<E.length;e++)onE[e]=cl(g-P[E[e][0]].g-.3);for(let c=0;c<CP.length;c++)hOn[c]=cl(g-P[CP[c][0]].g-.8);ahOn.needsUpdate=bOn.needsUpdate=aOn.needsUpdate=true}
-  else if(dirty){const k=1-Math.exp(-dt*7);let m=0;for(let i=0;i<n;i++){const a=goal.n[i]-sOn[i],b=goal.h[i]-sHot[i];sOn[i]+=a*k;sHot[i]+=b*k;m=Math.max(m,Math.abs(a),Math.abs(b))}const H=aHot.array;for(let e=0;e<ne;e++){const ae=goal.e[e]-onE[e],be=goal.k[e]-H[e];onE[e]+=ae*k;H[e]+=be*k;m=Math.max(m,Math.abs(ae),Math.abs(be))}for(let c=0;c<CP.length;c++){const g=goal.c[c],t=(sel<0?spot>=0?g>0?g:.42:1:g>0?Math.max(.35,g):.035)*goal.z[c],ac=t-hOn[c];hOn[c]+=ac*k;hHot[c]+=(g-hHot[c])*k;m=Math.max(m,Math.abs(ac))}ahOn.needsUpdate=ahHot.needsUpdate=bOn.needsUpdate=bHot.needsUpdate=aOn.needsUpdate=aHot.needsUpdate=true;if(m<.004)dirty=0}
+  if(intro<1){intro=Math.min(1,intro+dt/2.6);const g=intro*25;for(let i=0;i<n;i++)sOn[i]=cl(g-P[i].g);for(let e=0;e<E.length;e++)onE[e]=E[e][3]?0:cl(g-P[E[e][0]].g-.3);for(let c=0;c<CP.length;c++)hOn[c]=farCP[c]?0:cl(g-P[CP[c][0]].g-.8);ahOn.needsUpdate=bOn.needsUpdate=aOn.needsUpdate=true}
+  else if(dirty){const k=1-Math.exp(-dt*7);let m=0;for(let i=0;i<n;i++){const a=goal.n[i]-sOn[i],b=goal.h[i]-sHot[i];sOn[i]+=a*k;sHot[i]+=b*k;m=Math.max(m,Math.abs(a),Math.abs(b))}const H=aHot.array;for(let e=0;e<ne;e++){const ae=goal.e[e]-onE[e],be=goal.k[e]-H[e];onE[e]+=ae*k;H[e]+=be*k;m=Math.max(m,Math.abs(ae),Math.abs(be))}for(let c=0;c<CP.length;c++){const g=goal.c[c],t=(farCP[c]?g>0?g:0:sel<0?spot>=0?g>0?g:.42:1:g>0?Math.max(.35,g):.035)*goal.z[c],ac=t-hOn[c];hOn[c]+=ac*k;hHot[c]+=(g-hHot[c])*k;m=Math.max(m,Math.abs(ac))}ahOn.needsUpdate=ahHot.needsUpdate=bOn.needsUpdate=bHot.needsUpdate=aOn.needsUpdate=aHot.needsUpdate=true;if(m<.004)dirty=0}
   {const w=wantOff(),k=calm?1:1-Math.exp(-dt*9);off[0]+=(w[0]-off[0])*k;off[1]+=(w[1]-off[1])*k;shift()}
   if(fl){const u=cl((ms-fl.t)/fl.ms),e=ease(u),{a,b}=fl;tg.lerpVectors(a.t,b.t,e);D=Math.exp(mix(Math.log(a.D),Math.log(b.D),e));az=mix(a.az,b.az,e);po=mix(a.po,b.po,e);if(u>=1)fl=null}
   else if(!trip){if(auto)az+=dt*.037;if(spin){az+=spin*dt*.95;moved=true}if(Math.abs(lz)>.002){const s=lz*(1-Math.exp(-dt*13));lz-=s;pose();zoomAt(Math.exp(s),wx,wy)}
@@ -267,7 +273,7 @@ function frame(ms){const dt=Math.min(.05,(ms-last)/1000||0);last=ms;if(modo!=='3
   const DH=HOME().D,wantZL=sel<0&&!trip?cl((DH*.74-D)/(DH*.34),0,1):0;zLens.value+=(wantZL-zLens.value)*(calm?1:1-Math.exp(-dt*5.5));
   const wantBeat=!calm&&!trip&&(sel>=0||spot>=0)?1:0;beatEnv+=(wantBeat-beatEnv)*(1-Math.exp(-dt*4));const cy=(time.value*.62)%1;beat.value=beatEnv*(Math.exp(-Math.pow((cy-.14)/.055,2))+.56*Math.exp(-Math.pow((cy-.31)/.07,2)));
   const wantZ3=!wide()&&modo==='3d'&&sel<0&&!trip&&D<DH*.68&&TP.T==null&&!$('tempo').classList.contains('on');
-  if(document.body.classList.toggle('zoom3',wantZ3)){const yr=Math.round((2000-tg.y/DB.k)/10)*10,lbl=spot>=0?parente(P[spot]).replace(' do Renato','')||P[spot].sh:`Anos ${cl(yr,1300,2000)}`,txt=spot>=0&&P[spot].g>=2?`~${cl(yr,1300,2000)} · ${lbl}`:`Anos ${cl(yr,1300,2000)}`;if($('ctx-t').textContent!==txt)$('ctx-t').textContent=txt}
+  if(document.body.classList.toggle('zoom3',wantZ3)){let txt;if(spot>=0){const by=DB.t[spot]?DB.t[spot][0]:P[spot].v?P[spot].v[0]:2000-P[spot].p.y/DB.k,sy=cl(Math.round(by/10)*10,1300,2000);txt=`~${sy} · ${P[spot].sh}`}else{const yr=Math.round((2000-tg.y/DB.k)/10)*10;txt=`Anos ${cl(yr,1300,2000)}`}if($('ctx-t').textContent!==txt)$('ctx-t').textContent=txt}
   else if(!wantZ3&&document.body.classList.contains('hud'))document.body.classList.remove('hud');
   if(wantZ3!==wasZ3){wasZ3=wantZ3;setTimeout(measure,240)}
   const wantPar=!calm&&sel>=0&&!trip&&!fl&&!ptr.size&&!moved&&!spin&&Math.abs(lz)<.002&&Math.hypot(...vel)<.02?1:0;parEnv+=(wantPar-parEnv)*(1-Math.exp(-dt*(wantPar?1.8:8)));if(parEnv>.001)driftT+=dt;
