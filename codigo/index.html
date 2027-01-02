@@ -23,16 +23,18 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;bo
 #c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:default}#c.over{cursor:grab}#c.pull{cursor:grabbing}
 #labs{position:fixed;inset:0;overflow:hidden;pointer-events:none}
 .nm,.yr{position:absolute;left:0;top:0;white-space:nowrap;will-change:transform}
-.nm{padding:2px 6px;border-radius:4px;font-size:var(--fs-sm);line-height:1.3;color:#e8eefb;text-shadow:0 0 6px #050914,0 0 12px #050914,0 0 2px #050914;opacity:0;visibility:hidden;border:1px solid transparent}.nm.on{opacity:1;visibility:visible;animation:in 200ms var(--ease)}@keyframes in{from{opacity:0}}
+.nm{padding:2px 6px;border-radius:4px;font-size:var(--fs-sm);line-height:1.3;color:#e8eefb;text-shadow:0 0 6px #050914,0 0 12px #050914,0 0 2px #050914;opacity:0;visibility:hidden;border:1px solid transparent;transition:opacity 220ms var(--ease)}.nm.on{opacity:1;visibility:visible;animation:in 200ms var(--ease)}@keyframes in{from{opacity:0}}
 .nm b{font-weight:inherit}.nm i{font:500 var(--fs-sm)/1 "Alegreya Sans",system-ui,sans-serif;color:var(--soft);margin-left:8px}.nm i:empty{display:none}
 .nm.he{font:500 var(--fs-md)/1.3 Alegreya,Georgia,serif;color:#ffe3b3}.nm.big{font:500 var(--fs-lg)/1.25 Alegreya,Georgia,serif;color:#fff}.nm.hov{color:#241603}.nm.hov i{color:#5a3a08}
-.near .nm{background:rgb(6 11 23/.6);border:1px solid rgb(169 182 208/.14)}.near .nm.big{background:rgb(6 11 23/.74);border:1px solid rgb(255 200 114/.28)}.nm.hov,.near .nm.hov{background:#ffc872;border-color:transparent;text-shadow:none}.nm.par i{color:#ff9aa2}
+.near .nm{background:rgb(6 11 23/.6);border:1px solid rgb(169 182 208/.14)}.near .nm.ro{border-color:rgb(255 200 114/.26)}.near .nm.big{background:rgb(6 11 23/.74);border:1px solid rgb(255 200 114/.28)}.nm.hov,.near .nm.hov{background:#ffc872;border-color:transparent;text-shadow:none}.nm.ro i{color:#f5cb86}.nm.par i{color:#ff9aa2}.sel .nm.on:not(.big):not(.ro):not(.hov){opacity:.62}
 .nm.sr::before,.nm.sl::before{content:'';position:absolute;top:50%;width:11px;height:11px;margin-top:-5.5px;border:1.5px solid rgb(232 238 251/.75);border-radius:50%}.nm.sr::before{left:-15px}.nm.sl::before{right:-15px}
 .nm img{display:none}.nm.ph{display:flex;align-items:center;padding:4px 12px 4px 4px;border-radius:40px;background:rgb(6 11 23/.72);border:1px solid rgb(169 182 208/.18)}.nm.ph img{display:block;width:46px;height:46px;border-radius:50%;margin-right:8px;object-fit:cover}.nm.ph.big img{width:68px;height:68px}
 #hd{display:flex;gap:16px;align-items:center}#ph{flex:none;padding:0;width:104px;height:104px;border-radius:6px;overflow:hidden}#ph img{width:100%;height:100%;object-fit:cover;display:block}
 #ti{width:132px;height:132px;border-radius:50%;object-fit:cover;margin-bottom:12px;box-shadow:0 0 0 2px #ffc872,0 0 40px #050914}
 #fv{border:0;padding:0;margin:auto;background:none;color:var(--ink);max-width:min(94vw,860px);text-align:center}#fv::backdrop{background:rgb(3 6 14/.92)}#fv img{display:block;margin:auto;max-width:100%;max-height:74dvh}#fv p{padding:14px 8px 0}#fv button{position:fixed;top:10px;right:12px;width:48px;height:48px;font-size:var(--fs-lg)}
-#ring{position:absolute;left:-16px;top:-16px;width:32px;height:32px;border:2px solid #ffc872;border-radius:50%;opacity:0;transition:opacity 200ms var(--ease);will-change:transform}
+#ring{position:absolute;left:-16px;top:-16px;width:32px;height:32px;border:2px solid #ffc872;border-radius:50%;box-shadow:0 0 14px rgb(255 200 114/.45);opacity:0;transition:opacity 200ms var(--ease);will-change:transform}
+#ring::after{content:'';position:absolute;inset:-6px;border:1.5px solid rgb(255 200 114/.55);border-radius:50%;animation:rp 2.6s var(--ease) infinite}
+@keyframes rp{0%{transform:scale(.82);opacity:.7}70%,100%{transform:scale(1.55);opacity:0}}
 .yr{font-size:var(--fs-sm);color:var(--soft);opacity:0;transition:opacity 220ms var(--ease);font-variant-numeric:tabular-nums}
 header{position:fixed;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top)) 20px 0;pointer-events:none;z-index:3}
 header>*{pointer-events:auto}
