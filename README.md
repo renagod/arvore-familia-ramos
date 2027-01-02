@@ -55,7 +55,7 @@ graph BT
 
 As setas vão do filho para os pais. As pontilhadas são relato da família, ainda sem certidão. As certidões param em Floro, Isaura, Josias, Maria Louzada, Maria de Souza, Francisco e Francisca Pires.
 
-Três irmãos de Wasington já morreram: Eurípedes, Wellington e Euricles. Eurípedes e Euricles eram gêmeos, uns três anos mais velhos que ele, então devem ter nascido em 1946 ou 1947. Quem contou foi a família; as certidões deles ainda não foram vistas. Não há nota do nascimento em *O Anápolis* de 1945 nem de 1946.
+Três irmãos de Wasington já morreram: Eurípedes, Wellington e Euricles (conhecido na família como tio Liquim). Eurípedes e Euricles eram gêmeos, uns três anos mais velhos que ele, então devem ter nascido em 1946 ou 1947. Quem contou foi a família; as certidões deles ainda não foram vistas. Não há nota do nascimento em *O Anápolis* de 1945 nem de 1946.
 
 **O casamento de Péricles Filho e Olga.** O edital saiu em *O Anápolis* de 1º de dezembro de 1946, página 3, e confirma os pais dos dois. Péricles Ramos Filho, carpinteiro, nasceu em Anápolis em 4 de setembro de 1921, filho de Péricles Ramos e Leonor Louzada Ramos. Olga de Souza Pires nasceu em Catalão em 13 de agosto de 1921, filha de João Dantas Pires e Maria de Souza Novaes. O edital é de 25 de novembro. A coluna social do dia 5 de dezembro, página 4, marca a festa para o dia 14, em Anápolis, e chama a noiva de Olga Souza Novais.
 
